@@ -1,0 +1,57 @@
+[
+  {
+    "id": "T01_primary_methods",
+    "caption": "Seven methods, natural and congestion panels separately; frozen scene-aware rates and recorded costs.",
+    "rows": 14
+  },
+  {
+    "id": "T02_joint_statistics",
+    "caption": "Frozen P-minus-baseline paired scene-aware contrasts. Three joint claims; success noninferiority margin 2 pp.",
+    "rows": 6
+  },
+  {
+    "id": "T03_ablations",
+    "caption": "Frozen exploratory paired contrasts; ablation minus P, mechanism treatment minus wait, or stress minus same-method default. No adjusted superiority claim.",
+    "rows": 13
+  },
+  {
+    "id": "T04_mechanism",
+    "caption": "Frozen exploratory paired contrasts; ablation minus P, mechanism treatment minus wait, or stress minus same-method default. No adjusted superiority claim.",
+    "rows": 4
+  },
+  {
+    "id": "T06_robustness_contrasts",
+    "caption": "Frozen exploratory paired contrasts; ablation minus P, mechanism treatment minus wait, or stress minus same-method default. No adjusted superiority claim.",
+    "rows": 41
+  },
+  {
+    "id": "T08_all_evaluation_metrics",
+    "caption": "All measured metrics by stage, panel, method and condition; missing fields retained as NA. Raw rates are recorded endpoints, not validated injury metrics.",
+    "rows": 73
+  },
+  {
+    "id": "T06_robustness_rates",
+    "caption": "Every frozen stress condition, with costs and diagnostics.",
+    "rows": 41
+  },
+  {
+    "id": "T07_team_scaling",
+    "caption": "Physical 3/4-robot stress groups. Matched two-robot reference contrasts are in T06.",
+    "rows": 6
+  },
+  {
+    "id": "T05_matched_budget_frontier",
+    "caption": "Same episode subset across budgets; descriptive frontier. Budget 2 reuses identical E03 records.",
+    "rows": 4
+  },
+  {
+    "id": "T12_E01_diagnostics",
+    "caption": "E01 final development diagnostic panels; not main-study estimates.",
+    "rows": 2
+  },
+  {
+    "id": "T13_estimator_calibration",
+    "caption": "Fifteen checkpoints, scene-disjoint calibration. These are development estimates, not test risk calibration.",
+    "rows": 15
+  }
+]

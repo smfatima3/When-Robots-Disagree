@@ -1,0 +1,44 @@
+{
+  "training_states": 400,
+  "calibration_states": 100,
+  "training_scenes": 8,
+  "calibration_scenes": 4,
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "variants": [
+    "safety_and_task",
+    "task_only",
+    "A1_no_action",
+    "A2_collapsed",
+    "A3_no_lineage"
+  ],
+  "optimizer": "AdamW",
+  "learning_rate": 0.003,
+  "epochs": 400,
+  "weight_decay": 0.01,
+  "scene_weighting": "equal scene weight",
+  "loss_weights": {
+    "contact": 1,
+    "failure": 1,
+    "duration_fraction": 0.05
+  },
+  "continuations_post_hold_s": [
+    0,
+    3
+  ],
+  "calibration": "Separate calibration scenes; fitted per-head temperatures and scene-held-out diagnostics",
+  "test_tuning_allowed": false,
+  "restarts_for_positive_results": 0,
+  "budget_selection": "Fixed before held-out data",
+  "checkpoint_manifest": {
+    "path": "protocol/model_manifest.json",
+    "sha256": "0b9cc608c00f1e3c6c6decc96755bea5f2114939ee435a3c0074e17eba9eb745"
+  },
+  "calibration_data_report": {
+    "path": "protocol/MODEL_FITTING_REVIEW.json",
+    "sha256": "5991401fdb66bf66ef29ae4f0c515cbe605147cd8b7d946affcf5e318f31a44b"
+  }
+}

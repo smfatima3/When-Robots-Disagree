@@ -1,0 +1,46 @@
+{
+  "evidence_class": "actual_HSSD_two_body_navigation_instrumentation",
+  "env_seed": 17,
+  "scene_id": "102344280",
+  "source_split": "train",
+  "study_use": "dev",
+  "duration_sim_s": 9.999999999999998,
+  "wall_s": 7.715774914999997,
+  "raw_contact_records_including_support": 4418,
+  "robot_ids": [
+    135,
+    136
+  ],
+  "final_true_positions": [
+    [
+      -2.43924617767334,
+      0.2600000500679016,
+      -4.724252223968506
+    ],
+    [
+      -2.4062087535858154,
+      0.25999993085861206,
+      -6.459990978240967
+    ]
+  ],
+  "final_estimated_poses": [
+    [
+      -2.4383674315524133,
+      -5.035987653354284,
+      -0.0003900465536467678
+    ],
+    [
+      -2.3923045133134115,
+      -6.532168269678336,
+      0.5428704134046956
+    ]
+  ],
+  "E00_complete": false,
+  "limitations": [
+    "No Qwen integration or query execution in this navigation probe",
+    "No success/contact endpoint reported: support-contact classifier not validated",
+    "Cuboid mobile bodies and command odometry are development abstractions",
+    "One 10-second probe is not the required 20-complete-episode profile",
+    "No baseline or treatment efficacy comparison"
+  ]
+}

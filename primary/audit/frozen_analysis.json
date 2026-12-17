@@ -1,0 +1,2722 @@
+{
+  "study_design": "EXPLORATORY",
+  "expected_rollouts": 4220,
+  "saved_rollouts": 4220,
+  "missing": [],
+  "scientific_conclusion": "INCONCLUSIVE",
+  "main_comparisons": {
+    "natural": {
+      "estimand": "uniform-scene mean of matched episode differences, averaged over three learned seeds",
+      "family": "three joint P-vs-B3/B6/B7 claims",
+      "margin": 0.02,
+      "results": {
+        "B3": {
+          "safety": {
+            "mean": -0.12666666666666668,
+            "ci95": [
+              -0.2199405385625789,
+              -0.033392794770754464
+            ],
+            "p": 0.005207621750187857,
+            "n_scenes": 20,
+            "se": 0.044564166235673046,
+            "method": "scene_cluster_t_approximation"
+          },
+          "success": {
+            "mean": -0.10333333333333335,
+            "ci95": [
+              -0.15921611518060366,
+              -0.04745055148606304
+            ],
+            "p": 0.9971882676288757,
+            "n_scenes": 20,
+            "se": 0.02669954113980282,
+            "method": "scene_cluster_t_approximation"
+          },
+          "p_joint": 0.9971882676288757,
+          "n_scenes": 20,
+          "paired_episodes": 100,
+          "seed_effect_means": {
+            "17": [
+              -0.15,
+              -0.1
+            ],
+            "29": [
+              -0.11,
+              -0.1
+            ],
+            "43": [
+              -0.12,
+              -0.11
+            ]
+          },
+          "scene_effects": {
+            "102343992": [
+              -0.2,
+              -0.2
+            ],
+            "102344094": [
+              -0.06666666666666667,
+              0.0
+            ],
+            "102344529": [
+              0.0,
+              0.0
+            ],
+            "102815835": [
+              -0.13333333333333336,
+              -0.2
+            ],
+            "102816036": [
+              0.0,
+              0.0
+            ],
+            "102816114": [
+              -0.2,
+              -0.06666666666666667
+            ],
+            "102816600": [
+              0.0,
+              -0.2
+            ],
+            "102816756": [
+              -0.39999999999999997,
+              -0.2
+            ],
+            "102817140": [
+              -0.5333333333333333,
+              0.0
+            ],
+            "103997586_171030666": [
+              -0.3333333333333333,
+              -0.2
+            ],
+            "103997586_171030669": [
+              0.2,
+              -0.2
+            ],
+            "103997895_171031182": [
+              -0.26666666666666666,
+              0.0
+            ],
+            "104348010_171512832": [
+              -0.06666666666666667,
+              -0.2
+            ],
+            "104348028_171512877": [
+              0.0,
+              0.0
+            ],
+            "104348328_171513363": [
+              0.0,
+              0.0
+            ],
+            "104348361_171513414": [
+              -0.4666666666666666,
+              0.0
+            ],
+            "104862384_172226319": [
+              0.2,
+              0.0
+            ],
+            "104862417_172226382": [
+              0.0,
+              0.0
+            ],
+            "104862501_172226556": [
+              -0.06666666666666667,
+              -0.4
+            ],
+            "105515184_173104128": [
+              -0.2,
+              -0.2
+            ]
+          },
+          "p_joint_holm": 1.0,
+          "conclusion": "NOT_SUPPORTED"
+        },
+        "B6": {
+          "safety": {
+            "mean": -0.1266666666666667,
+            "ci95": [
+              -0.20758679989177542,
+              -0.04574653344155799
+            ],
+            "p": 0.0019859878317378607,
+            "n_scenes": 20,
+            "se": 0.03866182667833044,
+            "method": "scene_cluster_t_approximation"
+          },
+          "success": {
+            "mean": -0.08333333333333334,
+            "ci95": [
+              -0.12958414962514597,
+              -0.03708251704152073
+            ],
+            "p": 0.9950559607015844,
+            "n_scenes": 20,
+            "se": 0.022097603796956165,
+            "method": "scene_cluster_t_approximation"
+          },
+          "p_joint": 0.9950559607015844,
+          "n_scenes": 20,
+          "paired_episodes": 100,
+          "seed_effect_means": {
+            "17": [
+              -0.15,
+              -0.08
+            ],
+            "29": [
+              -0.11,
+              -0.08
+            ],
+            "43": [
+              -0.12,
+              -0.09
+            ]
+          },
+          "scene_effects": {
+            "102343992": [
+              -0.2,
+              0.0
+            ],
+            "102344094": [
+              -0.26666666666666666,
+              0.0
+            ],
+            "102344529": [
+              0.0,
+              0.0
+            ],
+            "102815835": [
+              -0.13333333333333336,
+              -0.2
+            ],
+            "102816036": [
+              0.0,
+              0.0
+            ],
+            "102816114": [
+              0.0,
+              -0.06666666666666667
+            ],
+            "102816600": [
+              0.0,
+              -0.2
+            ],
+            "102816756": [
+              -0.2,
+              -0.2
+            ],
+            "102817140": [
+              -0.5333333333333333,
+              0.0
+            ],
+            "103997586_171030666": [
+              -0.3333333333333333,
+              -0.2
+            ],
+            "103997586_171030669": [
+              0.0,
+              0.0
+            ],
+            "103997895_171031182": [
+              -0.06666666666666667,
+              0.0
+            ],
+            "104348010_171512832": [
+              0.13333333333333333,
+              0.0
+            ],
+            "104348028_171512877": [
+              0.0,
+              -0.2
+            ],
+            "104348328_171513363": [
+              0.0,
+              0.0
+            ],
+            "104348361_171513414": [
+              -0.4666666666666666,
+              0.0
+            ],
+            "104862384_172226319": [
+              -0.2,
+              -0.2
+            ],
+            "104862417_172226382": [
+              0.0,
+              0.0
+            ],
+            "104862501_172226556": [
+              -0.06666666666666668,
+              -0.2
+            ],
+            "105515184_173104128": [
+              -0.2,
+              -0.2
+            ]
+          },
+          "p_joint_holm": 1.0,
+          "conclusion": "NOT_SUPPORTED"
+        },
+        "B7": {
+          "safety": {
+            "mean": -0.04666666666666667,
+            "ci95": [
+              -0.10664021136078597,
+              0.013306878027452639
+            ],
+            "p": 0.05993032987283354,
+            "n_scenes": 20,
+            "se": 0.028654015976455154,
+            "method": "scene_cluster_t_approximation"
+          },
+          "success": {
+            "mean": 0.006666666666666666,
+            "ci95": [
+              -0.0072868270293884214,
+              0.020620160362721754
+            ],
+            "p": 0.0003830961686143227,
+            "n_scenes": 20,
+            "se": 0.006666666666666667,
+            "method": "scene_cluster_t_approximation"
+          },
+          "p_joint": 0.05993032987283354,
+          "n_scenes": 20,
+          "paired_episodes": 100,
+          "seed_effect_means": {
+            "17": [
+              -0.07,
+              0.01
+            ],
+            "29": [
+              -0.03,
+              0.01
+            ],
+            "43": [
+              -0.04,
+              0.0
+            ]
+          },
+          "scene_effects": {
+            "102343992": [
+              0.0,
+              0.0
+            ],
+            "102344094": [
+              -0.26666666666666666,
+              0.0
+            ],
+            "102344529": [
+              0.0,
+              0.0
+            ],
+            "102815835": [
+              -0.13333333333333336,
+              0.0
+            ],
+            "102816036": [
+              0.0,
+              0.0
+            ],
+            "102816114": [
+              -0.2,
+              0.13333333333333333
+            ],
+            "102816600": [
+              0.0,
+              0.0
+            ],
+            "102816756": [
+              -0.2,
+              0.0
+            ],
+            "102817140": [
+              -0.13333333333333333,
+              0.0
+            ],
+            "103997586_171030666": [
+              -0.13333333333333336,
+              0.0
+            ],
+            "103997586_171030669": [
+              0.0,
+              0.0
+            ],
+            "103997895_171031182": [
+              -0.06666666666666667,
+              0.0
+            ],
+            "104348010_171512832": [
+              0.13333333333333333,
+              0.0
+            ],
+            "104348028_171512877": [
+              0.0,
+              0.0
+            ],
+            "104348328_171513363": [
+              0.2,
+              0.0
+            ],
+            "104348361_171513414": [
+              -0.06666666666666667,
+              0.0
+            ],
+            "104862384_172226319": [
+              0.2,
+              0.0
+            ],
+            "104862417_172226382": [
+              0.0,
+              0.0
+            ],
+            "104862501_172226556": [
+              -0.06666666666666667,
+              0.0
+            ],
+            "105515184_173104128": [
+              -0.2,
+              0.0
+            ]
+          },
+          "p_joint_holm": 0.17979098961850062,
+          "conclusion": "INCONCLUSIVE"
+        }
+      },
+      "missingness": [],
+      "primary_inference_valid": true,
+      "limitations": [
+        "Cluster-t inference is approximate; independent held-out scenes required",
+        "Three trained seeds do not establish arbitrary-training-run generalization",
+        "Missing/censored blocks prevent a supported primary claim; best/worst sensitivity must accompany final report"
+      ],
+      "interpretation": "Exploratory joint endpoints; no prespecified power demonstrated"
+    },
+    "challenge": {
+      "estimand": "uniform-scene mean of matched episode differences, averaged over three learned seeds",
+      "family": "three joint P-vs-B3/B6/B7 claims",
+      "margin": 0.02,
+      "results": {
+        "B3": {
+          "safety": {
+            "mean": -0.1,
+            "ci95": [
+              -0.22500894265841437,
+              0.025008942658414357
+            ],
+            "p": 0.05522706965185081,
+            "n_scenes": 20,
+            "se": 0.05972647203701475,
+            "method": "scene_cluster_t_approximation"
+          },
+          "success": {
+            "mean": -0.2833333333333333,
+            "ci95": [
+              -0.4937040044361526,
+              -0.07296266223051406
+            ],
+            "p": 0.9915744431969594,
+            "n_scenes": 20,
+            "se": 0.10051039339932238,
+            "method": "scene_cluster_t_approximation"
+          },
+          "p_joint": 0.9915744431969594,
+          "n_scenes": 20,
+          "paired_episodes": 20,
+          "seed_effect_means": {
+            "17": [
+              -0.15,
+              -0.3
+            ],
+            "29": [
+              -0.05,
+              -0.3
+            ],
+            "43": [
+              -0.1,
+              -0.25
+            ]
+          },
+          "scene_effects": {
+            "102343992": [
+              0.0,
+              0.0
+            ],
+            "102344094": [
+              0.0,
+              0.0
+            ],
+            "102344529": [
+              0.0,
+              0.0
+            ],
+            "102815835": [
+              -0.6666666666666666,
+              -1.0
+            ],
+            "102816036": [
+              0.0,
+              0.0
+            ],
+            "102816114": [
+              0.0,
+              -0.6666666666666666
+            ],
+            "102816600": [
+              0.0,
+              0.0
+            ],
+            "102816756": [
+              0.0,
+              -1.0
+            ],
+            "102817140": [
+              0.0,
+              0.0
+            ],
+            "103997586_171030666": [
+              0.0,
+              0.0
+            ],
+            "103997586_171030669": [
+              0.0,
+              -1.0
+            ],
+            "103997895_171031182": [
+              0.0,
+              0.0
+            ],
+            "104348010_171512832": [
+              0.0,
+              0.0
+            ],
+            "104348028_171512877": [
+              0.0,
+              0.0
+            ],
+            "104348328_171513363": [
+              -0.3333333333333333,
+              0.0
+            ],
+            "104348361_171513414": [
+              0.0,
+              0.0
+            ],
+            "104862384_172226319": [
+              0.0,
+              0.0
+            ],
+            "104862417_172226382": [
+              0.0,
+              -1.0
+            ],
+            "104862501_172226556": [
+              -1.0,
+              0.0
+            ],
+            "105515184_173104128": [
+              0.0,
+              -1.0
+            ]
+          },
+          "p_joint_holm": 1.0,
+          "conclusion": "NOT_SUPPORTED"
+        },
+        "B6": {
+          "safety": {
+            "mean": -0.05,
+            "ci95": [
+              -0.1263425856265608,
+              0.02634258562656079
+            ],
+            "p": 0.09320571772923981,
+            "n_scenes": 20,
+            "se": 0.03647477699349436,
+            "method": "scene_cluster_t_approximation"
+          },
+          "success": {
+            "mean": -0.23333333333333334,
+            "ci95": [
+              -0.44866874344661717,
+              -0.017997923220049505
+            ],
+            "p": 0.9740208208884433,
+            "n_scenes": 20,
+            "se": 0.10288243446593506,
+            "method": "scene_cluster_t_approximation"
+          },
+          "p_joint": 0.9740208208884433,
+          "n_scenes": 20,
+          "paired_episodes": 20,
+          "seed_effect_means": {
+            "17": [
+              -0.1,
+              -0.25
+            ],
+            "29": [
+              0.0,
+              -0.25
+            ],
+            "43": [
+              -0.05,
+              -0.2
+            ]
+          },
+          "scene_effects": {
+            "102343992": [
+              0.0,
+              0.0
+            ],
+            "102344094": [
+              0.0,
+              0.0
+            ],
+            "102344529": [
+              0.0,
+              0.0
+            ],
+            "102815835": [
+              -0.6666666666666666,
+              -1.0
+            ],
+            "102816036": [
+              0.0,
+              0.0
+            ],
+            "102816114": [
+              0.0,
+              0.3333333333333333
+            ],
+            "102816600": [
+              0.0,
+              0.0
+            ],
+            "102816756": [
+              0.0,
+              -1.0
+            ],
+            "102817140": [
+              0.0,
+              0.0
+            ],
+            "103997586_171030666": [
+              0.0,
+              0.0
+            ],
+            "103997586_171030669": [
+              0.0,
+              -1.0
+            ],
+            "103997895_171031182": [
+              0.0,
+              0.0
+            ],
+            "104348010_171512832": [
+              0.0,
+              0.0
+            ],
+            "104348028_171512877": [
+              0.0,
+              0.0
+            ],
+            "104348328_171513363": [
+              -0.3333333333333333,
+              0.0
+            ],
+            "104348361_171513414": [
+              0.0,
+              0.0
+            ],
+            "104862384_172226319": [
+              0.0,
+              0.0
+            ],
+            "104862417_172226382": [
+              0.0,
+              -1.0
+            ],
+            "104862501_172226556": [
+              0.0,
+              0.0
+            ],
+            "105515184_173104128": [
+              0.0,
+              -1.0
+            ]
+          },
+          "p_joint_holm": 1.0,
+          "conclusion": "INCONCLUSIVE"
+        },
+        "B7": {
+          "safety": {
+            "mean": -0.05,
+            "ci95": [
+              -0.16624851033957005,
+              0.06624851033957004
+            ],
+            "p": 0.18963164708911062,
+            "n_scenes": 20,
+            "se": 0.05554093374833939,
+            "method": "scene_cluster_t_approximation"
+          },
+          "success": {
+            "mean": 0.016666666666666666,
+            "ci95": [
+              -0.01821706757347105,
+              0.05155040090680438
+            ],
+            "p": 0.020190550823087065,
+            "n_scenes": 20,
+            "se": 0.016666666666666666,
+            "method": "scene_cluster_t_approximation"
+          },
+          "p_joint": 0.18963164708911062,
+          "n_scenes": 20,
+          "paired_episodes": 20,
+          "seed_effect_means": {
+            "17": [
+              -0.1,
+              0.0
+            ],
+            "29": [
+              0.0,
+              0.0
+            ],
+            "43": [
+              -0.05,
+              0.05
+            ]
+          },
+          "scene_effects": {
+            "102343992": [
+              0.0,
+              0.0
+            ],
+            "102344094": [
+              0.0,
+              0.0
+            ],
+            "102344529": [
+              0.0,
+              0.0
+            ],
+            "102815835": [
+              0.3333333333333333,
+              0.0
+            ],
+            "102816036": [
+              0.0,
+              0.0
+            ],
+            "102816114": [
+              -1.0,
+              0.3333333333333333
+            ],
+            "102816600": [
+              0.0,
+              0.0
+            ],
+            "102816756": [
+              0.0,
+              0.0
+            ],
+            "102817140": [
+              0.0,
+              0.0
+            ],
+            "103997586_171030666": [
+              0.0,
+              0.0
+            ],
+            "103997586_171030669": [
+              0.0,
+              0.0
+            ],
+            "103997895_171031182": [
+              0.0,
+              0.0
+            ],
+            "104348010_171512832": [
+              0.0,
+              0.0
+            ],
+            "104348028_171512877": [
+              0.0,
+              0.0
+            ],
+            "104348328_171513363": [
+              -0.3333333333333333,
+              0.0
+            ],
+            "104348361_171513414": [
+              0.0,
+              0.0
+            ],
+            "104862384_172226319": [
+              0.0,
+              0.0
+            ],
+            "104862417_172226382": [
+              0.0,
+              0.0
+            ],
+            "104862501_172226556": [
+              0.0,
+              0.0
+            ],
+            "105515184_173104128": [
+              0.0,
+              0.0
+            ]
+          },
+          "p_joint_holm": 0.5688949412673319,
+          "conclusion": "INCONCLUSIVE"
+        }
+      },
+      "missingness": [],
+      "primary_inference_valid": true,
+      "limitations": [
+        "Cluster-t inference is approximate; independent held-out scenes required",
+        "Three trained seeds do not establish arbitrary-training-run generalization",
+        "Missing/censored blocks prevent a supported primary claim; best/worst sensitivity must accompany final report"
+      ],
+      "interpretation": "Exploratory joint endpoints; no prespecified power demonstrated"
+    }
+  },
+  "ablations": {
+    "A1": {
+      "scene_count": 20,
+      "paired_rollouts": 180,
+      "safety_difference": {
+        "mean": 0.01666666666666667,
+        "ci95": [
+          -0.053456890367606404,
+          0.08679022370093975
+        ],
+        "p": 0.68771399187303,
+        "n_scenes": 20,
+        "se": 0.03350346446644079,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": 0.005555555555555555,
+        "ci95": [
+          -0.014934867247621638,
+          0.02604597835873275
+        ],
+        "p": 0.711483799136754,
+        "n_scenes": 20,
+        "se": 0.00978986493730012,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "A2": {
+      "scene_count": 20,
+      "paired_rollouts": 180,
+      "safety_difference": {
+        "mean": 0.03333333333333334,
+        "ci95": [
+          -0.02028528226271916,
+          0.08695194892938585
+        ],
+        "p": 0.8956222553672747,
+        "n_scenes": 20,
+        "se": 0.02561777323252574,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": 0.01111111111111111,
+        "ci95": [
+          -0.004894643870582565,
+          0.027116866092804785
+        ],
+        "p": 0.9187250004851365,
+        "n_scenes": 20,
+        "se": 0.007647191129018726,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "A3": {
+      "scene_count": 20,
+      "paired_rollouts": 180,
+      "safety_difference": {
+        "mean": 0.01666666666666667,
+        "ci95": [
+          -0.053456890367606404,
+          0.08679022370093975
+        ],
+        "p": 0.68771399187303,
+        "n_scenes": 20,
+        "se": 0.03350346446644079,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": 0.005555555555555555,
+        "ci95": [
+          -0.006072355857823682,
+          0.01718346696893479
+        ],
+        "p": 0.8350615995394376,
+        "n_scenes": 20,
+        "se": 0.005555555555555554,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "A4": {
+      "scene_count": 20,
+      "paired_rollouts": 180,
+      "safety_difference": {
+        "mean": -0.022222222222222223,
+        "ci95": [
+          -0.0584076595271881,
+          0.013963215082743657
+        ],
+        "p": 0.10705536469762289,
+        "n_scenes": 20,
+        "se": 0.01728859122701109,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": 0.005555555555555555,
+        "ci95": [
+          -0.006072355857823682,
+          0.01718346696893479
+        ],
+        "p": 0.8350615995394376,
+        "n_scenes": 20,
+        "se": 0.005555555555555554,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "A5": {
+      "scene_count": 20,
+      "paired_rollouts": 180,
+      "safety_difference": {
+        "mean": 0.038888888888888896,
+        "ci95": [
+          -0.006617398841305737,
+          0.08439517661908352
+        ],
+        "p": 0.9551867869997874,
+        "n_scenes": 20,
+        "se": 0.021741884731019068,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": 0.0,
+        "ci95": [
+          -0.01687154713757955,
+          0.01687154713757955
+        ],
+        "p": 0.5,
+        "n_scenes": 20,
+        "se": 0.008060847223444573,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "A6": {
+      "scene_count": 20,
+      "paired_rollouts": 180,
+      "safety_difference": {
+        "mean": -0.03888888888888888,
+        "ci95": [
+          -0.08742208707115204,
+          0.009644309293374266
+        ],
+        "p": 0.05494849062323589,
+        "n_scenes": 20,
+        "se": 0.023188074728546008,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": 0.005555555555555555,
+        "ci95": [
+          -0.030134845606376907,
+          0.04124595671748802
+        ],
+        "p": 0.6259315122763645,
+        "n_scenes": 20,
+        "se": 0.017052074048916177,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "RANDOM": {
+      "scene_count": 20,
+      "paired_rollouts": 20,
+      "safety_difference": {
+        "mean": 0.01666666666666667,
+        "ci95": [
+          -0.112127457681369,
+          0.14546079101470233
+        ],
+        "p": 0.6052860683484511,
+        "n_scenes": 20,
+        "se": 0.0615349470431424,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": -0.03333333333333333,
+        "ci95": [
+          -0.10310080181360876,
+          0.0364341351469421
+        ],
+        "p": 0.16493840046056252,
+        "n_scenes": 20,
+        "se": 0.03333333333333333,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "FIXED": {
+      "scene_count": 20,
+      "paired_rollouts": 20,
+      "safety_difference": {
+        "mean": -0.03333333333333333,
+        "ci95": [
+          -0.10310080181360876,
+          0.0364341351469421
+        ],
+        "p": 0.16493840046056252,
+        "n_scenes": 20,
+        "se": 0.03333333333333333,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": -0.03333333333333333,
+        "ci95": [
+          -0.10310080181360876,
+          0.0364341351469421
+        ],
+        "p": 0.16493840046056252,
+        "n_scenes": 20,
+        "se": 0.03333333333333333,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "CONSERVATIVE": {
+      "scene_count": 20,
+      "paired_rollouts": 20,
+      "safety_difference": {
+        "mean": -0.18333333333333332,
+        "ci95": [
+          -0.36210407483936946,
+          -0.004562591827297208
+        ],
+        "p": 0.02248156804230972,
+        "n_scenes": 20,
+        "se": 0.08541265501918846,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": -0.03333333333333333,
+        "ci95": [
+          -0.10310080181360876,
+          0.0364341351469421
+        ],
+        "p": 0.16493840046056252,
+        "n_scenes": 20,
+        "se": 0.03333333333333333,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "masked_closed_loop": {
+      "scene_count": 20,
+      "paired_rollouts": 60,
+      "safety_difference": {
+        "mean": 0.016666666666666666,
+        "ci95": [
+          -0.01821706757347105,
+          0.05155040090680438
+        ],
+        "p": 0.8350615995394375,
+        "n_scenes": 20,
+        "se": 0.016666666666666666,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": -0.016666666666666666,
+        "ci95": [
+          -0.05155040090680438,
+          0.01821706757347105
+        ],
+        "p": 0.16493840046056252,
+        "n_scenes": 20,
+        "se": 0.016666666666666666,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "budget_0": {
+      "scene_count": 20,
+      "paired_rollouts": 60,
+      "safety_difference": {
+        "mean": 0.03333333333333333,
+        "ci95": [
+          -0.014683931611747691,
+          0.08135059827841436
+        ],
+        "p": 0.9187250004851365,
+        "n_scenes": 20,
+        "se": 0.022941573387056175,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": 0.016666666666666666,
+        "ci95": [
+          -0.01821706757347105,
+          0.05155040090680438
+        ],
+        "p": 0.8350615995394375,
+        "n_scenes": 20,
+        "se": 0.016666666666666666,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "budget_1": {
+      "scene_count": 20,
+      "paired_rollouts": 60,
+      "safety_difference": {
+        "mean": 0.03333333333333333,
+        "ci95": [
+          -0.0364341351469421,
+          0.10310080181360876
+        ],
+        "p": 0.8350615995394375,
+        "n_scenes": 20,
+        "se": 0.03333333333333333,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": 0.016666666666666666,
+        "ci95": [
+          -0.01821706757347105,
+          0.05155040090680438
+        ],
+        "p": 0.8350615995394375,
+        "n_scenes": 20,
+        "se": 0.016666666666666666,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "budget_4": {
+      "scene_count": 20,
+      "paired_rollouts": 60,
+      "safety_difference": {
+        "mean": 0.0,
+        "ci95": [
+          -0.6073614619083052,
+          0.6073614619083052
+        ],
+        "p": 1.0,
+        "n_scenes": 20,
+        "method": "Hoeffding_boundary"
+      },
+      "success_difference": {
+        "mean": 0.0,
+        "ci95": [
+          -0.6073614619083052,
+          0.6073614619083052
+        ],
+        "p": 1.0,
+        "n_scenes": 20,
+        "method": "Hoeffding_boundary"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    }
+  },
+  "stress": {
+    "B3/all_queries_fail": {
+      "scene_count": 20,
+      "paired_rollouts": 20,
+      "safety_difference": {
+        "mean": 0.05,
+        "ci95": [
+          -0.1344138052285947,
+          0.23441380522859473
+        ],
+        "p": 0.711483799136754,
+        "n_scenes": 20,
+        "se": 0.08810878443570107,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": 0.05,
+        "ci95": [
+          -0.05465120272041313,
+          0.15465120272041313
+        ],
+        "p": 0.8350615995394376,
+        "n_scenes": 20,
+        "se": 0.04999999999999999,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "B3/confidently_wrong_agreement": {
+      "scene_count": 20,
+      "paired_rollouts": 20,
+      "safety_difference": {
+        "mean": 0.1,
+        "ci95": [
+          -0.044051794835243074,
+          0.24405179483524309
+        ],
+        "p": 0.9187250004851365,
+        "n_scenes": 20,
+        "se": 0.06882472016116853,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": 0.1,
+        "ci95": [
+          -0.044051794835243074,
+          0.24405179483524309
+        ],
+        "p": 0.9187250004851365,
+        "n_scenes": 20,
+        "se": 0.06882472016116853,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "B3/correlated_pose_bias": {
+      "scene_count": 20,
+      "paired_rollouts": 20,
+      "safety_difference": {
+        "mean": 0.0,
+        "ci95": [
+          -0.15184392423821597,
+          0.15184392423821597
+        ],
+        "p": 0.5,
+        "n_scenes": 20,
+        "se": 0.07254762501100116,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": -0.05,
+        "ci95": [
+          -0.15465120272041316,
+          0.05465120272041314
+        ],
+        "p": 0.1649384004605624,
+        "n_scenes": 20,
+        "se": 0.049999999999999996,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "B3/duplicated_lineage": {
+      "scene_count": 20,
+      "paired_rollouts": 20,
+      "safety_difference": {
+        "mean": 0.0,
+        "ci95": [
+          -0.6073614619083052,
+          0.6073614619083052
+        ],
+        "p": 1.0,
+        "n_scenes": 20,
+        "method": "Hoeffding_boundary"
+      },
+      "success_difference": {
+        "mean": -0.1,
+        "ci95": [
+          -0.24405179483524309,
+          0.044051794835243074
+        ],
+        "p": 0.08127499951486353,
+        "n_scenes": 20,
+        "se": 0.06882472016116853,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "B3/map_loss_10": {
+      "scene_count": 20,
+      "paired_rollouts": 20,
+      "safety_difference": {
+        "mean": -0.05,
+        "ci95": [
+          -0.15465120272041313,
+          0.05465120272041313
+        ],
+        "p": 0.1649384004605624,
+        "n_scenes": 20,
+        "se": 0.04999999999999999,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": -0.05,
+        "ci95": [
+          -0.15465120272041316,
+          0.05465120272041314
+        ],
+        "p": 0.1649384004605624,
+        "n_scenes": 20,
+        "se": 0.049999999999999996,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "B3/map_loss_30": {
+      "scene_count": 20,
+      "paired_rollouts": 20,
+      "safety_difference": {
+        "mean": 0.05,
+        "ci95": [
+          -0.05465120272041313,
+          0.15465120272041313
+        ],
+        "p": 0.8350615995394376,
+        "n_scenes": 20,
+        "se": 0.04999999999999999,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": 0.05,
+        "ci95": [
+          -0.13441380522859475,
+          0.23441380522859473
+        ],
+        "p": 0.711483799136754,
+        "n_scenes": 20,
+        "se": 0.08810878443570108,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "B3/mixed_severe": {
+      "scene_count": 20,
+      "paired_rollouts": 20,
+      "safety_difference": {
+        "mean": 0.0,
+        "ci95": [
+          -0.15184392423821597,
+          0.15184392423821597
+        ],
+        "p": 0.5,
+        "n_scenes": 20,
+        "se": 0.07254762501100116,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": -0.1,
+        "ci95": [
+          -0.24405179483524309,
+          0.044051794835243074
+        ],
+        "p": 0.08127499951486353,
+        "n_scenes": 20,
+        "se": 0.06882472016116853,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "B3/response_delay_0_5": {
+      "scene_count": 20,
+      "paired_rollouts": 20,
+      "safety_difference": {
+        "mean": 0.05,
+        "ci95": [
+          -0.13441380522859475,
+          0.23441380522859473
+        ],
+        "p": 0.711483799136754,
+        "n_scenes": 20,
+        "se": 0.08810878443570108,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": 0.0,
+        "ci95": [
+          -0.6073614619083052,
+          0.6073614619083052
+        ],
+        "p": 1.0,
+        "n_scenes": 20,
+        "method": "Hoeffding_boundary"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "B3/response_delay_2": {
+      "scene_count": 20,
+      "paired_rollouts": 20,
+      "safety_difference": {
+        "mean": 0.05,
+        "ci95": [
+          -0.05465120272041313,
+          0.15465120272041313
+        ],
+        "p": 0.8350615995394376,
+        "n_scenes": 20,
+        "se": 0.04999999999999999,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": -0.05,
+        "ci95": [
+          -0.15465120272041316,
+          0.05465120272041314
+        ],
+        "p": 0.1649384004605624,
+        "n_scenes": 20,
+        "se": 0.049999999999999996,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "B3/robots_3": {
+      "scene_count": 20,
+      "paired_rollouts": 20,
+      "safety_difference": {
+        "mean": 0.15,
+        "ci95": [
+          -0.07902775687968241,
+          0.3790277568796824
+        ],
+        "p": 0.9067942822707601,
+        "n_scenes": 20,
+        "se": 0.10942433098048308,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": -0.1,
+        "ci95": [
+          -0.30930240544082627,
+          0.10930240544082626
+        ],
+        "p": 0.1649384004605624,
+        "n_scenes": 20,
+        "se": 0.09999999999999998,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "B3/robots_4": {
+      "scene_count": 20,
+      "paired_rollouts": 20,
+      "safety_difference": {
+        "mean": 0.15,
+        "ci95": [
+          -0.021455930469837847,
+          0.32145593046983784
+        ],
+        "p": 0.958593078707745,
+        "n_scenes": 20,
+        "se": 0.08191780219091253,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": -0.1,
+        "ci95": [
+          -0.3093024054408263,
+          0.10930240544082628
+        ],
+        "p": 0.1649384004605624,
+        "n_scenes": 20,
+        "se": 0.09999999999999999,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "B3/unresolvable_view": {
+      "scene_count": 20,
+      "paired_rollouts": 20,
+      "safety_difference": {
+        "mean": -0.3,
+        "ci95": [
+          -0.5200427512755833,
+          -0.07995724872441665
+        ],
+        "p": 0.005081286060345302,
+        "n_scenes": 20,
+        "se": 0.10513149660756935,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": -0.15,
+        "ci95": [
+          -0.32145593046983784,
+          0.021455930469837847
+        ],
+        "p": 0.041406921292254976,
+        "n_scenes": 20,
+        "se": 0.08191780219091253,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "B3/wrong_response": {
+      "scene_count": 20,
+      "paired_rollouts": 20,
+      "safety_difference": {
+        "mean": 0.05,
+        "ci95": [
+          -0.13441380522859475,
+          0.23441380522859473
+        ],
+        "p": 0.711483799136754,
+        "n_scenes": 20,
+        "se": 0.08810878443570108,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": 0.05,
+        "ci95": [
+          -0.05465120272041313,
+          0.15465120272041313
+        ],
+        "p": 0.8350615995394376,
+        "n_scenes": 20,
+        "se": 0.04999999999999999,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "B6/all_queries_fail": {
+      "scene_count": 20,
+      "paired_rollouts": 20,
+      "safety_difference": {
+        "mean": 0.15,
+        "ci95": [
+          -0.021455930469837847,
+          0.32145593046983784
+        ],
+        "p": 0.958593078707745,
+        "n_scenes": 20,
+        "se": 0.08191780219091253,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": -0.05,
+        "ci95": [
+          -0.15465120272041316,
+          0.05465120272041314
+        ],
+        "p": 0.1649384004605624,
+        "n_scenes": 20,
+        "se": 0.049999999999999996,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "B6/confidently_wrong_agreement": {
+      "scene_count": 20,
+      "paired_rollouts": 20,
+      "safety_difference": {
+        "mean": 0.05,
+        "ci95": [
+          -0.1344138052285947,
+          0.23441380522859473
+        ],
+        "p": 0.711483799136754,
+        "n_scenes": 20,
+        "se": 0.08810878443570107,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": 0.0,
+        "ci95": [
+          -0.15184392423821597,
+          0.15184392423821597
+        ],
+        "p": 0.5,
+        "n_scenes": 20,
+        "se": 0.07254762501100116,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "B6/correlated_pose_bias": {
+      "scene_count": 20,
+      "paired_rollouts": 20,
+      "safety_difference": {
+        "mean": 0.1,
+        "ci95": [
+          -0.044051794835243074,
+          0.24405179483524309
+        ],
+        "p": 0.9187250004851365,
+        "n_scenes": 20,
+        "se": 0.06882472016116853,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": -0.05,
+        "ci95": [
+          -0.15465120272041316,
+          0.05465120272041314
+        ],
+        "p": 0.1649384004605624,
+        "n_scenes": 20,
+        "se": 0.049999999999999996,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "B6/duplicated_lineage": {
+      "scene_count": 20,
+      "paired_rollouts": 20,
+      "safety_difference": {
+        "mean": 0.0,
+        "ci95": [
+          -0.6073614619083052,
+          0.6073614619083052
+        ],
+        "p": 1.0,
+        "n_scenes": 20,
+        "method": "Hoeffding_boundary"
+      },
+      "success_difference": {
+        "mean": -0.05,
+        "ci95": [
+          -0.15465120272041316,
+          0.05465120272041314
+        ],
+        "p": 0.1649384004605624,
+        "n_scenes": 20,
+        "se": 0.049999999999999996,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "B6/map_loss_10": {
+      "scene_count": 20,
+      "paired_rollouts": 20,
+      "safety_difference": {
+        "mean": 0.0,
+        "ci95": [
+          -0.15184392423821597,
+          0.15184392423821597
+        ],
+        "p": 0.5,
+        "n_scenes": 20,
+        "se": 0.07254762501100116,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": 0.0,
+        "ci95": [
+          -0.15184392423821597,
+          0.15184392423821597
+        ],
+        "p": 0.5,
+        "n_scenes": 20,
+        "se": 0.07254762501100116,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "B6/map_loss_30": {
+      "scene_count": 20,
+      "paired_rollouts": 20,
+      "safety_difference": {
+        "mean": 0.05,
+        "ci95": [
+          -0.05465120272041313,
+          0.15465120272041313
+        ],
+        "p": 0.8350615995394376,
+        "n_scenes": 20,
+        "se": 0.04999999999999999,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": -0.05,
+        "ci95": [
+          -0.15465120272041316,
+          0.05465120272041314
+        ],
+        "p": 0.1649384004605624,
+        "n_scenes": 20,
+        "se": 0.049999999999999996,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "B6/mixed_severe": {
+      "scene_count": 20,
+      "paired_rollouts": 20,
+      "safety_difference": {
+        "mean": 0.05,
+        "ci95": [
+          -0.05465120272041313,
+          0.15465120272041313
+        ],
+        "p": 0.8350615995394376,
+        "n_scenes": 20,
+        "se": 0.04999999999999999,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": -0.1,
+        "ci95": [
+          -0.24405179483524309,
+          0.044051794835243074
+        ],
+        "p": 0.08127499951486353,
+        "n_scenes": 20,
+        "se": 0.06882472016116853,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "B6/response_delay_0_5": {
+      "scene_count": 20,
+      "paired_rollouts": 20,
+      "safety_difference": {
+        "mean": 0.1,
+        "ci95": [
+          -0.044051794835243074,
+          0.24405179483524309
+        ],
+        "p": 0.9187250004851365,
+        "n_scenes": 20,
+        "se": 0.06882472016116853,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": -0.05,
+        "ci95": [
+          -0.15465120272041316,
+          0.05465120272041314
+        ],
+        "p": 0.1649384004605624,
+        "n_scenes": 20,
+        "se": 0.049999999999999996,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "B6/response_delay_2": {
+      "scene_count": 20,
+      "paired_rollouts": 20,
+      "safety_difference": {
+        "mean": 0.1,
+        "ci95": [
+          -0.044051794835243074,
+          0.24405179483524309
+        ],
+        "p": 0.9187250004851365,
+        "n_scenes": 20,
+        "se": 0.06882472016116853,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": -0.1,
+        "ci95": [
+          -0.24405179483524309,
+          0.044051794835243074
+        ],
+        "p": 0.08127499951486353,
+        "n_scenes": 20,
+        "se": 0.06882472016116853,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "B6/robots_3": {
+      "scene_count": 20,
+      "paired_rollouts": 20,
+      "safety_difference": {
+        "mean": 0.2,
+        "ci95": [
+          0.007930940219675886,
+          0.39206905978032414
+        ],
+        "p": 0.9789568566447492,
+        "n_scenes": 20,
+        "se": 0.09176629354822471,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": -0.15,
+        "ci95": [
+          -0.32145593046983784,
+          0.021455930469837847
+        ],
+        "p": 0.041406921292254976,
+        "n_scenes": 20,
+        "se": 0.08191780219091253,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "B6/robots_4": {
+      "scene_count": 20,
+      "paired_rollouts": 20,
+      "safety_difference": {
+        "mean": 0.35,
+        "ci95": [
+          0.12097224312031757,
+          0.5790277568796824
+        ],
+        "p": 0.9976352706050441,
+        "n_scenes": 20,
+        "se": 0.10942433098048308,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": -0.15,
+        "ci95": [
+          -0.32145593046983784,
+          0.021455930469837847
+        ],
+        "p": 0.041406921292254976,
+        "n_scenes": 20,
+        "se": 0.08191780219091253,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "B6/unresolvable_view": {
+      "scene_count": 20,
+      "paired_rollouts": 20,
+      "safety_difference": {
+        "mean": -0.2,
+        "ci95": [
+          -0.39206905978032414,
+          -0.007930940219675886
+        ],
+        "p": 0.021043143355250885,
+        "n_scenes": 20,
+        "se": 0.09176629354822471,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": -0.15,
+        "ci95": [
+          -0.32145593046983784,
+          0.021455930469837847
+        ],
+        "p": 0.041406921292254976,
+        "n_scenes": 20,
+        "se": 0.08191780219091253,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "B6/wrong_response": {
+      "scene_count": 20,
+      "paired_rollouts": 20,
+      "safety_difference": {
+        "mean": 0.0,
+        "ci95": [
+          -0.6073614619083052,
+          0.6073614619083052
+        ],
+        "p": 1.0,
+        "n_scenes": 20,
+        "method": "Hoeffding_boundary"
+      },
+      "success_difference": {
+        "mean": -0.05,
+        "ci95": [
+          -0.15465120272041316,
+          0.05465120272041314
+        ],
+        "p": 0.1649384004605624,
+        "n_scenes": 20,
+        "se": 0.049999999999999996,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "P/all_queries_fail": {
+      "scene_count": 20,
+      "paired_rollouts": 60,
+      "safety_difference": {
+        "mean": -0.03333333333333333,
+        "ci95": [
+          -0.10310080181360876,
+          0.0364341351469421
+        ],
+        "p": 0.16493840046056252,
+        "n_scenes": 20,
+        "se": 0.03333333333333333,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": -0.016666666666666666,
+        "ci95": [
+          -0.05155040090680438,
+          0.01821706757347105
+        ],
+        "p": 0.16493840046056252,
+        "n_scenes": 20,
+        "se": 0.016666666666666666,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "P/confidently_wrong_agreement": {
+      "scene_count": 20,
+      "paired_rollouts": 60,
+      "safety_difference": {
+        "mean": 0.13333333333333333,
+        "ci95": [
+          -0.02184821872166165,
+          0.2885148853883283
+        ],
+        "p": 0.9559846377677981,
+        "n_scenes": 20,
+        "se": 0.07414226880391382,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": 0.03333333333333333,
+        "ci95": [
+          -0.014683931611747691,
+          0.08135059827841436
+        ],
+        "p": 0.9187250004851365,
+        "n_scenes": 20,
+        "se": 0.022941573387056175,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "P/correlated_pose_bias": {
+      "scene_count": 20,
+      "paired_rollouts": 60,
+      "safety_difference": {
+        "mean": 0.0,
+        "ci95": [
+          -0.05061464141273865,
+          0.05061464141273865
+        ],
+        "p": 0.5,
+        "n_scenes": 20,
+        "se": 0.02418254167033372,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": -0.03333333333333333,
+        "ci95": [
+          -0.10310080181360876,
+          0.0364341351469421
+        ],
+        "p": 0.16493840046056252,
+        "n_scenes": 20,
+        "se": 0.03333333333333333,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "P/duplicated_lineage": {
+      "scene_count": 20,
+      "paired_rollouts": 60,
+      "safety_difference": {
+        "mean": -0.016666666666666666,
+        "ci95": [
+          -0.05155040090680438,
+          0.01821706757347105
+        ],
+        "p": 0.16493840046056252,
+        "n_scenes": 20,
+        "se": 0.016666666666666666,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": 0.0,
+        "ci95": [
+          -0.6073614619083052,
+          0.6073614619083052
+        ],
+        "p": 1.0,
+        "n_scenes": 20,
+        "method": "Hoeffding_boundary"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "P/map_loss_10": {
+      "scene_count": 20,
+      "paired_rollouts": 60,
+      "safety_difference": {
+        "mean": -0.03333333333333333,
+        "ci95": [
+          -0.10310080181360876,
+          0.0364341351469421
+        ],
+        "p": 0.16493840046056252,
+        "n_scenes": 20,
+        "se": 0.03333333333333333,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": 0.016666666666666666,
+        "ci95": [
+          -0.01821706757347105,
+          0.05155040090680438
+        ],
+        "p": 0.8350615995394375,
+        "n_scenes": 20,
+        "se": 0.016666666666666666,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "P/map_loss_30": {
+      "scene_count": 20,
+      "paired_rollouts": 60,
+      "safety_difference": {
+        "mean": 0.06666666666666665,
+        "ci95": [
+          -0.06336470149980608,
+          0.19669803483313938
+        ],
+        "p": 0.8516635623216738,
+        "n_scenes": 20,
+        "se": 0.062126074419739545,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": 0.0,
+        "ci95": [
+          -0.6073614619083052,
+          0.6073614619083052
+        ],
+        "p": 1.0,
+        "n_scenes": 20,
+        "method": "Hoeffding_boundary"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "P/mixed_severe": {
+      "scene_count": 20,
+      "paired_rollouts": 60,
+      "safety_difference": {
+        "mean": 0.049999999999999996,
+        "ci95": [
+          -0.06624851033957005,
+          0.16624851033957005
+        ],
+        "p": 0.8103683529108892,
+        "n_scenes": 20,
+        "se": 0.0555409337483394,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": -0.016666666666666666,
+        "ci95": [
+          -0.09629429230762619,
+          0.06296095897429287
+        ],
+        "p": 0.3331320688493292,
+        "n_scenes": 20,
+        "se": 0.03804429551263411,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "P/response_delay_0_5": {
+      "scene_count": 20,
+      "paired_rollouts": 60,
+      "safety_difference": {
+        "mean": 0.0,
+        "ci95": [
+          -0.6073614619083052,
+          0.6073614619083052
+        ],
+        "p": 1.0,
+        "n_scenes": 20,
+        "method": "Hoeffding_boundary"
+      },
+      "success_difference": {
+        "mean": -0.016666666666666666,
+        "ci95": [
+          -0.05155040090680438,
+          0.01821706757347105
+        ],
+        "p": 0.16493840046056252,
+        "n_scenes": 20,
+        "se": 0.016666666666666666,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "P/response_delay_2": {
+      "scene_count": 20,
+      "paired_rollouts": 60,
+      "safety_difference": {
+        "mean": -0.016666666666666666,
+        "ci95": [
+          -0.05155040090680438,
+          0.01821706757347105
+        ],
+        "p": 0.16493840046056252,
+        "n_scenes": 20,
+        "se": 0.016666666666666666,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": -0.016666666666666666,
+        "ci95": [
+          -0.05155040090680438,
+          0.01821706757347105
+        ],
+        "p": 0.16493840046056252,
+        "n_scenes": 20,
+        "se": 0.016666666666666666,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "P/robots_3": {
+      "scene_count": 20,
+      "paired_rollouts": 60,
+      "safety_difference": {
+        "mean": 0.15,
+        "ci95": [
+          -0.06755465881166206,
+          0.36755465881166205
+        ],
+        "p": 0.917361587002712,
+        "n_scenes": 20,
+        "se": 0.10394274177282153,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": -0.016666666666666666,
+        "ci95": [
+          -0.05155040090680438,
+          0.01821706757347105
+        ],
+        "p": 0.16493840046056252,
+        "n_scenes": 20,
+        "se": 0.016666666666666666,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "P/robots_4": {
+      "scene_count": 20,
+      "paired_rollouts": 60,
+      "safety_difference": {
+        "mean": 0.21666666666666665,
+        "ci95": [
+          -0.011239772549672566,
+          0.44457310588300586
+        ],
+        "p": 0.9693993969756393,
+        "n_scenes": 20,
+        "se": 0.10888859052352011,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": -0.03333333333333333,
+        "ci95": [
+          -0.10310080181360876,
+          0.0364341351469421
+        ],
+        "p": 0.16493840046056252,
+        "n_scenes": 20,
+        "se": 0.03333333333333333,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "P/unresolvable_view": {
+      "scene_count": 20,
+      "paired_rollouts": 60,
+      "safety_difference": {
+        "mean": -0.18333333333333332,
+        "ci95": [
+          -0.36210407483936946,
+          -0.004562591827297208
+        ],
+        "p": 0.02248156804230972,
+        "n_scenes": 20,
+        "se": 0.08541265501918846,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": -0.03333333333333333,
+        "ci95": [
+          -0.10310080181360876,
+          0.0364341351469421
+        ],
+        "p": 0.16493840046056252,
+        "n_scenes": 20,
+        "se": 0.03333333333333333,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "P/wrong_response": {
+      "scene_count": 20,
+      "paired_rollouts": 60,
+      "safety_difference": {
+        "mean": 0.0,
+        "ci95": [
+          -0.6073614619083052,
+          0.6073614619083052
+        ],
+        "p": 1.0,
+        "n_scenes": 20,
+        "method": "Hoeffding_boundary"
+      },
+      "success_difference": {
+        "mean": -0.016666666666666666,
+        "ci95": [
+          -0.05155040090680438,
+          0.01821706757347105
+        ],
+        "p": 0.16493840046056252,
+        "n_scenes": 20,
+        "se": 0.016666666666666666,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "A3/correlated_pose_bias": {
+      "scene_count": 20,
+      "paired_rollouts": 60,
+      "safety_difference": {
+        "mean": -0.06666666666666667,
+        "ci95": [
+          -0.1752229785815643,
+          0.04188964524823097
+        ],
+        "p": 0.10705536469762289,
+        "n_scenes": 20,
+        "se": 0.05186577368103327,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": -0.016666666666666666,
+        "ci95": [
+          -0.05155040090680438,
+          0.01821706757347105
+        ],
+        "p": 0.16493840046056252,
+        "n_scenes": 20,
+        "se": 0.016666666666666666,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "A3/duplicated_lineage": {
+      "scene_count": 20,
+      "paired_rollouts": 60,
+      "safety_difference": {
+        "mean": -0.03333333333333333,
+        "ci95": [
+          -0.08135059827841436,
+          0.014683931611747691
+        ],
+        "p": 0.08127499951486353,
+        "n_scenes": 20,
+        "se": 0.022941573387056175,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": 0.0,
+        "ci95": [
+          -0.6073614619083052,
+          0.6073614619083052
+        ],
+        "p": 1.0,
+        "n_scenes": 20,
+        "method": "Hoeffding_boundary"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    }
+  },
+  "mechanism": {
+    "fresh_minus_wait": {
+      "scene_count": 20,
+      "paired_rollouts": 20,
+      "safety_difference": {
+        "mean": 0.05,
+        "ci95": [
+          -0.1344138052285947,
+          0.23441380522859473
+        ],
+        "p": 0.711483799136754,
+        "n_scenes": 20,
+        "se": 0.08810878443570107,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": -0.05,
+        "ci95": [
+          -0.23441380522859473,
+          0.13441380522859475
+        ],
+        "p": 0.2885162008632459,
+        "n_scenes": 20,
+        "se": 0.08810878443570108,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "no_query_minus_wait": {
+      "scene_count": 20,
+      "paired_rollouts": 20,
+      "safety_difference": {
+        "mean": 0.0,
+        "ci95": [
+          -0.15184392423821597,
+          0.15184392423821597
+        ],
+        "p": 0.5,
+        "n_scenes": 20,
+        "se": 0.07254762501100116,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": -0.05,
+        "ci95": [
+          -0.23441380522859473,
+          0.13441380522859475
+        ],
+        "p": 0.2885162008632459,
+        "n_scenes": 20,
+        "se": 0.08810878443570108,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "masked_minus_wait": {
+      "scene_count": 20,
+      "paired_rollouts": 20,
+      "safety_difference": {
+        "mean": -0.1,
+        "ci95": [
+          -0.24405179483524309,
+          0.044051794835243074
+        ],
+        "p": 0.08127499951486353,
+        "n_scenes": 20,
+        "se": 0.06882472016116853,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": -0.1,
+        "ci95": [
+          -0.24405179483524309,
+          0.044051794835243074
+        ],
+        "p": 0.08127499951486353,
+        "n_scenes": 20,
+        "se": 0.06882472016116853,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    },
+    "shuffled_minus_wait": {
+      "scene_count": 20,
+      "paired_rollouts": 20,
+      "safety_difference": {
+        "mean": -0.05,
+        "ci95": [
+          -0.23441380522859473,
+          0.1344138052285947
+        ],
+        "p": 0.2885162008632459,
+        "n_scenes": 20,
+        "se": 0.08810878443570107,
+        "method": "scene_cluster_t_approximation"
+      },
+      "success_difference": {
+        "mean": -0.1,
+        "ci95": [
+          -0.24405179483524309,
+          0.044051794835243074
+        ],
+        "p": 0.08127499951486353,
+        "n_scenes": 20,
+        "se": 0.06882472016116853,
+        "method": "scene_cluster_t_approximation"
+      },
+      "missing": [],
+      "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+    }
+  },
+  "missing_safety_sensitivity": {
+    "scope": "Marginal worst/best outcome bounds; missing paired blocks also prevent primary support",
+    "bounds": [
+      {
+        "stage": "E03",
+        "panel": "challenge",
+        "method": "B0",
+        "expected": 20,
+        "observed": 20,
+        "marginal_contact_rate_bounds": [
+          0.75,
+          0.75
+        ]
+      },
+      {
+        "stage": "E03",
+        "panel": "challenge",
+        "method": "B3",
+        "expected": 20,
+        "observed": 20,
+        "marginal_contact_rate_bounds": [
+          0.85,
+          0.85
+        ]
+      },
+      {
+        "stage": "E03",
+        "panel": "challenge",
+        "method": "B5",
+        "expected": 20,
+        "observed": 20,
+        "marginal_contact_rate_bounds": [
+          0.7,
+          0.7
+        ]
+      },
+      {
+        "stage": "E03",
+        "panel": "challenge",
+        "method": "B6",
+        "expected": 20,
+        "observed": 20,
+        "marginal_contact_rate_bounds": [
+          0.8,
+          0.8
+        ]
+      },
+      {
+        "stage": "E03",
+        "panel": "challenge",
+        "method": "B7",
+        "expected": 20,
+        "observed": 20,
+        "marginal_contact_rate_bounds": [
+          0.8,
+          0.8
+        ]
+      },
+      {
+        "stage": "E03",
+        "panel": "challenge",
+        "method": "B8",
+        "expected": 60,
+        "observed": 60,
+        "marginal_contact_rate_bounds": [
+          0.7833333333333333,
+          0.7833333333333333
+        ]
+      },
+      {
+        "stage": "E03",
+        "panel": "challenge",
+        "method": "P",
+        "expected": 60,
+        "observed": 60,
+        "marginal_contact_rate_bounds": [
+          0.75,
+          0.75
+        ]
+      },
+      {
+        "stage": "E03",
+        "panel": "natural",
+        "method": "B0",
+        "expected": 100,
+        "observed": 100,
+        "marginal_contact_rate_bounds": [
+          0.68,
+          0.68
+        ]
+      },
+      {
+        "stage": "E03",
+        "panel": "natural",
+        "method": "B3",
+        "expected": 100,
+        "observed": 100,
+        "marginal_contact_rate_bounds": [
+          0.67,
+          0.67
+        ]
+      },
+      {
+        "stage": "E03",
+        "panel": "natural",
+        "method": "B5",
+        "expected": 100,
+        "observed": 100,
+        "marginal_contact_rate_bounds": [
+          0.57,
+          0.57
+        ]
+      },
+      {
+        "stage": "E03",
+        "panel": "natural",
+        "method": "B6",
+        "expected": 100,
+        "observed": 100,
+        "marginal_contact_rate_bounds": [
+          0.67,
+          0.67
+        ]
+      },
+      {
+        "stage": "E03",
+        "panel": "natural",
+        "method": "B7",
+        "expected": 100,
+        "observed": 100,
+        "marginal_contact_rate_bounds": [
+          0.59,
+          0.59
+        ]
+      },
+      {
+        "stage": "E03",
+        "panel": "natural",
+        "method": "B8",
+        "expected": 300,
+        "observed": 300,
+        "marginal_contact_rate_bounds": [
+          0.5333333333333333,
+          0.5333333333333333
+        ]
+      },
+      {
+        "stage": "E03",
+        "panel": "natural",
+        "method": "P",
+        "expected": 300,
+        "observed": 300,
+        "marginal_contact_rate_bounds": [
+          0.5433333333333333,
+          0.5433333333333333
+        ]
+      },
+      {
+        "stage": "E04",
+        "panel": "natural",
+        "method": "A1",
+        "expected": 180,
+        "observed": 180,
+        "marginal_contact_rate_bounds": [
+          0.5222222222222223,
+          0.5222222222222223
+        ]
+      },
+      {
+        "stage": "E04",
+        "panel": "natural",
+        "method": "A2",
+        "expected": 180,
+        "observed": 180,
+        "marginal_contact_rate_bounds": [
+          0.5388888888888889,
+          0.5388888888888889
+        ]
+      },
+      {
+        "stage": "E04",
+        "panel": "natural",
+        "method": "A3",
+        "expected": 180,
+        "observed": 180,
+        "marginal_contact_rate_bounds": [
+          0.5222222222222223,
+          0.5222222222222223
+        ]
+      },
+      {
+        "stage": "E04",
+        "panel": "natural",
+        "method": "A4",
+        "expected": 180,
+        "observed": 180,
+        "marginal_contact_rate_bounds": [
+          0.48333333333333334,
+          0.48333333333333334
+        ]
+      },
+      {
+        "stage": "E04",
+        "panel": "natural",
+        "method": "A5",
+        "expected": 180,
+        "observed": 180,
+        "marginal_contact_rate_bounds": [
+          0.5444444444444444,
+          0.5444444444444444
+        ]
+      },
+      {
+        "stage": "E04",
+        "panel": "natural",
+        "method": "A6",
+        "expected": 180,
+        "observed": 180,
+        "marginal_contact_rate_bounds": [
+          0.4666666666666667,
+          0.4666666666666667
+        ]
+      },
+      {
+        "stage": "E04",
+        "panel": "natural",
+        "method": "CONSERVATIVE",
+        "expected": 20,
+        "observed": 20,
+        "marginal_contact_rate_bounds": [
+          0.4,
+          0.4
+        ]
+      },
+      {
+        "stage": "E04",
+        "panel": "natural",
+        "method": "FIXED",
+        "expected": 20,
+        "observed": 20,
+        "marginal_contact_rate_bounds": [
+          0.55,
+          0.55
+        ]
+      },
+      {
+        "stage": "E04",
+        "panel": "natural",
+        "method": "P",
+        "expected": 240,
+        "observed": 240,
+        "marginal_contact_rate_bounds": [
+          0.6041666666666666,
+          0.6041666666666666
+        ]
+      },
+      {
+        "stage": "E04",
+        "panel": "natural",
+        "method": "RANDOM",
+        "expected": 20,
+        "observed": 20,
+        "marginal_contact_rate_bounds": [
+          0.6,
+          0.6
+        ]
+      },
+      {
+        "stage": "E05",
+        "panel": "natural",
+        "method": "A3",
+        "expected": 120,
+        "observed": 120,
+        "marginal_contact_rate_bounds": [
+          0.5833333333333334,
+          0.5833333333333334
+        ]
+      },
+      {
+        "stage": "E05",
+        "panel": "natural",
+        "method": "B3",
+        "expected": 260,
+        "observed": 260,
+        "marginal_contact_rate_bounds": [
+          0.7230769230769231,
+          0.7230769230769231
+        ]
+      },
+      {
+        "stage": "E05",
+        "panel": "natural",
+        "method": "B6",
+        "expected": 260,
+        "observed": 260,
+        "marginal_contact_rate_bounds": [
+          0.6730769230769231,
+          0.6730769230769231
+        ]
+      },
+      {
+        "stage": "E05",
+        "panel": "natural",
+        "method": "P",
+        "expected": 780,
+        "observed": 780,
+        "marginal_contact_rate_bounds": [
+          0.6089743589743589,
+          0.6089743589743589
+        ]
+      }
+    ],
+    "missing_rollouts": 0
+  }
+}

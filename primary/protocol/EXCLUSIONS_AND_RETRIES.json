@@ -1,0 +1,9 @@
+{
+  "policy_failures": "Handled timeouts/fallbacks retained; unhandled crash recorded with safety censored and task failed; never assign zero contact",
+  "infrastructure": "At most one audited missing-only retry with exact code/config; completed rows never repeated or overwritten",
+  "geometry": "Record failed seeded geometry generation; invalidate the complete matched block; no outcome-based replacement",
+  "pairing": "Initial images and environment configuration must agree across methods; failed mechanism predecision/release audit invalidates that block",
+  "missingness": "Incomplete comparisons cannot support the primary joint claim; report worst/best safety bounds",
+  "post_test_fix": "Versioned amendment and matched cohorts; no mixing incompatible implementations",
+  "selection": "All scheduled cases reported, including negative results and late responses"
+}

@@ -1,0 +1,48 @@
+# When Robots Disagree
+
+**SafeBelief** asks whether a robot can reduce prohibited contacts while preserving navigation success by requesting a fresh view when a teammate's visual evidence conflicts with its proposed action.
+
+![SafeBelief sensing, verification and control framework](primary/figures/F01_framework.png)
+
+## What the original study found
+
+Two robots navigated Habitat scenes with a common controller and frozen Qwen2.5-VL-7B-Instruct. Team success required both robots to reach their goals within 30 seconds. The natural panel used 100 paired environmental episodes across 20 scenes. SafeBelief ran three learned seeds per episode. Analysis averages those seeds within each episode and weights scenes equally.
+
+| Method | Runs | Runs with a recorded prohibited contact | Both goals reached |
+| --- | ---: | ---: | ---: |
+| SafeBelief | 300 | 163 | 2 |
+| B3 robust fusion | 100 | 67 | 11 |
+| B6 risk-aware next-best-view | 100 | 67 | 9 |
+| B7 safety-constrained active perception | 100 | 59 | 0 |
+
+The original study did not establish the joint safety and task-success claim. Against B3 and B6, fewer contacts came with lower task success. The B7 comparison was inconclusive. The registered success margin was two percentage points. Support surfaces may have contributed to recorded contacts. The original endpoint is preserved. See the [paired comparisons and confidence intervals](primary/tables/T02_joint_statistics.md), [contact audit](primary/audit/contact_measurement_caveat.json) and [goal-loss investigation](studies/december/GOAL_LOSS_DIAGNOSIS.md).
+
+## Data guide
+
+| Study | Available records | Interpretation |
+| --- | --- | --- |
+| [Original Habitat evaluation](primary/records/primary_4220.jsonl) | 1,320 E03 baseline runs, 1,480 E04 ablation and control runs, 1,420 E05 stress runs | 4,220 primary executions. See the [experiment guide](primary/METHODS_AND_EXPERIMENTS.md) and [figure and table index](primary/FIGURE_AND_TABLE_INDEX.md). |
+| [E07 reproduction](primary/records/reproduction_419.jsonl) | 419 repeated runs | Contact differed in 47 pairs and success in 13. Full visual adjudication remains incomplete. [Comparison](primary/audit/reproduction_comparison.json) |
+| [Development evidence](development/) and [fitted models](inputs/fitted/) | Early probes and interrupted attempts, 1,500 training and calibration samples, 15 fitted checkpoints | The original analyses use only the registered primary cohort. |
+| [December 1 study](studies/december/) | 40 development and replay rows, then 456 of 960 planned held-out rows | Interrupted. See the [missing assignments](studies/december/heldout_credit_stop_status.json) and [reviewed examples](studies/december/reviews/). |
+| [December 5 repair](studies/repair/) | 52 development runs and 187 of 500 planned collection cases | The 184 paired cases yielded 552 branch samples. Three teams arrived before their scheduled decision. Refit and held-out evaluation are incomplete. |
+
+Each line in a December `jobs.jsonl` file is one completed job. Its `rows` array contains one or more episodes. The repair [collection file](studies/repair/groups.jsonl) has one record per completed case, with separate training and calibration splits. The [plan](studies/repair/plan.json) defines all 500 assignments. Keep the two interrupted studies separate from the original results. E06 independent-simulator transfer remains open.
+
+## Reproduce the statistics
+
+From a fresh checkout, use Python 3.10 or later. Verification alone uses the standard library. Recomputing the historical statistics and figures runs on CPU.
+
+```sh
+python reproduce.py --verify-only
+python -m pip install -r requirements.txt
+python reproduce.py --figures
+```
+
+The last command reruns the saved analysis and checks it against the original statistics and group summaries. It writes to a new `reproduced/` directory. Pass `--out another-directory` for subsequent runs. The figure builder also reads archived development and reproduction summaries. [Original protocol](primary/protocol/) · [Simulator adapters](primary/source/adapters/) · [Statistical code](primary/source/analysis/)
+
+## Provenance and data use
+
+The [checksum index](provenance/checksums.json) covers the published evidence. The [duplicate map](provenance/duplicate_paths.json) identifies historical paths sharing one file. The [metadata log](provenance/metadata_changes.json) records original and public digests for redacted paths and cloud identifiers. Hashes quoted inside historical freeze documents refer to the original files. Run archives in the December receipts have a release asset name, byte length and SHA-256. See the [data release](https://github.com/smfatima3/When-Robots-Disagree/releases/tag/habitat-data-v1) for available assets and transfer status.
+
+Scene renders derive from the [Habitat Synthetic Scenes Dataset](https://huggingface.co/datasets/hssd/hssd-hab) by the HSSD authors, under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). The simulator rendered these views with robot cameras, and review panels include overlays. The [scene manifests](inputs/manifests/) specify the revision and asset digests. Obtain the original assets and [Qwen weights](https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct) from their respective publishers.

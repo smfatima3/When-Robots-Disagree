@@ -1,0 +1,20 @@
+{
+  "stage": "E02",
+  "method": "P",
+  "policy_seed": 17,
+  "checkpoint_folder": "/evidence/E02_JOBS/Full_query_models_hina_20261115T012027952873Z/models",
+  "fusion_calibration": "/evidence/E02_JOBS/Fusion_calibration_100states_20261114T054604537959Z/calibration/fusion_calibration.json",
+  "cases": [
+    {
+      "episode_id": "integration_7101_P4",
+      "scene_id": "102344280",
+      "env_seed": 7101,
+      "split": "dev",
+      "panel": "control",
+      "budget": 2,
+      "agents": 4,
+      "team_radius_m": 4.242640687119286
+    }
+  ],
+  "scope": "single fixed development configuration for learned-model wiring, physical team scaling, and sensor-cover measurement; no efficacy tuning"
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "panel": "controlled",
+    "branches": 72,
+    "contacts": 63,
+    "successes": 0,
+    "scope": "One development scene; intervention diagnostics"
+  },
+  {
+    "panel": "natural",
+    "branches": 12,
+    "contacts": 3,
+    "successes": 6,
+    "scope": "Two selected natural development states; diagnostic only"
+  }
+]

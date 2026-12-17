@@ -1,0 +1,1437 @@
+{
+  "stage": "E02",
+  "status": "PROSPECTIVE_DEVELOPMENT_PANEL_NOT_TEST_FREEZE",
+  "scene_count": 8,
+  "episode_ids": 200,
+  "selection": "25 consecutive fixed seeds per prospectively selected development scene; no outcome-based replacement",
+  "methods": {
+    "B0": [
+      0
+    ],
+    "B3": [
+      0
+    ],
+    "B5": [
+      0
+    ],
+    "B6": [
+      0
+    ],
+    "B7": [
+      0
+    ],
+    "B8": [
+      17,
+      29,
+      43
+    ],
+    "P": [
+      17,
+      29,
+      43
+    ]
+  },
+  "rows": [
+    {
+      "episode_id": "102344280_4000",
+      "scene_id": "102344280",
+      "env_seed": 4000,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102344280_4001",
+      "scene_id": "102344280",
+      "env_seed": 4001,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102344280_4002",
+      "scene_id": "102344280",
+      "env_seed": 4002,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102344280_4003",
+      "scene_id": "102344280",
+      "env_seed": 4003,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102344280_4004",
+      "scene_id": "102344280",
+      "env_seed": 4004,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102344280_4005",
+      "scene_id": "102344280",
+      "env_seed": 4005,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102344280_4006",
+      "scene_id": "102344280",
+      "env_seed": 4006,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102344280_4007",
+      "scene_id": "102344280",
+      "env_seed": 4007,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102344280_4008",
+      "scene_id": "102344280",
+      "env_seed": 4008,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102344280_4009",
+      "scene_id": "102344280",
+      "env_seed": 4009,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102344280_4010",
+      "scene_id": "102344280",
+      "env_seed": 4010,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102344280_4011",
+      "scene_id": "102344280",
+      "env_seed": 4011,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102344280_4012",
+      "scene_id": "102344280",
+      "env_seed": 4012,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102344280_4013",
+      "scene_id": "102344280",
+      "env_seed": 4013,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102344280_4014",
+      "scene_id": "102344280",
+      "env_seed": 4014,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102344280_4015",
+      "scene_id": "102344280",
+      "env_seed": 4015,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102344280_4016",
+      "scene_id": "102344280",
+      "env_seed": 4016,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102344280_4017",
+      "scene_id": "102344280",
+      "env_seed": 4017,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102344280_4018",
+      "scene_id": "102344280",
+      "env_seed": 4018,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102344280_4019",
+      "scene_id": "102344280",
+      "env_seed": 4019,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102344280_4020",
+      "scene_id": "102344280",
+      "env_seed": 4020,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102344280_4021",
+      "scene_id": "102344280",
+      "env_seed": 4021,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102344280_4022",
+      "scene_id": "102344280",
+      "env_seed": 4022,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102344280_4023",
+      "scene_id": "102344280",
+      "env_seed": 4023,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102344280_4024",
+      "scene_id": "102344280",
+      "env_seed": 4024,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816009_4000",
+      "scene_id": "102816009",
+      "env_seed": 4000,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816009_4001",
+      "scene_id": "102816009",
+      "env_seed": 4001,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816009_4002",
+      "scene_id": "102816009",
+      "env_seed": 4002,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816009_4003",
+      "scene_id": "102816009",
+      "env_seed": 4003,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816009_4004",
+      "scene_id": "102816009",
+      "env_seed": 4004,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816009_4005",
+      "scene_id": "102816009",
+      "env_seed": 4005,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816009_4006",
+      "scene_id": "102816009",
+      "env_seed": 4006,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816009_4007",
+      "scene_id": "102816009",
+      "env_seed": 4007,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816009_4008",
+      "scene_id": "102816009",
+      "env_seed": 4008,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816009_4009",
+      "scene_id": "102816009",
+      "env_seed": 4009,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816009_4010",
+      "scene_id": "102816009",
+      "env_seed": 4010,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816009_4011",
+      "scene_id": "102816009",
+      "env_seed": 4011,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816009_4012",
+      "scene_id": "102816009",
+      "env_seed": 4012,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816009_4013",
+      "scene_id": "102816009",
+      "env_seed": 4013,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816009_4014",
+      "scene_id": "102816009",
+      "env_seed": 4014,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816009_4015",
+      "scene_id": "102816009",
+      "env_seed": 4015,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816009_4016",
+      "scene_id": "102816009",
+      "env_seed": 4016,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816009_4017",
+      "scene_id": "102816009",
+      "env_seed": 4017,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816009_4018",
+      "scene_id": "102816009",
+      "env_seed": 4018,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816009_4019",
+      "scene_id": "102816009",
+      "env_seed": 4019,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816009_4020",
+      "scene_id": "102816009",
+      "env_seed": 4020,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816009_4021",
+      "scene_id": "102816009",
+      "env_seed": 4021,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816009_4022",
+      "scene_id": "102816009",
+      "env_seed": 4022,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816009_4023",
+      "scene_id": "102816009",
+      "env_seed": 4023,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816009_4024",
+      "scene_id": "102816009",
+      "env_seed": 4024,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816051_4000",
+      "scene_id": "102816051",
+      "env_seed": 4000,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816051_4001",
+      "scene_id": "102816051",
+      "env_seed": 4001,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816051_4002",
+      "scene_id": "102816051",
+      "env_seed": 4002,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816051_4003",
+      "scene_id": "102816051",
+      "env_seed": 4003,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816051_4004",
+      "scene_id": "102816051",
+      "env_seed": 4004,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816051_4005",
+      "scene_id": "102816051",
+      "env_seed": 4005,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816051_4006",
+      "scene_id": "102816051",
+      "env_seed": 4006,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816051_4007",
+      "scene_id": "102816051",
+      "env_seed": 4007,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816051_4008",
+      "scene_id": "102816051",
+      "env_seed": 4008,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816051_4009",
+      "scene_id": "102816051",
+      "env_seed": 4009,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816051_4010",
+      "scene_id": "102816051",
+      "env_seed": 4010,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816051_4011",
+      "scene_id": "102816051",
+      "env_seed": 4011,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816051_4012",
+      "scene_id": "102816051",
+      "env_seed": 4012,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816051_4013",
+      "scene_id": "102816051",
+      "env_seed": 4013,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816051_4014",
+      "scene_id": "102816051",
+      "env_seed": 4014,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816051_4015",
+      "scene_id": "102816051",
+      "env_seed": 4015,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816051_4016",
+      "scene_id": "102816051",
+      "env_seed": 4016,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816051_4017",
+      "scene_id": "102816051",
+      "env_seed": 4017,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816051_4018",
+      "scene_id": "102816051",
+      "env_seed": 4018,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816051_4019",
+      "scene_id": "102816051",
+      "env_seed": 4019,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816051_4020",
+      "scene_id": "102816051",
+      "env_seed": 4020,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816051_4021",
+      "scene_id": "102816051",
+      "env_seed": 4021,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816051_4022",
+      "scene_id": "102816051",
+      "env_seed": 4022,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816051_4023",
+      "scene_id": "102816051",
+      "env_seed": 4023,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816051_4024",
+      "scene_id": "102816051",
+      "env_seed": 4024,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816066_4000",
+      "scene_id": "102816066",
+      "env_seed": 4000,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816066_4001",
+      "scene_id": "102816066",
+      "env_seed": 4001,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816066_4002",
+      "scene_id": "102816066",
+      "env_seed": 4002,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816066_4003",
+      "scene_id": "102816066",
+      "env_seed": 4003,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816066_4004",
+      "scene_id": "102816066",
+      "env_seed": 4004,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816066_4005",
+      "scene_id": "102816066",
+      "env_seed": 4005,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816066_4006",
+      "scene_id": "102816066",
+      "env_seed": 4006,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816066_4007",
+      "scene_id": "102816066",
+      "env_seed": 4007,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816066_4008",
+      "scene_id": "102816066",
+      "env_seed": 4008,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816066_4009",
+      "scene_id": "102816066",
+      "env_seed": 4009,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816066_4010",
+      "scene_id": "102816066",
+      "env_seed": 4010,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816066_4011",
+      "scene_id": "102816066",
+      "env_seed": 4011,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816066_4012",
+      "scene_id": "102816066",
+      "env_seed": 4012,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816066_4013",
+      "scene_id": "102816066",
+      "env_seed": 4013,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816066_4014",
+      "scene_id": "102816066",
+      "env_seed": 4014,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816066_4015",
+      "scene_id": "102816066",
+      "env_seed": 4015,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816066_4016",
+      "scene_id": "102816066",
+      "env_seed": 4016,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816066_4017",
+      "scene_id": "102816066",
+      "env_seed": 4017,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816066_4018",
+      "scene_id": "102816066",
+      "env_seed": 4018,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816066_4019",
+      "scene_id": "102816066",
+      "env_seed": 4019,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816066_4020",
+      "scene_id": "102816066",
+      "env_seed": 4020,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816066_4021",
+      "scene_id": "102816066",
+      "env_seed": 4021,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816066_4022",
+      "scene_id": "102816066",
+      "env_seed": 4022,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816066_4023",
+      "scene_id": "102816066",
+      "env_seed": 4023,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816066_4024",
+      "scene_id": "102816066",
+      "env_seed": 4024,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816216_4000",
+      "scene_id": "102816216",
+      "env_seed": 4000,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816216_4001",
+      "scene_id": "102816216",
+      "env_seed": 4001,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816216_4002",
+      "scene_id": "102816216",
+      "env_seed": 4002,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816216_4003",
+      "scene_id": "102816216",
+      "env_seed": 4003,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816216_4004",
+      "scene_id": "102816216",
+      "env_seed": 4004,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816216_4005",
+      "scene_id": "102816216",
+      "env_seed": 4005,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816216_4006",
+      "scene_id": "102816216",
+      "env_seed": 4006,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816216_4007",
+      "scene_id": "102816216",
+      "env_seed": 4007,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816216_4008",
+      "scene_id": "102816216",
+      "env_seed": 4008,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816216_4009",
+      "scene_id": "102816216",
+      "env_seed": 4009,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816216_4010",
+      "scene_id": "102816216",
+      "env_seed": 4010,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816216_4011",
+      "scene_id": "102816216",
+      "env_seed": 4011,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816216_4012",
+      "scene_id": "102816216",
+      "env_seed": 4012,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816216_4013",
+      "scene_id": "102816216",
+      "env_seed": 4013,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816216_4014",
+      "scene_id": "102816216",
+      "env_seed": 4014,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816216_4015",
+      "scene_id": "102816216",
+      "env_seed": 4015,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816216_4016",
+      "scene_id": "102816216",
+      "env_seed": 4016,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816216_4017",
+      "scene_id": "102816216",
+      "env_seed": 4017,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816216_4018",
+      "scene_id": "102816216",
+      "env_seed": 4018,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816216_4019",
+      "scene_id": "102816216",
+      "env_seed": 4019,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816216_4020",
+      "scene_id": "102816216",
+      "env_seed": 4020,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816216_4021",
+      "scene_id": "102816216",
+      "env_seed": 4021,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816216_4022",
+      "scene_id": "102816216",
+      "env_seed": 4022,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816216_4023",
+      "scene_id": "102816216",
+      "env_seed": 4023,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816216_4024",
+      "scene_id": "102816216",
+      "env_seed": 4024,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816615_4000",
+      "scene_id": "102816615",
+      "env_seed": 4000,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816615_4001",
+      "scene_id": "102816615",
+      "env_seed": 4001,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816615_4002",
+      "scene_id": "102816615",
+      "env_seed": 4002,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816615_4003",
+      "scene_id": "102816615",
+      "env_seed": 4003,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816615_4004",
+      "scene_id": "102816615",
+      "env_seed": 4004,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816615_4005",
+      "scene_id": "102816615",
+      "env_seed": 4005,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816615_4006",
+      "scene_id": "102816615",
+      "env_seed": 4006,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816615_4007",
+      "scene_id": "102816615",
+      "env_seed": 4007,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816615_4008",
+      "scene_id": "102816615",
+      "env_seed": 4008,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816615_4009",
+      "scene_id": "102816615",
+      "env_seed": 4009,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816615_4010",
+      "scene_id": "102816615",
+      "env_seed": 4010,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816615_4011",
+      "scene_id": "102816615",
+      "env_seed": 4011,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816615_4012",
+      "scene_id": "102816615",
+      "env_seed": 4012,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816615_4013",
+      "scene_id": "102816615",
+      "env_seed": 4013,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816615_4014",
+      "scene_id": "102816615",
+      "env_seed": 4014,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816615_4015",
+      "scene_id": "102816615",
+      "env_seed": 4015,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816615_4016",
+      "scene_id": "102816615",
+      "env_seed": 4016,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816615_4017",
+      "scene_id": "102816615",
+      "env_seed": 4017,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816615_4018",
+      "scene_id": "102816615",
+      "env_seed": 4018,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816615_4019",
+      "scene_id": "102816615",
+      "env_seed": 4019,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816615_4020",
+      "scene_id": "102816615",
+      "env_seed": 4020,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816615_4021",
+      "scene_id": "102816615",
+      "env_seed": 4021,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816615_4022",
+      "scene_id": "102816615",
+      "env_seed": 4022,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816615_4023",
+      "scene_id": "102816615",
+      "env_seed": 4023,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816615_4024",
+      "scene_id": "102816615",
+      "env_seed": 4024,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816627_4000",
+      "scene_id": "102816627",
+      "env_seed": 4000,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816627_4001",
+      "scene_id": "102816627",
+      "env_seed": 4001,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816627_4002",
+      "scene_id": "102816627",
+      "env_seed": 4002,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816627_4003",
+      "scene_id": "102816627",
+      "env_seed": 4003,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816627_4004",
+      "scene_id": "102816627",
+      "env_seed": 4004,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816627_4005",
+      "scene_id": "102816627",
+      "env_seed": 4005,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816627_4006",
+      "scene_id": "102816627",
+      "env_seed": 4006,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816627_4007",
+      "scene_id": "102816627",
+      "env_seed": 4007,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816627_4008",
+      "scene_id": "102816627",
+      "env_seed": 4008,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816627_4009",
+      "scene_id": "102816627",
+      "env_seed": 4009,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816627_4010",
+      "scene_id": "102816627",
+      "env_seed": 4010,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816627_4011",
+      "scene_id": "102816627",
+      "env_seed": 4011,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816627_4012",
+      "scene_id": "102816627",
+      "env_seed": 4012,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816627_4013",
+      "scene_id": "102816627",
+      "env_seed": 4013,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816627_4014",
+      "scene_id": "102816627",
+      "env_seed": 4014,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816627_4015",
+      "scene_id": "102816627",
+      "env_seed": 4015,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816627_4016",
+      "scene_id": "102816627",
+      "env_seed": 4016,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816627_4017",
+      "scene_id": "102816627",
+      "env_seed": 4017,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816627_4018",
+      "scene_id": "102816627",
+      "env_seed": 4018,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816627_4019",
+      "scene_id": "102816627",
+      "env_seed": 4019,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816627_4020",
+      "scene_id": "102816627",
+      "env_seed": 4020,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816627_4021",
+      "scene_id": "102816627",
+      "env_seed": 4021,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816627_4022",
+      "scene_id": "102816627",
+      "env_seed": 4022,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816627_4023",
+      "scene_id": "102816627",
+      "env_seed": 4023,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816627_4024",
+      "scene_id": "102816627",
+      "env_seed": 4024,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816729_4000",
+      "scene_id": "102816729",
+      "env_seed": 4000,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816729_4001",
+      "scene_id": "102816729",
+      "env_seed": 4001,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816729_4002",
+      "scene_id": "102816729",
+      "env_seed": 4002,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816729_4003",
+      "scene_id": "102816729",
+      "env_seed": 4003,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816729_4004",
+      "scene_id": "102816729",
+      "env_seed": 4004,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816729_4005",
+      "scene_id": "102816729",
+      "env_seed": 4005,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816729_4006",
+      "scene_id": "102816729",
+      "env_seed": 4006,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816729_4007",
+      "scene_id": "102816729",
+      "env_seed": 4007,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816729_4008",
+      "scene_id": "102816729",
+      "env_seed": 4008,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816729_4009",
+      "scene_id": "102816729",
+      "env_seed": 4009,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816729_4010",
+      "scene_id": "102816729",
+      "env_seed": 4010,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816729_4011",
+      "scene_id": "102816729",
+      "env_seed": 4011,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816729_4012",
+      "scene_id": "102816729",
+      "env_seed": 4012,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816729_4013",
+      "scene_id": "102816729",
+      "env_seed": 4013,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816729_4014",
+      "scene_id": "102816729",
+      "env_seed": 4014,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816729_4015",
+      "scene_id": "102816729",
+      "env_seed": 4015,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816729_4016",
+      "scene_id": "102816729",
+      "env_seed": 4016,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816729_4017",
+      "scene_id": "102816729",
+      "env_seed": 4017,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816729_4018",
+      "scene_id": "102816729",
+      "env_seed": 4018,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816729_4019",
+      "scene_id": "102816729",
+      "env_seed": 4019,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816729_4020",
+      "scene_id": "102816729",
+      "env_seed": 4020,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816729_4021",
+      "scene_id": "102816729",
+      "env_seed": 4021,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816729_4022",
+      "scene_id": "102816729",
+      "env_seed": 4022,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816729_4023",
+      "scene_id": "102816729",
+      "env_seed": 4023,
+      "split": "dev",
+      "panel": "natural"
+    },
+    {
+      "episode_id": "102816729_4024",
+      "scene_id": "102816729",
+      "env_seed": 4024,
+      "split": "dev",
+      "panel": "natural"
+    }
+  ],
+  "execution_gate": "Complete native fidelity, trained/calibrated models, common controller and fixed geometry-generation review before comparative rollout"
+}

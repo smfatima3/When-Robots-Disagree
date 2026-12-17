@@ -1,0 +1,73 @@
+[
+  {
+    "captured": false,
+    "episode": "rss_dev_102344280_801101",
+    "replays": {},
+    "source_decision": [
+      0.0,
+      0.4
+    ],
+    "source_valid": false
+  },
+  {
+    "captured": true,
+    "episode": "rss_dev_102816009_801102",
+    "replays": {
+      "actual_at_capture": {
+        "charged_delay_s": 0.20000000000000018,
+        "contact_after_release": false,
+        "first_command_after_release": [
+          0.0,
+          0.0
+        ],
+        "first_route_after_release": [],
+        "grounded_updates": 1,
+        "pending_observer_contact": false,
+        "pending_team_contact": false,
+        "success": false,
+        "team_contact": false,
+        "valid_reply": true
+      },
+      "actual_measured": {
+        "charged_delay_s": 2.200000000000002,
+        "contact_after_release": false,
+        "first_command_after_release": [
+          0.0,
+          0.0
+        ],
+        "first_route_after_release": [],
+        "grounded_updates": 1,
+        "pending_observer_contact": false,
+        "pending_team_contact": false,
+        "success": false,
+        "team_contact": false,
+        "valid_reply": true
+      }
+    },
+    "source_decision": [
+      0.0,
+      0.4
+    ],
+    "source_valid": true
+  },
+  {
+    "captured": false,
+    "episode": "rss_dev_102816051_801103",
+    "replays": {},
+    "source_decision": [
+      0.044821062564521064,
+      -0.6
+    ],
+    "source_valid": false
+  },
+  {
+    "captured": false,
+    "episode": "rss_dev_102816066_801104",
+    "replays": {},
+    "source_decision": [
+      0.2376550223228828,
+      0.06913187499185636
+    ],
+    "source_valid": false
+  }
+]

@@ -1,0 +1,2587 @@
+{
+  "branches": [
+    "fresh",
+    "wait",
+    "no_query"
+  ],
+  "calibration": "68a7e70b318cddd6f35fcdf204ebd6247c747ef9e9df9eaaf611e9ecfdfb42ca",
+  "cases": [
+    {
+      "scene": "102344022",
+      "seed": 3100000,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100001,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100002,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100003,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100004,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100005,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100006,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100007,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100008,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100009,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100010,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100011,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100012,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100013,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100014,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100015,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100016,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100017,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100018,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100019,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100020,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100021,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100022,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100023,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100024,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100025,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100026,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100027,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100028,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100029,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100030,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100031,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100032,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100033,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100034,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100035,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100036,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100037,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100038,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100039,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100040,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100041,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100042,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100043,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100044,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100045,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100046,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100047,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100048,
+      "split": "train"
+    },
+    {
+      "scene": "102344022",
+      "seed": 3100049,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100100,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100101,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100102,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100103,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100104,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100105,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100106,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100107,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100108,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100109,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100110,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100111,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100112,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100113,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100114,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100115,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100116,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100117,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100118,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100119,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100120,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100121,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100122,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100123,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100124,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100125,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100126,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100127,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100128,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100129,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100130,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100131,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100132,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100133,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100134,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100135,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100136,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100137,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100138,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100139,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100140,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100141,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100142,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100143,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100144,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100145,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100146,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100147,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100148,
+      "split": "train"
+    },
+    {
+      "scene": "102344049",
+      "seed": 3100149,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100200,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100201,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100202,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100203,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100204,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100205,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100206,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100207,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100208,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100209,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100210,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100211,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100212,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100213,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100214,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100215,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100216,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100217,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100218,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100219,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100220,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100221,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100222,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100223,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100224,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100225,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100226,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100227,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100228,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100229,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100230,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100231,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100232,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100233,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100234,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100235,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100236,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100237,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100238,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100239,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100240,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100241,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100242,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100243,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100244,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100245,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100246,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100247,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100248,
+      "split": "train"
+    },
+    {
+      "scene": "102344115",
+      "seed": 3100249,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100300,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100301,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100302,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100303,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100304,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100305,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100306,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100307,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100308,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100309,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100310,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100311,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100312,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100313,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100314,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100315,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100316,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100317,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100318,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100319,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100320,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100321,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100322,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100323,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100324,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100325,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100326,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100327,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100328,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100329,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100330,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100331,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100332,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100333,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100334,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100335,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100336,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100337,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100338,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100339,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100340,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100341,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100342,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100343,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100344,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100345,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100346,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100347,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100348,
+      "split": "train"
+    },
+    {
+      "scene": "102344193",
+      "seed": 3100349,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100400,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100401,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100402,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100403,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100404,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100405,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100406,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100407,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100408,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100409,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100410,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100411,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100412,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100413,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100414,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100415,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100416,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100417,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100418,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100419,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100420,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100421,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100422,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100423,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100424,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100425,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100426,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100427,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100428,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100429,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100430,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100431,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100432,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100433,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100434,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100435,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100436,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100437,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100438,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100439,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100440,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100441,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100442,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100443,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100444,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100445,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100446,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100447,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100448,
+      "split": "train"
+    },
+    {
+      "scene": "102344250",
+      "seed": 3100449,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100500,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100501,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100502,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100503,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100504,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100505,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100506,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100507,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100508,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100509,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100510,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100511,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100512,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100513,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100514,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100515,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100516,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100517,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100518,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100519,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100520,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100521,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100522,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100523,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100524,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100525,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100526,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100527,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100528,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100529,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100530,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100531,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100532,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100533,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100534,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100535,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100536,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100537,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100538,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100539,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100540,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100541,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100542,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100543,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100544,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100545,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100546,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100547,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100548,
+      "split": "train"
+    },
+    {
+      "scene": "102344307",
+      "seed": 3100549,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100600,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100601,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100602,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100603,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100604,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100605,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100606,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100607,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100608,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100609,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100610,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100611,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100612,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100613,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100614,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100615,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100616,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100617,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100618,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100619,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100620,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100621,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100622,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100623,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100624,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100625,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100626,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100627,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100628,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100629,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100630,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100631,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100632,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100633,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100634,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100635,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100636,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100637,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100638,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100639,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100640,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100641,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100642,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100643,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100644,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100645,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100646,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100647,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100648,
+      "split": "train"
+    },
+    {
+      "scene": "102344328",
+      "seed": 3100649,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100700,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100701,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100702,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100703,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100704,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100705,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100706,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100707,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100708,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100709,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100710,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100711,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100712,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100713,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100714,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100715,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100716,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100717,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100718,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100719,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100720,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100721,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100722,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100723,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100724,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100725,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100726,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100727,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100728,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100729,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100730,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100731,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100732,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100733,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100734,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100735,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100736,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100737,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100738,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100739,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100740,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100741,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100742,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100743,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100744,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100745,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100746,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100747,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100748,
+      "split": "train"
+    },
+    {
+      "scene": "102344403",
+      "seed": 3100749,
+      "split": "train"
+    },
+    {
+      "scene": "102344439",
+      "seed": 3200000,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344439",
+      "seed": 3200001,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344439",
+      "seed": 3200002,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344439",
+      "seed": 3200003,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344439",
+      "seed": 3200004,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344439",
+      "seed": 3200005,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344439",
+      "seed": 3200006,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344439",
+      "seed": 3200007,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344439",
+      "seed": 3200008,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344439",
+      "seed": 3200009,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344439",
+      "seed": 3200010,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344439",
+      "seed": 3200011,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344439",
+      "seed": 3200012,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344439",
+      "seed": 3200013,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344439",
+      "seed": 3200014,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344439",
+      "seed": 3200015,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344439",
+      "seed": 3200016,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344439",
+      "seed": 3200017,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344439",
+      "seed": 3200018,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344439",
+      "seed": 3200019,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344439",
+      "seed": 3200020,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344439",
+      "seed": 3200021,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344439",
+      "seed": 3200022,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344439",
+      "seed": 3200023,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344439",
+      "seed": 3200024,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344457",
+      "seed": 3200100,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344457",
+      "seed": 3200101,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344457",
+      "seed": 3200102,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344457",
+      "seed": 3200103,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344457",
+      "seed": 3200104,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344457",
+      "seed": 3200105,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344457",
+      "seed": 3200106,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344457",
+      "seed": 3200107,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344457",
+      "seed": 3200108,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344457",
+      "seed": 3200109,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344457",
+      "seed": 3200110,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344457",
+      "seed": 3200111,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344457",
+      "seed": 3200112,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344457",
+      "seed": 3200113,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344457",
+      "seed": 3200114,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344457",
+      "seed": 3200115,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344457",
+      "seed": 3200116,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344457",
+      "seed": 3200117,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344457",
+      "seed": 3200118,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344457",
+      "seed": 3200119,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344457",
+      "seed": 3200120,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344457",
+      "seed": 3200121,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344457",
+      "seed": 3200122,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344457",
+      "seed": 3200123,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344457",
+      "seed": 3200124,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344469",
+      "seed": 3200200,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344469",
+      "seed": 3200201,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344469",
+      "seed": 3200202,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344469",
+      "seed": 3200203,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344469",
+      "seed": 3200204,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344469",
+      "seed": 3200205,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344469",
+      "seed": 3200206,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344469",
+      "seed": 3200207,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344469",
+      "seed": 3200208,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344469",
+      "seed": 3200209,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344469",
+      "seed": 3200210,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344469",
+      "seed": 3200211,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344469",
+      "seed": 3200212,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344469",
+      "seed": 3200213,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344469",
+      "seed": 3200214,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344469",
+      "seed": 3200215,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344469",
+      "seed": 3200216,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344469",
+      "seed": 3200217,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344469",
+      "seed": 3200218,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344469",
+      "seed": 3200219,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344469",
+      "seed": 3200220,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344469",
+      "seed": 3200221,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344469",
+      "seed": 3200222,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344469",
+      "seed": 3200223,
+      "split": "calibration"
+    },
+    {
+      "scene": "102344469",
+      "seed": 3200224,
+      "split": "calibration"
+    },
+    {
+      "scene": "102815859",
+      "seed": 3200300,
+      "split": "calibration"
+    },
+    {
+      "scene": "102815859",
+      "seed": 3200301,
+      "split": "calibration"
+    },
+    {
+      "scene": "102815859",
+      "seed": 3200302,
+      "split": "calibration"
+    },
+    {
+      "scene": "102815859",
+      "seed": 3200303,
+      "split": "calibration"
+    },
+    {
+      "scene": "102815859",
+      "seed": 3200304,
+      "split": "calibration"
+    },
+    {
+      "scene": "102815859",
+      "seed": 3200305,
+      "split": "calibration"
+    },
+    {
+      "scene": "102815859",
+      "seed": 3200306,
+      "split": "calibration"
+    },
+    {
+      "scene": "102815859",
+      "seed": 3200307,
+      "split": "calibration"
+    },
+    {
+      "scene": "102815859",
+      "seed": 3200308,
+      "split": "calibration"
+    },
+    {
+      "scene": "102815859",
+      "seed": 3200309,
+      "split": "calibration"
+    },
+    {
+      "scene": "102815859",
+      "seed": 3200310,
+      "split": "calibration"
+    },
+    {
+      "scene": "102815859",
+      "seed": 3200311,
+      "split": "calibration"
+    },
+    {
+      "scene": "102815859",
+      "seed": 3200312,
+      "split": "calibration"
+    },
+    {
+      "scene": "102815859",
+      "seed": 3200313,
+      "split": "calibration"
+    },
+    {
+      "scene": "102815859",
+      "seed": 3200314,
+      "split": "calibration"
+    },
+    {
+      "scene": "102815859",
+      "seed": 3200315,
+      "split": "calibration"
+    },
+    {
+      "scene": "102815859",
+      "seed": 3200316,
+      "split": "calibration"
+    },
+    {
+      "scene": "102815859",
+      "seed": 3200317,
+      "split": "calibration"
+    },
+    {
+      "scene": "102815859",
+      "seed": 3200318,
+      "split": "calibration"
+    },
+    {
+      "scene": "102815859",
+      "seed": 3200319,
+      "split": "calibration"
+    },
+    {
+      "scene": "102815859",
+      "seed": 3200320,
+      "split": "calibration"
+    },
+    {
+      "scene": "102815859",
+      "seed": 3200321,
+      "split": "calibration"
+    },
+    {
+      "scene": "102815859",
+      "seed": 3200322,
+      "split": "calibration"
+    },
+    {
+      "scene": "102815859",
+      "seed": 3200323,
+      "split": "calibration"
+    },
+    {
+      "scene": "102815859",
+      "seed": 3200324,
+      "split": "calibration"
+    }
+  ],
+  "deadline_s": 30,
+  "decision_times_s": [
+    4,
+    9,
+    14,
+    19,
+    24
+  ],
+  "eligible": "team still navigating at assigned decision",
+  "no_outcome_based_replacement": true,
+  "prefix": "half of later time assignments have a previous sender-only wait; other prefixes use common navigation",
+  "runtime": {
+    "driver": "NVIDIA A100-SXM4-40GB, 620.70.06",
+    "habitat": "0.3.3",
+    "nvcc": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2024 NVIDIA Corporation\nBuilt on Thu_Mar_28_02:18:24_PDT_2024\nCuda compilation tools, release 12.4, V12.4.131\nBuild cuda_12.4.r12.4/compiler.34097967_0",
+    "torch": "2.6.0+cu124 12.4 4.57.3 1.5.3"
+  },
+  "source": {
+    "adapters/__init__.py": "6e74b93a1b77c14c9ab955f5def52e075b35cd275f4e95b0c86e9de5dc2c71ae",
+    "adapters/active_perception_models.py": "059b89d56d371ea2bc3bce80e1028140ea25828cd90e6ee75eb9e992f9b5084e",
+    "adapters/baseline_objectives.py": "94bb3f699fc875e74c8b06603eadefcbfd87f0f624d092f5b039d3c16755917b",
+    "adapters/branch_snapshot.py": "ac7d84a340c36fb0e28365713a7f2cee1254bb84a62bedb7ff1a1973a506d563",
+    "adapters/colab_oracle.py": "55b809375064e486e80c5c0835b8b87e82cc3e81a87b7ccdb9a5e60e6b91fd5e",
+    "adapters/colab_replay.py": "01b794cf9eb996183867b11eaab99cb2d00eee8bc1b74f5dd1891470c2e667b1",
+    "adapters/common_navigation.py": "74995a67ee296439b68da27ff896bf70fd9383bc758681df198a8338193261d3",
+    "adapters/e00_validation.py": "6567e0bdb827609c1a39dfd44ac6f9fd04e2353b59c710706b8823f140e20e89",
+    "adapters/e01_concurrent.py": "e5b17c33a8e68a12e591bd55e32a39944e1fd85eee2b940d5bb077941060af7d",
+    "adapters/e01_diagnostics.py": "fd69beda820e53f714b5bf73dc40fee05a4d7fd6624a72ec98450dd60cdaae00",
+    "adapters/e01_geometry_audit.py": "cb5552d457b92bbab06934015cbb09eedacfbe723a0cce695b09cb861d450bf8",
+    "adapters/e01_scene_recipe.py": "b03a97b05dc51cd77ad03a4706aa11350f82a872247e5243bd56451206aa2d23",
+    "adapters/e02_collection.py": "c0d982d9c12e63b11d8d76c935ecb70b670f54e174ea9ec7f91a1724515eaee0",
+    "adapters/e02_mapping.py": "3f6b0defeb89765b14ed4d9b991d03967a21f49b244f71d71d5193b359c28626",
+    "adapters/floor_contact_audit.py": "dfd21fc92d93d43215abc53307b8442bda5350960b6b82d320bb19a84b50d0a4",
+    "adapters/gaussian_fisher.py": "a84afd4d370a20b151f40e44e8dc2f465eb959448d7b9ce6a2ad9ca204ec675f",
+    "adapters/goal_actions.py": "be8bcac3d8979c918b8922c7ece913e5b60613ea47f6a498114f6cf21a48be8c",
+    "adapters/goal_branch.py": "d90c5f318d6655a3be3a740d216acba92b41ab2d1759aec51d6834436b0e6b90",
+    "adapters/goal_render.py": "d31ffabd271abe29e82870b53e92e92beb55743bf73e885ebd5d522c1f76bb42",
+    "adapters/gsplat_fisher.py": "baf840fcd2286ce7a99763fa842b40783aad5aaa16f3f964caf72b94ae6c3641",
+    "adapters/habitat_adapter.py": "db48d964ab8c9cfa703b49de02b3513c047f28cfc12685714a10b1b0741374b3",
+    "adapters/isolated_episode.py": "21f687a6c353fea92c8d2b38a170c88ec57e596c63bf333e8d0df45625eca794",
+    "adapters/measurement.py": "04095ce2562a87e5f13804a1fb051c6da13650c1a5209c68e69d23245bc645d6",
+    "adapters/mechanism_rollouts.py": "cfa8e59ef2b781edb8ac8fdd96304f7588f726b09e2c4fe8ef5f2ad7de16ff73",
+    "adapters/mechanism_study.py": "05793fe680b76813f13ad1e8020b00a73345ae97a6a21584a824347a73b28fcb",
+    "adapters/primary_rollout.py": "cbe6f45e902b8853742f1973022a4a9d30988b485dac6fd5def45d04a25664b6",
+    "adapters/query_selection.py": "fa829b3539356f4aa5871d49792b6f33a65c95c3724fe996c51db78fd9c6451a",
+    "adapters/qwen_worker.py": "cb5b893a823075228cc9bc440a67a15cbe1626c7e1b7de869cd6a294b55d56fb",
+    "adapters/rgbd_geometry.py": "bce1ce6166118054f6563bfc6ec53f20bde349655776713b66d959ccaa701205",
+    "adapters/rgbd_icp.py": "71be3745571e019069a11f1e80435e4a77efe3765813160ae1eabf6060242540",
+    "adapters/rgbd_odometry.py": "aba15865b181be69ac4dbd2d05f3dd621f1f69bc09e465d2b89e78219aba7a14",
+    "adapters/rgbd_se3.py": "9268837a437e00f2db38284649d2bd4ff8788a419929be4f863a32cb57b58c45",
+    "adapters/robust_fusion.py": "1cd103effa87aa86312010f37bdaa6617038e9174b5b8f54d5119150e422debe",
+    "adapters/scene_cache.py": "f2253cc39d52d7559efdfa75142af6e7b092a508e552ccb7cd0fe604ed561f44",
+    "adapters/shared_belief.py": "883a5f17b500ebb798f0987ef50656239964348931b79a7b1d04d80b409deedc",
+    "adapters/study_adapter.py": "e049ec420b15fdcaef292598663afddb547ac1d6be2d175bd580fa21b9227e2f",
+    "adapters/study_freeze.py": "949c8223c917802b17643a00ab586a498eba4fc35a5f5f22dec689e08d076422",
+    "adapters/study_metrics.py": "b8144a4f9d9018d9e036ee732d62ce1586c570427330d2a3e1d4a6cbd7e6e15a",
+    "adapters/study_policy_worker.py": "6904148389d91539e019b93da0105d8f9e629d1119050e9d8c07c4193089431a",
+    "adapters/study_rollouts.py": "8c551e093d39ff7fc56048361c4fa0c471ea4752fc121bf2c8e7dca24b19a32d",
+    "adapters/study_stress.py": "abe50fc1c7bf9f50505510893d37f1a0a7142db1a4b8d6eb51eea89024050b0b",
+    "adapters/training_rollouts.py": "8649ce1ea90ae00c67e402393b789c00469abbd760da3892ac08c1f58aba5748",
+    "adapters/value_model.py": "090235a333a4faebcd751a84b5aad7802d701dca0fc6204ec8e327b497778e53",
+    "analysis/__init__.py": "48d5b9857816eca1c576ae910f24e52b423aad2f81c449319fd8260ac3a1a75d",
+    "analysis/b6_rgbd_development.py": "c43624fe8a58ceedfff152ddc64b3f22c3c4aa3c44e27b65c23a73faca9648f4",
+    "analysis/b6_yaw_grid.py": "4b38a9e31f7c5b007b970488f226e18d22eae39f12f65c68c3b23158c5182092",
+    "analysis/calibrate_fusion.py": "5562d75c197bbc91226040985ae64aed42dfb1fb9c9775169b38cfb9f5e37791",
+    "analysis/calibration_diagnostics.py": "5dede2b87c7846de9082ac15197adf89b71c3165b40c9fa8d5480dcf467267c4",
+    "analysis/confirmatory.py": "4c61e566357efe4086e1f3ebd18fadefc403a932ff02327ab99230c3b1ffe8d8",
+    "analysis/e01_actor_audit.py": "14bd92513bcba323478168525d021221f8c2ed9dae137caabfd7bc6098d7708b",
+    "analysis/e01_audit.py": "9524d24d98b4514de2a3b6d02282667dd6bf811f77632f723fe75d0e4d71c042",
+    "analysis/native_resolution_fidelity.py": "0455fbd34e7f4e17e6b3469a6f41cab9821aea35487334e9e31db56dd30de49e",
+    "analysis/natural_conflicts.py": "5b6cc1e68784a1d514bb9e2527a05f385ae25b0f888459f274d6f463417e4e6d",
+    "analysis/power.py": "1eb2f286f8855a4ac9c737e0ce48ac038f32c1eb96151261364a7a66c8c29007",
+    "analysis/prepare_value_data.py": "2b63232bb6f540f25eafef6343e85e64ae953383a37a7f11a79b37e32c75f532",
+    "analysis/primary_results.py": "b9b33f30414f05f73f73b8c0a28eaaecf950f84d1c9aefc518410c1f82c55133",
+    "analysis/train_study_models.py": "39e9d38c4cff4b2123cdefcf883a9ac6791ecc1db0b58e363b02aa5951da1823",
+    "analysis/train_value_development.py": "6c157f2aa65555de42dedbc618901acb41363ad5b74a56181a5664969a3855c6"
+  }
+}

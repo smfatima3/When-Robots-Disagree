@@ -1,0 +1,62 @@
+{
+  "seed": 204,
+  "condition": "restricted_view",
+  "generation_attempts": [
+    {
+      "attempt": 14,
+      "post_obstacle_reachable": true
+    }
+  ],
+  "initial": [
+    [
+      -2.5974507331848145,
+      0.15372097492218018,
+      -3.9409890174865723
+    ],
+    [
+      -2.4941301345825195,
+      0.15372097492218018,
+      -6.732142925262451
+    ]
+  ],
+  "goals": [
+    [
+      -1.2043745517730713,
+      -2.69020938873291
+    ],
+    [
+      -3.6402721405029297,
+      -5.995100498199463
+    ]
+  ],
+  "away_goal": [
+    -3.192720890045166,
+    -4.475454807281494
+  ],
+  "target_id": 137,
+  "target_position": [
+    -1.9009126424789429,
+    0.3499999940395355,
+    -3.315598964691162
+  ],
+  "source": "known inserted obstacle in an existing HSSD scene; controlled panel only",
+  "geometry_generation_uses_policy_outcomes": false,
+  "occluder_support_attempts": [
+    {
+      "fraction": 0.5,
+      "floor_supported": true,
+      "clear": true
+    }
+  ],
+  "occluder_id": 138,
+  "occluder_position": [
+    -2.2496883869171143,
+    0.800000011920929,
+    -3.630363941192627
+  ],
+  "query_scope": "current robot-0 RGB-D viewpoint, no translation; opaque barrier hides target within that query set",
+  "goals_reachable_after_occlusion": [
+    true,
+    true
+  ]
+}

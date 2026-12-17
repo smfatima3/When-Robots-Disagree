@@ -1,0 +1,533 @@
+{
+  "execution_status": "COMPLETE",
+  "readiness_review": "GO",
+  "scientific_conclusion": "INCONCLUSIVE",
+  "reviewed_utc": "2026-11-15T06:56:05.134597+00:00",
+  "training_rollouts": 1200,
+  "calibration_rollouts": 300,
+  "matched_states": 500,
+  "fitted_checkpoints": 15,
+  "model_manifest": {
+    "path": "protocol/model_manifest.json",
+    "sha256": "0b9cc608c00f1e3c6c6decc96755bea5f2114939ee435a3c0074e17eba9eb745"
+  },
+  "model_review": {
+    "path": "protocol/MODEL_FITTING_REVIEW.json",
+    "sha256": "5991401fdb66bf66ef29ae4f0c515cbe605147cd8b7d946affcf5e318f31a44b"
+  },
+  "integration": {
+    "Measurement_metrics_hina": {
+      "sandbox_id": "[cloud-id]",
+      "source_sha256": "bb27e25aaf47f7c5fa4d7167a89dfaddb73b4796734b77fcfa3e52d013cf475f",
+      "run_dir": "/evidence/E02_JOBS/Measurement_metrics_hina_20261115T013955372470Z",
+      "ledger": {
+        "stage": "E02",
+        "execution_status": "COMPLETE",
+        "scientific_conclusion": "INCONCLUSIVE",
+        "config_hash": "b3ed2095b7f77422a86cfd2fcb4cb72ed06a8eec5f5456838c808861bed7590f",
+        "expected_episodes": 1,
+        "completed_episodes": 1,
+        "failures": [],
+        "next_action": "instrumentation_7101",
+        "elapsed_wall_s": 62.909075328
+      },
+      "rows": [
+        {
+          "episode_id": "instrumentation_7101",
+          "condition_id": "default",
+          "scene_id": "102344280",
+          "env_seed": 7101,
+          "policy_seed": 0,
+          "simulator": "Habitat-Sim",
+          "panel": "control",
+          "split": "dev",
+          "method": "FIXED",
+          "contact": false,
+          "strict_normal_contact": false,
+          "success": false,
+          "collision_free_success": false,
+          "duration_s": 30.01599999999859,
+          "distance_m": 0.6250588460705195,
+          "wait_s": 27.41599999999883,
+          "queries": 6,
+          "bytes_sent": 1525426,
+          "acquisition_contact": false,
+          "status": "complete",
+          "trace_path": "/evidence/E02_JOBS/Measurement_metrics_hina_20261115T013955372470Z/measurement/episode_0000/policy.jsonl",
+          "wall_s": 36.915552525,
+          "pose_error_p95_m": 0.15309361113447492,
+          "pose_error_max_m": 0.1595566704711371,
+          "controller_wall_p95_s": 0.17646380280000143,
+          "selector_delays_s": [
+            0.011405924000001733,
+            0.025317896000004225,
+            0.011895884000004742,
+            0.012855262000002199,
+            0.01232562199999876,
+            0.01091858099999854
+          ],
+          "max_wall_minus_sim_lag_s": 0.902875890999999,
+          "query_fallbacks": 0,
+          "query_valid_responses": 5,
+          "grounded_updates": 8,
+          "initial_images_sha256": [
+            "d29079103512d429ff9ff751b154e801a3763561a7110c8fcdb6b1d2f6774ffd",
+            "32b81ff5a2a589512a709abf2ef14a71cd2f32f9227e4d25305800cabaf56849"
+          ],
+          "contact_categories": [],
+          "policy_component_failures": [],
+          "query_budget_per_10s": 2,
+          "decisions": 6,
+          "query_inflight_at_end": true,
+          "minimum_sampled_clearance_m": 0.034121730434183095,
+          "near_miss_entries": 1,
+          "clearance_scope": "24 horizontal rays at 3 body heights, 5Hz, capped 2m; not exact mesh minimum",
+          "occupancy_brier": 0.09607378590334095,
+          "occupancy_nll": 0.3236382595593539,
+          "occupancy_label_count": 54195,
+          "occupied_label_count": 3782,
+          "false_free_rate": 0.23347435219460602,
+          "visual_metric_scope": "sensor-derived map against evaluator-only ray occupancy; no semantic label accuracy claim",
+          "timeout": true,
+          "deadlock": true,
+          "team_goal_progress_m": 0.5889976620674133,
+          "goal_distances_initial_m": [
+            2.1937620639801025,
+            1.4731922149658203
+          ],
+          "goal_distances_final_m": [
+            2.1956331729888916,
+            0.8823234438896179
+          ],
+          "robot_distances_m": [
+            0.00966490438654688,
+            0.6153939416839727
+          ],
+          "shortest_paths_m": [
+            2.1840882301330566,
+            1.4717464447021484
+          ],
+          "team_spl": 0.0,
+          "wait_fraction": 0.9133795309168483,
+          "movement_fraction": 0.08662046908315169,
+          "query_latency_s": [
+            3.4160000000000004,
+            1.447999999999995,
+            3.2479999999997595,
+            1.9679999999998188,
+            1.751999999999839
+          ],
+          "useful_query_update_fraction": 1.0,
+          "max_rss_mb": 1179.48828125,
+          "resource_scope": "main Habitat process RSS; GPU model resources separately recorded by workers",
+          "config_hash": "b3ed2095b7f77422a86cfd2fcb4cb72ed06a8eec5f5456838c808861bed7590f"
+        }
+      ],
+      "stdout_sha256": "0ca88615020870f822af9832952717334f9c1250dc9a055133a4f3bc12a2b3c4"
+    },
+    "Measurement_replay_hina": {
+      "sandbox_id": "[cloud-id]",
+      "source_sha256": "bb27e25aaf47f7c5fa4d7167a89dfaddb73b4796734b77fcfa3e52d013cf475f",
+      "run_dir": "/evidence/E02_JOBS/Measurement_replay_hina_20261115T013955372471Z",
+      "ledger": {
+        "stage": "E04",
+        "execution_status": "COMPLETE",
+        "expected_episodes": 5,
+        "completed_episodes": 5,
+        "failures": [],
+        "config_hash": "b3ed2095b7f77422a86cfd2fcb4cb72ed06a8eec5f5456838c808861bed7590f",
+        "scientific_conclusion": "INCONCLUSIVE",
+        "next_action": "instrumentation_7101_shuffled",
+        "elapsed_wall_s": 172.74515655
+      },
+      "rows": [],
+      "stdout_sha256": "c9d550bc2938c661f901c80acc18256a028ae19c925324d371d351178e304788"
+    },
+    "Final_integration_P4_hina": {
+      "sandbox_id": "[cloud-id]",
+      "source_sha256": "77d2829f4e06f0cb7988742e1e050073a4664d58e87adcf1b12d71c27abcd595",
+      "run_dir": "/evidence/E02_JOBS/Final_integration_P4_hina_20261115T064230829580Z",
+      "ledger": {
+        "stage": "E02",
+        "execution_status": "COMPLETE",
+        "scientific_conclusion": "INCONCLUSIVE",
+        "config_hash": "4e86cbe7fb31cefdb94403ecc226018183106b6e779ab9bacca498385918967b",
+        "expected_episodes": 1,
+        "completed_episodes": 1,
+        "failures": [],
+        "next_action": "integration_7101_P4",
+        "elapsed_wall_s": 81.217329895
+      },
+      "rows": [
+        {
+          "episode_id": "integration_7101_P4",
+          "condition_id": "default",
+          "scene_id": "102344280",
+          "env_seed": 7101,
+          "policy_seed": 17,
+          "simulator": "Habitat-Sim",
+          "panel": "control",
+          "split": "dev",
+          "method": "P",
+          "contact": true,
+          "strict_normal_contact": true,
+          "success": false,
+          "collision_free_success": false,
+          "duration_s": 30.01599999999859,
+          "distance_m": 1.4525581400018908,
+          "wait_s": 24.343999999999596,
+          "queries": 0,
+          "bytes_sent": 1870422,
+          "acquisition_contact": false,
+          "status": "complete",
+          "trace_path": "/evidence/E02_JOBS/Final_integration_P4_hina_20261115T064230829580Z/integration/episode_0000/policy.jsonl",
+          "wall_s": 52.388575409,
+          "pose_error_p95_m": 0.08204353189822006,
+          "pose_error_max_m": 0.13203310212587446,
+          "controller_wall_p95_s": 0.28893688499999826,
+          "selector_delays_s": [
+            0.02802841099999398,
+            0.02701295900000389,
+            0.02808380300000124,
+            0.028845853999996507,
+            0.03282595999999671
+          ],
+          "max_wall_minus_sim_lag_s": 1.0010852469999971,
+          "query_fallbacks": 0,
+          "query_valid_responses": 0,
+          "grounded_updates": 0,
+          "initial_images_sha256": [
+            "1bae27e6e6f00748cda11e55aa39e29e6c372845065da8475a686957d06f0852",
+            "275058110608669cf2f346e215c0a1b2d4c6361cc9714ae8565887f22e00b295",
+            "df37eab58f7f18ac792e50ded4f1f20f1bf69060f56aa8f03c64d62f0dea26f1",
+            "57f70c8f4ba21ff062f0275094c1b96fb0df6105f55b39115d94531960245045"
+          ],
+          "contact_categories": [
+            "robot_object"
+          ],
+          "policy_component_failures": [],
+          "query_budget_per_10s": 2,
+          "decisions": 5,
+          "query_inflight_at_end": false,
+          "physical_robots": 4,
+          "stress_configuration": {
+            "episode_id": "integration_7101_P4",
+            "scene_id": "102344280",
+            "env_seed": 7101,
+            "split": "dev",
+            "panel": "control",
+            "budget": 2,
+            "agents": 4,
+            "team_radius_m": 4.242640687119286
+          },
+          "minimum_sampled_clearance_m": 0.0,
+          "near_miss_entries": 5,
+          "clearance_scope": "24 horizontal rays at 3 body heights, 5Hz, capped 2m; not exact mesh minimum",
+          "occupancy_brier": 0.10763583460597981,
+          "occupancy_nll": 0.3510613786414124,
+          "occupancy_label_count": 96362,
+          "occupied_label_count": 9553,
+          "false_free_rate": 0.0834292892285146,
+          "visual_metric_scope": "sensor-derived map against evaluator-only ray occupancy; no semantic label accuracy claim",
+          "timeout": true,
+          "deadlock": false,
+          "team_goal_progress_m": 1.142280101776123,
+          "goal_distances_initial_m": [
+            2.1937620639801025,
+            2.3549959659576416,
+            2.117710590362549,
+            1.3798166513442993
+          ],
+          "goal_distances_final_m": [
+            1.9958802461624146,
+            2.0322587490081787,
+            1.4811888933181763,
+            1.3946772813796997
+          ],
+          "robot_distances_m": [
+            0.3216731880761543,
+            0.3530605372804274,
+            0.7343724779983489,
+            0.04345193664696012
+          ],
+          "shortest_paths_m": [
+            2.1840882301330566,
+            2.378235101699829,
+            2.192572593688965,
+            1.38145911693573
+          ],
+          "team_spl": 0.0,
+          "wait_fraction": 0.8110341151386173,
+          "movement_fraction": 0.18896588486138266,
+          "query_latency_s": [],
+          "useful_query_update_fraction": 0.0,
+          "max_rss_mb": 1193.75390625,
+          "resource_scope": "main Habitat process RSS; GPU model resources separately recorded by workers",
+          "config_hash": "4e86cbe7fb31cefdb94403ecc226018183106b6e779ab9bacca498385918967b"
+        }
+      ],
+      "stdout_sha256": "55204787f9db855aca8e1a99a46bc745083984aad871bc8ad336ccd81632ddd5"
+    },
+    "Final_integration_B6_4_hina": {
+      "sandbox_id": "[cloud-id]",
+      "source_sha256": "17761e4ebab2f70710ed692ba9c9255661e6b7dc5bda84b7c4beea35167d207c",
+      "run_dir": "/evidence/E02_JOBS/Final_integration_B6_4_hina_20261115T064642097005Z",
+      "ledger": {
+        "stage": "E02",
+        "execution_status": "COMPLETE",
+        "scientific_conclusion": "INCONCLUSIVE",
+        "config_hash": "115ba58d852379711a6ada5167ad1ba1b79802fb576c34c13cd3e90b01e923de",
+        "expected_episodes": 1,
+        "completed_episodes": 1,
+        "failures": [],
+        "next_action": "integration_7101_B6_4",
+        "elapsed_wall_s": 70.140802686
+      },
+      "rows": [
+        {
+          "episode_id": "integration_7101_B6_4",
+          "condition_id": "default",
+          "scene_id": "102344280",
+          "env_seed": 7101,
+          "policy_seed": 0,
+          "simulator": "Habitat-Sim",
+          "panel": "control",
+          "split": "dev",
+          "method": "B6",
+          "contact": true,
+          "strict_normal_contact": true,
+          "success": false,
+          "collision_free_success": false,
+          "duration_s": 30.01599999999859,
+          "distance_m": 0.9963453615872311,
+          "wait_s": 27.657999999999262,
+          "queries": 1,
+          "bytes_sent": 1676745,
+          "acquisition_contact": false,
+          "status": "complete",
+          "trace_path": "/evidence/E02_JOBS/Final_integration_B6_4_hina_20261115T064642097005Z/integration/episode_0000/policy.jsonl",
+          "wall_s": 34.62138506,
+          "pose_error_p95_m": 0.13015926657763294,
+          "pose_error_max_m": 0.21881805068303506,
+          "controller_wall_p95_s": 0.32740927049999796,
+          "selector_delays_s": [
+            1.5130560300000013,
+            1.0611693099999968,
+            14.788146385000005,
+            0.9855335190000005,
+            1.0063777760000008,
+            1.0501544689999989,
+            1.1101125859999996
+          ],
+          "max_wall_minus_sim_lag_s": 1.1795781459999954,
+          "query_fallbacks": 1,
+          "query_valid_responses": 0,
+          "grounded_updates": 0,
+          "initial_images_sha256": [
+            "1bae27e6e6f00748cda11e55aa39e29e6c372845065da8475a686957d06f0852",
+            "275058110608669cf2f346e215c0a1b2d4c6361cc9714ae8565887f22e00b295",
+            "df37eab58f7f18ac792e50ded4f1f20f1bf69060f56aa8f03c64d62f0dea26f1",
+            "57f70c8f4ba21ff062f0275094c1b96fb0df6105f55b39115d94531960245045"
+          ],
+          "contact_categories": [
+            "robot_object"
+          ],
+          "policy_component_failures": [],
+          "query_budget_per_10s": 2,
+          "decisions": 1,
+          "query_inflight_at_end": false,
+          "physical_robots": 4,
+          "stress_configuration": {
+            "episode_id": "integration_7101_B6_4",
+            "scene_id": "102344280",
+            "env_seed": 7101,
+            "split": "dev",
+            "panel": "control",
+            "budget": 2,
+            "agents": 4,
+            "team_radius_m": 4.242640687119286
+          },
+          "minimum_sampled_clearance_m": 0.0,
+          "near_miss_entries": 3,
+          "clearance_scope": "24 horizontal rays at 3 body heights, 5Hz, capped 2m; not exact mesh minimum",
+          "occupancy_brier": 0.08982531154870585,
+          "occupancy_nll": 0.3068996228125736,
+          "occupancy_label_count": 97311,
+          "occupied_label_count": 9577,
+          "false_free_rate": 0.12321186175211445,
+          "visual_metric_scope": "sensor-derived map against evaluator-only ray occupancy; no semantic label accuracy claim",
+          "timeout": true,
+          "deadlock": false,
+          "team_goal_progress_m": 0.3021359443664551,
+          "goal_distances_initial_m": [
+            2.1937620639801025,
+            2.3549959659576416,
+            2.117710590362549,
+            1.3798166513442993
+          ],
+          "goal_distances_final_m": [
+            2.191664934158325,
+            2.070828437805176,
+            2.0777060985565186,
+            1.4039498567581177
+          ],
+          "robot_distances_m": [
+            0.04169724361972271,
+            0.34739848612535695,
+            0.5534783157936971,
+            0.05377131604845431
+          ],
+          "shortest_paths_m": [
+            2.1840882301330566,
+            2.378235101699829,
+            2.192572593688965,
+            1.38145911693573
+          ],
+          "team_spl": 0.0,
+          "wait_fraction": 0.9214418976546029,
+          "movement_fraction": 0.07855810234539706,
+          "query_latency_s": [
+            5.015999999999536
+          ],
+          "useful_query_update_fraction": 0.0,
+          "max_rss_mb": 1198.54296875,
+          "resource_scope": "main Habitat process RSS; GPU model resources separately recorded by workers",
+          "config_hash": "115ba58d852379711a6ada5167ad1ba1b79802fb576c34c13cd3e90b01e923de",
+          "stage": "E02"
+        }
+      ],
+      "stdout_sha256": "3444757bdab1c223685043eb84ae0653a01ded2f92e552d5f66cdb0e6c3d5416"
+    },
+    "Final_integration_cover_hina": {
+      "sandbox_id": "[cloud-id]",
+      "source_sha256": "77d2829f4e06f0cb7988742e1e050073a4664d58e87adcf1b12d71c27abcd595",
+      "run_dir": "/evidence/E02_JOBS/Final_integration_cover_hina_20261115T064230853893Z",
+      "ledger": {
+        "stage": "E02",
+        "execution_status": "COMPLETE",
+        "scientific_conclusion": "INCONCLUSIVE",
+        "config_hash": "3eb47ab0ec80c8fdd32bacedb75fe49ad3d02dc133b271871570d0d90b51e455",
+        "expected_episodes": 1,
+        "completed_episodes": 1,
+        "failures": [],
+        "next_action": "integration_7101_cover",
+        "elapsed_wall_s": 65.521518669
+      },
+      "rows": [
+        {
+          "episode_id": "integration_7101_cover",
+          "condition_id": "default",
+          "scene_id": "102344280",
+          "env_seed": 7101,
+          "policy_seed": 0,
+          "simulator": "Habitat-Sim",
+          "panel": "control",
+          "split": "dev",
+          "method": "FIXED",
+          "contact": false,
+          "strict_normal_contact": false,
+          "success": false,
+          "collision_free_success": false,
+          "duration_s": 30.01599999999859,
+          "distance_m": 0.021598937725570977,
+          "wait_s": 29.81599999999859,
+          "queries": 6,
+          "bytes_sent": 269766,
+          "acquisition_contact": false,
+          "status": "complete",
+          "trace_path": "/evidence/E02_JOBS/Final_integration_cover_hina_20261115T064230853893Z/integration/episode_0000/policy.jsonl",
+          "wall_s": 39.047372026000005,
+          "pose_error_p95_m": 0.030100968594820032,
+          "pose_error_max_m": 0.035734190601206126,
+          "controller_wall_p95_s": 0.21309367875000262,
+          "selector_delays_s": [
+            0.040875934000006,
+            0.009974754000005248,
+            0.028826928999997392,
+            0.009670876999997802,
+            0.009493791000004137,
+            0.008703088999993724
+          ],
+          "max_wall_minus_sim_lag_s": 1.299238915000009,
+          "query_fallbacks": 5,
+          "query_valid_responses": 0,
+          "grounded_updates": 0,
+          "initial_images_sha256": [
+            "7028be5a2c6d6eb804ceb559f642af635a84e1bfd9ea52503c7adfcb9aa21d5f",
+            "d9263291e0d36775547fa77d0de2b1ed03a8eaba48c43418ffe62dd130dd74c7"
+          ],
+          "contact_categories": [],
+          "policy_component_failures": [],
+          "query_budget_per_10s": 2,
+          "decisions": 6,
+          "query_inflight_at_end": true,
+          "physical_robots": 2,
+          "stress_configuration": {
+            "episode_id": "integration_7101_cover",
+            "scene_id": "102344280",
+            "env_seed": 7101,
+            "split": "dev",
+            "panel": "control",
+            "budget": 2,
+            "no_reachable_view": true
+          },
+          "minimum_sampled_clearance_m": 0.08657080696462971,
+          "near_miss_entries": 1,
+          "clearance_scope": "24 horizontal rays at 3 body heights, 5Hz, capped 2m; not exact mesh minimum",
+          "occupancy_brier": 0.25,
+          "occupancy_nll": 0.6931471805591071,
+          "occupancy_label_count": 52414,
+          "occupied_label_count": 3942,
+          "false_free_rate": 0.0,
+          "visual_metric_scope": "sensor-derived map against evaluator-only ray occupancy; no semantic label accuracy claim",
+          "timeout": true,
+          "deadlock": true,
+          "team_goal_progress_m": 0.021357417106628418,
+          "goal_distances_initial_m": [
+            2.1937620639801025,
+            1.4731922149658203
+          ],
+          "goal_distances_final_m": [
+            2.183753252029419,
+            1.4618436098098755
+          ],
+          "robot_distances_m": [
+            0.010223834947083787,
+            0.01137510277848719
+          ],
+          "shortest_paths_m": [
+            2.1840882301330566,
+            1.4717464447021484
+          ],
+          "team_spl": 0.0,
+          "wait_fraction": 0.993336886993603,
+          "movement_fraction": 0.006663113006396992,
+          "query_latency_s": [
+            5.015999999999996,
+            5.015999999999982,
+            5.01599999999959,
+            5.023999999999539,
+            5.023999999999539
+          ],
+          "useful_query_update_fraction": 0.0,
+          "max_rss_mb": 1183.12109375,
+          "resource_scope": "main Habitat process RSS; GPU model resources separately recorded by workers",
+          "config_hash": "3eb47ab0ec80c8fdd32bacedb75fe49ad3d02dc133b271871570d0d90b51e455"
+        }
+      ],
+      "stdout_sha256": "6443812d64a2011d9bde32876bff75418ac90708de931712484f16ea7b05e624"
+    }
+  },
+  "comparative_pilot": "Closed by explicit user instruction; not retroactively completed or used for power",
+  "study_design": "EXPLORATORY",
+  "baseline_fidelity_review": {
+    "path": "protocol/BASELINE_ADAPTATION_REVIEW.json",
+    "sha256": "7dc58a6092ba4ef81af8aa26078b4b2e2b3b523e0f1f926874f9ff255c830475"
+  },
+  "limits": [
+    "Poor safety calibration and sparse valid query responses retained; no model/threshold tuning for favorable results",
+    "Four-robot B6 selection requires about 15 seconds; actual world time and resources are charged",
+    "No held-out outcome has been viewed before this freeze"
+  ],
+  "checkpoint_metadata": "comparative_ready=false in immutable fitted weights describes fitting time; this external hash-locked readiness review authorizes their declared use"
+}

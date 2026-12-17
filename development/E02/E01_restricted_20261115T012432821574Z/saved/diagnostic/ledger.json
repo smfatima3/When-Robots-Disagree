@@ -1,0 +1,13 @@
+{
+  "stage": "E01",
+  "phase": "controlled_reachable_v7_support_fix",
+  "execution_status": "COMPLETE",
+  "shard": 3,
+  "expected_branches": 12,
+  "completed_branches": 12,
+  "failures": [],
+  "config_hash": "5a56eee3be43ea11d5c7b15dc46195255120f68e95e4ae8fc46d8cb6271f022d",
+  "next_action": "audit pairing, correctness of disputed regions, visibility and physical outcomes",
+  "started_unix": 1794705884.732507,
+  "elapsed_wall_s": 420.399678084
+}

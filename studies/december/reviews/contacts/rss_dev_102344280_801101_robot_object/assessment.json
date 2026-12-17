@@ -1,0 +1,5 @@
+{
+  "label": "robot_object",
+  "rationale": "Robot 1 is standing close to a table, and I judge the contact to be robot-object.",
+  "reviewer": "Human reviewer in project chat"
+}

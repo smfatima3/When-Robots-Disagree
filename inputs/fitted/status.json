@@ -1,0 +1,13 @@
+{
+  "execution_status": "COMPLETE",
+  "scientific_conclusion": "INCONCLUSIVE",
+  "comparative_ready": false,
+  "scope": "full-query estimator fitting, not held-out efficacy",
+  "trained_checkpoints": 15,
+  "actual_training_states": 400,
+  "actual_calibration_states": 100,
+  "remaining": [
+    "full baseline/common-harness integration",
+    "frozen test manifest and evidence review"
+  ]
+}

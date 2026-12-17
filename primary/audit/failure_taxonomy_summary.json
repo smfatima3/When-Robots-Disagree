@@ -1,0 +1,20 @@
+{
+  "rows": 855,
+  "P_contact_rows": 828,
+  "P_success_rows": 29,
+  "diagnostic_tag_counts": {
+    "unqueried_disagreement_before_contact": 334,
+    "empty_sensor_derived_path": 613,
+    "deadline_exceeded": 826,
+    "contact_during_query": 458,
+    "invalid_or_late_response_recorded": 494,
+    "queries_without_grounded_updates": 492,
+    "declared_deadlock": 244,
+    "localization_unavailable_stops": 354,
+    "pose_error_p95_exceeds_goal_tolerance": 398,
+    "declared_wrong_response_intervention": 74,
+    "declared_unresolvable_view_condition": 24
+  },
+  "causal_status": "No counterfactual causal adjudication claimed; UNKNOWN retained",
+  "human_annotators": 0
+}

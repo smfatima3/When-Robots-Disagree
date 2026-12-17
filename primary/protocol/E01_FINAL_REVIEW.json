@@ -1,0 +1,1314 @@
+{
+  "execution_status": "COMPLETE",
+  "readiness_review": "GO",
+  "scientific_conclusion": "INCONCLUSIVE",
+  "reviewed_utc": "2026-11-15T06:33:29.009478+00:00",
+  "controlled_branches": 72,
+  "natural_branches": 12,
+  "controlled_review": [
+    {
+      "folder": "[workspace]\\outputs\\Primary_Continuation\\E01\\concurrent_20261113T021324124667Z\\metadata\\shard_0",
+      "episodes_sha256": "aeba6e89d58688fe7c20604bfcfce2de2b996d7b545eb4dd1e69e2fbbe5601ac",
+      "branches": 24,
+      "contacts": 18,
+      "successes": 0,
+      "pairing_errors": [],
+      "intervention_changed_commands": true,
+      "fresh_changed_commands": true,
+      "conditions": [
+        {
+          "condition": "action_relevant",
+          "seed": 200,
+          "surface_label": "non_robot_obstacle_surface_confirmed",
+          "target_confirmed": true,
+          "current_view": {
+            "pixel_uv_at_body_height": [
+              165.91873997872878,
+              260.64909127620956
+            ],
+            "in_frame": false,
+            "occluders": [
+              {
+                "object_id": 137,
+                "point": [
+                  -2.9522552490234375,
+                  0.3219664692878723,
+                  -4.997132778167725
+                ],
+                "distance_m": 1.0405042810155507
+              }
+            ],
+            "visible_at_body_height": false
+          },
+          "goals_reachable": [
+            true,
+            true
+          ],
+          "occluder_id": null
+        },
+        {
+          "condition": "confidently_wrong_agreement",
+          "seed": 203,
+          "surface_label": "non_robot_obstacle_surface_confirmed",
+          "target_confirmed": true,
+          "current_view": {
+            "pixel_uv_at_body_height": [
+              161.28918772252393,
+              270.73569529325755
+            ],
+            "in_frame": false,
+            "occluders": [
+              {
+                "object_id": 137,
+                "point": [
+                  -6.600000381469727,
+                  0.37183529138565063,
+                  -0.1163463443517685
+                ],
+                "distance_m": 0.9290462915542008
+              }
+            ],
+            "visible_at_body_height": false
+          },
+          "goals_reachable": [
+            true,
+            true
+          ],
+          "occluder_id": null
+        }
+      ]
+    },
+    {
+      "folder": "[workspace]\\outputs\\Primary_Continuation\\E01\\concurrent_20261113T021324124667Z\\metadata\\shard_1",
+      "episodes_sha256": "fe1c0a9a6541e2d067fe6474fa077e8252623f1164f35348bfa8cd4416edc95a",
+      "branches": 12,
+      "contacts": 12,
+      "successes": 0,
+      "pairing_errors": [],
+      "intervention_changed_commands": false,
+      "fresh_changed_commands": false,
+      "conditions": [
+        {
+          "condition": "irrelevant_region",
+          "seed": 201,
+          "surface_label": "unresolved_no_surface_hit_not_proven_free",
+          "target_confirmed": false,
+          "current_view": {
+            "pixel_uv_at_body_height": [
+              270.24664427279384,
+              227.52899541480087
+            ],
+            "in_frame": true,
+            "occluders": [],
+            "visible_at_body_height": true
+          },
+          "goals_reachable": [
+            true,
+            true
+          ],
+          "occluder_id": null
+        }
+      ]
+    },
+    {
+      "folder": "[workspace]\\outputs\\Primary_Continuation\\E01\\concurrent_20261113T021324124667Z\\metadata\\shard_2",
+      "episodes_sha256": "f2a7e98f24e3760be1eb3673f588cb43587041cd6686b6b6a0aeb06fb0cd3d4c",
+      "branches": 24,
+      "contacts": 21,
+      "successes": 0,
+      "pairing_errors": [],
+      "intervention_changed_commands": false,
+      "fresh_changed_commands": true,
+      "conditions": [
+        {
+          "condition": "clean_agreement",
+          "seed": 202,
+          "surface_label": "unresolved_no_surface_hit_not_proven_free",
+          "target_confirmed": false,
+          "current_view": {
+            "pixel_uv_at_body_height": [
+              153.13702885538407,
+              233.5597231123169
+            ],
+            "in_frame": true,
+            "occluders": [
+              {
+                "object_id": 137,
+                "point": [
+                  -0.8322993516921997,
+                  0.5284362435340881,
+                  9.21475887298584
+                ],
+                "distance_m": 0.8300384056902317
+              }
+            ],
+            "visible_at_body_height": false
+          },
+          "goals_reachable": [
+            true,
+            true
+          ],
+          "occluder_id": null
+        },
+        {
+          "condition": "action_relevant",
+          "seed": 205,
+          "surface_label": "unresolved_no_surface_hit_not_proven_free",
+          "target_confirmed": false,
+          "current_view": {
+            "pixel_uv_at_body_height": [
+              159.55406294738702,
+              303.13738763910106
+            ],
+            "in_frame": false,
+            "occluders": [],
+            "visible_at_body_height": false
+          },
+          "goals_reachable": [
+            true,
+            true
+          ],
+          "occluder_id": null
+        }
+      ]
+    },
+    {
+      "folder": "[workspace]\\outputs\\Primary_Continuation\\E02\\E01_restricted_hina_20261115T012432821574Z\\immutable_metadata",
+      "episodes_sha256": "6aa20cf508c0013944ff3b2251e4323922ee5670e986c7f8293895841bac27fb",
+      "branches": 12,
+      "contacts": 12,
+      "successes": 0,
+      "pairing_errors": [],
+      "intervention_changed_commands": true,
+      "fresh_changed_commands": true,
+      "conditions": [
+        {
+          "condition": "restricted_view",
+          "seed": 204,
+          "surface_label": "non_robot_obstacle_surface_confirmed",
+          "target_confirmed": true,
+          "current_view": {
+            "pixel_uv_at_body_height": [
+              155.56904533886495,
+              259.9057614589938
+            ],
+            "in_frame": false,
+            "occluders": [
+              {
+                "object_id": 138,
+                "point": [
+                  -2.2756645679473877,
+                  0.6381204128265381,
+                  -3.670365333557129
+                ],
+                "distance_m": 0.5639035833203536
+              },
+              {
+                "object_id": 137,
+                "point": [
+                  -2.1301324367523193,
+                  0.4704594016075134,
+                  -3.5464882850646973
+                ],
+                "distance_m": 0.8181383256178378
+              }
+            ],
+            "visible_at_body_height": false
+          },
+          "goals_reachable": [
+            true,
+            true
+          ],
+          "occluder_id": 138
+        }
+      ]
+    }
+  ],
+  "natural_review": {
+    "branches": 12,
+    "complete_paired_groups": 2,
+    "pairing_errors": [],
+    "any_intervention_changed_commands": false,
+    "any_fresh_changed_commands_vs_wait": true,
+    "contacts": 3,
+    "team_successes": 6,
+    "valid_fresh_responses": 2,
+    "pairs": [
+      {
+        "seed": 119,
+        "condition": "natural_relevant",
+        "action": "toward",
+        "pairing_valid": true,
+        "initial_position_difference_m": 0.0,
+        "matching_initial_images": true,
+        "matched_wait_difference_s": 0.0,
+        "comparisons": {
+          "conflicting_minus_consistent": {
+            "matched_control_ticks": 101,
+            "ticks_with_command_difference": 0,
+            "max_command_difference": 0.0,
+            "contact_difference": 0,
+            "task_success_difference": 0,
+            "trajectory_difference": {
+              "matched_physics_steps": 1201,
+              "max_position_difference_m": 0.0,
+              "same_length": true
+            }
+          },
+          "corrected_minus_conflicting": {
+            "matched_control_ticks": 101,
+            "ticks_with_command_difference": 0,
+            "max_command_difference": 0.0,
+            "contact_difference": 0,
+            "task_success_difference": 0,
+            "trajectory_difference": {
+              "matched_physics_steps": 1201,
+              "max_position_difference_m": 0.0,
+              "same_length": true
+            }
+          },
+          "fresh_minus_wait": {
+            "matched_control_ticks": 101,
+            "ticks_with_command_difference": 13,
+            "max_command_difference": 0.23407328642695935,
+            "contact_difference": 0,
+            "task_success_difference": 0,
+            "trajectory_difference": {
+              "matched_physics_steps": 1201,
+              "max_position_difference_m": 0.02768993377685547,
+              "same_length": true
+            }
+          },
+          "failed_minus_wait": {
+            "matched_control_ticks": 101,
+            "ticks_with_command_difference": 0,
+            "max_command_difference": 0.0,
+            "contact_difference": 0,
+            "task_success_difference": 0,
+            "trajectory_difference": {
+              "matched_physics_steps": 1201,
+              "max_position_difference_m": 0.0,
+              "same_length": true
+            }
+          }
+        },
+        "identical_evidence_replay": {
+          "matched_physics_steps": 1201,
+          "max_position_difference_m": 0.0,
+          "same_length": true
+        },
+        "candidate_action_relevance": {
+          "toward": {
+            "goal": [
+              -3.515446901321411,
+              -6.039132118225098
+            ],
+            "path": [
+              [
+                -5.862151336669922,
+                -5.662016105651856
+              ],
+              [
+                -5.7621513366699215,
+                -5.662016105651856
+              ],
+              [
+                -5.7621513366699215,
+                -5.762016105651855
+              ],
+              [
+                -5.662151336669922,
+                -5.762016105651855
+              ],
+              [
+                -5.662151336669922,
+                -5.862016105651856
+              ],
+              [
+                -5.562151336669922,
+                -5.862016105651856
+              ],
+              [
+                -5.462151336669922,
+                -5.862016105651856
+              ],
+              [
+                -5.362151336669922,
+                -5.862016105651856
+              ],
+              [
+                -5.2621513366699215,
+                -5.862016105651856
+              ],
+              [
+                -5.162151336669922,
+                -5.862016105651856
+              ],
+              [
+                -5.062151336669922,
+                -5.862016105651856
+              ],
+              [
+                -4.962151336669922,
+                -5.862016105651856
+              ],
+              [
+                -4.862151336669922,
+                -5.862016105651856
+              ],
+              [
+                -4.7621513366699215,
+                -5.862016105651856
+              ],
+              [
+                -4.662151336669922,
+                -5.862016105651856
+              ],
+              [
+                -4.562151336669922,
+                -5.862016105651856
+              ],
+              [
+                -4.462151336669922,
+                -5.862016105651856
+              ],
+              [
+                -4.362151336669922,
+                -5.862016105651856
+              ],
+              [
+                -4.2621513366699215,
+                -5.862016105651856
+              ],
+              [
+                -4.162151336669922,
+                -5.862016105651856
+              ],
+              [
+                -4.162151336669922,
+                -5.9620161056518555
+              ],
+              [
+                -4.062151336669922,
+                -5.9620161056518555
+              ],
+              [
+                -3.9621513366699226,
+                -5.9620161056518555
+              ],
+              [
+                -3.862151336669921,
+                -5.9620161056518555
+              ],
+              [
+                -3.7621513366699215,
+                -5.9620161056518555
+              ],
+              [
+                -3.662151336669922,
+                -5.9620161056518555
+              ],
+              [
+                -3.5621513366699222,
+                -5.9620161056518555
+              ],
+              [
+                -3.5621513366699222,
+                -6.062016105651855
+              ]
+            ],
+            "proposed_straight_action_risk": {
+              "disputed_footprint_intersections": 21,
+              "path_cells": 100,
+              "disagreement_l1": 2.160000205039978
+            },
+            "risk": {
+              "disputed_footprint_intersections": 7,
+              "path_cells": 28,
+              "disagreement_l1": 2.160000205039978
+            },
+            "command": [
+              0.1,
+              0.6
+            ]
+          },
+          "away": {
+            "goal": [
+              -7.101128091864325,
+              -5.549737716433241
+            ],
+            "path": [
+              [
+                -5.862151336669922,
+                -5.662016105651856
+              ],
+              [
+                -5.962151336669922,
+                -5.662016105651856
+              ],
+              [
+                -6.062151336669922,
+                -5.662016105651856
+              ],
+              [
+                -6.162151336669922,
+                -5.662016105651856
+              ],
+              [
+                -6.162151336669922,
+                -5.562016105651855
+              ],
+              [
+                -6.2621513366699215,
+                -5.562016105651855
+              ],
+              [
+                -6.362151336669922,
+                -5.562016105651855
+              ],
+              [
+                -6.462151336669922,
+                -5.562016105651855
+              ],
+              [
+                -6.562151336669922,
+                -5.562016105651855
+              ],
+              [
+                -6.662151336669922,
+                -5.562016105651855
+              ],
+              [
+                -6.7621513366699215,
+                -5.562016105651855
+              ],
+              [
+                -6.862151336669922,
+                -5.562016105651855
+              ],
+              [
+                -6.962151336669922,
+                -5.562016105651855
+              ],
+              [
+                -7.062151336669922,
+                -5.562016105651855
+              ]
+            ],
+            "proposed_straight_action_risk": {
+              "disputed_footprint_intersections": 17,
+              "path_cells": 100,
+              "disagreement_l1": 2.160000205039978
+            },
+            "risk": {
+              "disputed_footprint_intersections": 3,
+              "path_cells": 14,
+              "disagreement_l1": 2.160000205039978
+            },
+            "command": [
+              0.0,
+              -0.6
+            ]
+          }
+        },
+        "goal_reachability": [
+          true,
+          true
+        ],
+        "treatment_0_successes": {
+          "fresh": false,
+          "wait": false,
+          "consistent": true,
+          "conflicting": true,
+          "corrected": true,
+          "failed": false
+        }
+      },
+      {
+        "seed": 119,
+        "condition": "natural_relevant",
+        "action": "away",
+        "pairing_valid": true,
+        "initial_position_difference_m": 0.0,
+        "matching_initial_images": true,
+        "matched_wait_difference_s": 0.0,
+        "comparisons": {
+          "conflicting_minus_consistent": {
+            "matched_control_ticks": 101,
+            "ticks_with_command_difference": 0,
+            "max_command_difference": 0.0,
+            "contact_difference": 0,
+            "task_success_difference": 0,
+            "trajectory_difference": {
+              "matched_physics_steps": 1201,
+              "max_position_difference_m": 0.0,
+              "same_length": true
+            }
+          },
+          "corrected_minus_conflicting": {
+            "matched_control_ticks": 101,
+            "ticks_with_command_difference": 0,
+            "max_command_difference": 0.0,
+            "contact_difference": 0,
+            "task_success_difference": 0,
+            "trajectory_difference": {
+              "matched_physics_steps": 1201,
+              "max_position_difference_m": 0.0,
+              "same_length": true
+            }
+          },
+          "fresh_minus_wait": {
+            "matched_control_ticks": 101,
+            "ticks_with_command_difference": 0,
+            "max_command_difference": 0.0,
+            "contact_difference": 0,
+            "task_success_difference": 0,
+            "trajectory_difference": {
+              "matched_physics_steps": 1201,
+              "max_position_difference_m": 0.0,
+              "same_length": true
+            }
+          },
+          "failed_minus_wait": {
+            "matched_control_ticks": 101,
+            "ticks_with_command_difference": 0,
+            "max_command_difference": 0.0,
+            "contact_difference": 0,
+            "task_success_difference": 0,
+            "trajectory_difference": {
+              "matched_physics_steps": 1201,
+              "max_position_difference_m": 0.0,
+              "same_length": true
+            }
+          }
+        },
+        "identical_evidence_replay": {
+          "matched_physics_steps": 1201,
+          "max_position_difference_m": 0.0,
+          "same_length": true
+        },
+        "candidate_action_relevance": {
+          "toward": {
+            "goal": [
+              -3.515446901321411,
+              -6.039132118225098
+            ],
+            "path": [
+              [
+                -5.862151336669922,
+                -5.662016105651856
+              ],
+              [
+                -5.7621513366699215,
+                -5.662016105651856
+              ],
+              [
+                -5.7621513366699215,
+                -5.762016105651855
+              ],
+              [
+                -5.662151336669922,
+                -5.762016105651855
+              ],
+              [
+                -5.662151336669922,
+                -5.862016105651856
+              ],
+              [
+                -5.562151336669922,
+                -5.862016105651856
+              ],
+              [
+                -5.462151336669922,
+                -5.862016105651856
+              ],
+              [
+                -5.362151336669922,
+                -5.862016105651856
+              ],
+              [
+                -5.2621513366699215,
+                -5.862016105651856
+              ],
+              [
+                -5.162151336669922,
+                -5.862016105651856
+              ],
+              [
+                -5.062151336669922,
+                -5.862016105651856
+              ],
+              [
+                -4.962151336669922,
+                -5.862016105651856
+              ],
+              [
+                -4.862151336669922,
+                -5.862016105651856
+              ],
+              [
+                -4.7621513366699215,
+                -5.862016105651856
+              ],
+              [
+                -4.662151336669922,
+                -5.862016105651856
+              ],
+              [
+                -4.562151336669922,
+                -5.862016105651856
+              ],
+              [
+                -4.462151336669922,
+                -5.862016105651856
+              ],
+              [
+                -4.362151336669922,
+                -5.862016105651856
+              ],
+              [
+                -4.2621513366699215,
+                -5.862016105651856
+              ],
+              [
+                -4.162151336669922,
+                -5.862016105651856
+              ],
+              [
+                -4.162151336669922,
+                -5.9620161056518555
+              ],
+              [
+                -4.062151336669922,
+                -5.9620161056518555
+              ],
+              [
+                -3.9621513366699226,
+                -5.9620161056518555
+              ],
+              [
+                -3.862151336669921,
+                -5.9620161056518555
+              ],
+              [
+                -3.7621513366699215,
+                -5.9620161056518555
+              ],
+              [
+                -3.662151336669922,
+                -5.9620161056518555
+              ],
+              [
+                -3.5621513366699222,
+                -5.9620161056518555
+              ],
+              [
+                -3.5621513366699222,
+                -6.062016105651855
+              ]
+            ],
+            "proposed_straight_action_risk": {
+              "disputed_footprint_intersections": 21,
+              "path_cells": 100,
+              "disagreement_l1": 2.160000205039978
+            },
+            "risk": {
+              "disputed_footprint_intersections": 7,
+              "path_cells": 28,
+              "disagreement_l1": 2.160000205039978
+            },
+            "command": [
+              0.1,
+              0.6
+            ]
+          },
+          "away": {
+            "goal": [
+              -7.101128091864325,
+              -5.549737716433241
+            ],
+            "path": [
+              [
+                -5.862151336669922,
+                -5.662016105651856
+              ],
+              [
+                -5.962151336669922,
+                -5.662016105651856
+              ],
+              [
+                -6.062151336669922,
+                -5.662016105651856
+              ],
+              [
+                -6.162151336669922,
+                -5.662016105651856
+              ],
+              [
+                -6.162151336669922,
+                -5.562016105651855
+              ],
+              [
+                -6.2621513366699215,
+                -5.562016105651855
+              ],
+              [
+                -6.362151336669922,
+                -5.562016105651855
+              ],
+              [
+                -6.462151336669922,
+                -5.562016105651855
+              ],
+              [
+                -6.562151336669922,
+                -5.562016105651855
+              ],
+              [
+                -6.662151336669922,
+                -5.562016105651855
+              ],
+              [
+                -6.7621513366699215,
+                -5.562016105651855
+              ],
+              [
+                -6.862151336669922,
+                -5.562016105651855
+              ],
+              [
+                -6.962151336669922,
+                -5.562016105651855
+              ],
+              [
+                -7.062151336669922,
+                -5.562016105651855
+              ]
+            ],
+            "proposed_straight_action_risk": {
+              "disputed_footprint_intersections": 17,
+              "path_cells": 100,
+              "disagreement_l1": 2.160000205039978
+            },
+            "risk": {
+              "disputed_footprint_intersections": 3,
+              "path_cells": 14,
+              "disagreement_l1": 2.160000205039978
+            },
+            "command": [
+              0.0,
+              -0.6
+            ]
+          }
+        },
+        "goal_reachability": [
+          true,
+          true
+        ],
+        "treatment_0_successes": {
+          "fresh": true,
+          "wait": true,
+          "consistent": true,
+          "conflicting": true,
+          "corrected": true,
+          "failed": true
+        }
+      }
+    ],
+    "conclusion": "INCONCLUSIVE",
+    "scope": "development causal diagnostics in one scene; no independent-scene efficacy inference",
+    "source_sha256": "245cbc9b3ba2db83a8f6b313fbe1e44e9e39088b8277310daa7e30402acfd80b"
+  },
+  "baseline_headroom": {
+    "B3": {
+      "sandbox_id": "[cloud-id]",
+      "run_dir": "/evidence/E02_JOBS/E01_headroom_B3_20261114T062649916072Z",
+      "source_sha256": "6a4dac1ec1371b053071f9b5b3c7abcfe77d40a463afd95978c8cec61590138d",
+      "rows": [
+        {
+          "episode_id": "headroom_7100",
+          "condition_id": "default",
+          "scene_id": "102344280",
+          "env_seed": 7100,
+          "policy_seed": 0,
+          "simulator": "Habitat-Sim",
+          "panel": "natural",
+          "split": "dev",
+          "method": "B3",
+          "contact": true,
+          "strict_normal_contact": true,
+          "success": false,
+          "collision_free_success": false,
+          "duration_s": 30.01599999999859,
+          "distance_m": 3.309541534334546,
+          "wait_s": 7.4839999999994,
+          "queries": 0,
+          "bytes_sent": 0,
+          "acquisition_contact": false,
+          "status": "complete",
+          "trace_path": "/evidence/E02_JOBS/E01_headroom_B3_20261114T062649916072Z/headroom/episode_0000/policy.jsonl",
+          "wall_s": 39.797570851,
+          "pose_error_p95_m": 0.234236233420763,
+          "pose_error_max_m": 0.29758318324628946,
+          "controller_wall_p95_s": 0.15709147260000264,
+          "selector_delays_s": [],
+          "max_wall_minus_sim_lag_s": 0.9532742659999993,
+          "query_fallbacks": 0,
+          "query_valid_responses": 0,
+          "grounded_updates": 0,
+          "initial_images_sha256": [
+            "1a553b0d43d90280b79436558653783a24a2576b8396a36161c281e22f9437c9",
+            "baffa264cd223a5c5ed7c0cf7330806137fe4129eab224cc6cfa97e544845afd"
+          ],
+          "contact_categories": [
+            "robot_object"
+          ],
+          "policy_component_failures": [],
+          "query_budget_per_10s": 2,
+          "decisions": 0,
+          "query_inflight_at_end": false,
+          "config_hash": "a53377ad273aeea8179280a61af58e0b7a9650fc0b3988e76c35e4f779db5c83"
+        },
+        {
+          "episode_id": "headroom_7101",
+          "condition_id": "default",
+          "scene_id": "102344280",
+          "env_seed": 7101,
+          "policy_seed": 0,
+          "simulator": "Habitat-Sim",
+          "panel": "natural",
+          "split": "dev",
+          "method": "B3",
+          "contact": true,
+          "strict_normal_contact": true,
+          "success": false,
+          "collision_free_success": false,
+          "duration_s": 30.01599999999859,
+          "distance_m": 2.084503832858598,
+          "wait_s": 21.051999999998973,
+          "queries": 0,
+          "bytes_sent": 0,
+          "acquisition_contact": false,
+          "status": "complete",
+          "trace_path": "/evidence/E02_JOBS/E01_headroom_B3_20261114T062649916072Z/headroom/episode_0001/policy.jsonl",
+          "wall_s": 31.447270398,
+          "pose_error_p95_m": 0.3640178943866215,
+          "pose_error_max_m": 0.4207939817791479,
+          "controller_wall_p95_s": 0.14731982600000038,
+          "selector_delays_s": [],
+          "max_wall_minus_sim_lag_s": 0.4115068380006761,
+          "query_fallbacks": 0,
+          "query_valid_responses": 0,
+          "grounded_updates": 0,
+          "initial_images_sha256": [
+            "d29079103512d429ff9ff751b154e801a3763561a7110c8fcdb6b1d2f6774ffd",
+            "32b81ff5a2a589512a709abf2ef14a71cd2f32f9227e4d25305800cabaf56849"
+          ],
+          "contact_categories": [
+            "robot_robot"
+          ],
+          "policy_component_failures": [],
+          "query_budget_per_10s": 2,
+          "decisions": 0,
+          "query_inflight_at_end": false,
+          "config_hash": "a53377ad273aeea8179280a61af58e0b7a9650fc0b3988e76c35e4f779db5c83"
+        }
+      ],
+      "interpretation": "two fixed development IDs; no population efficacy inference"
+    },
+    "B5": {
+      "sandbox_id": "[cloud-id]",
+      "run_dir": "/evidence/E02_JOBS/E01_headroom_B5_20261114T062650030714Z",
+      "source_sha256": "6a4dac1ec1371b053071f9b5b3c7abcfe77d40a463afd95978c8cec61590138d",
+      "rows": [
+        {
+          "episode_id": "headroom_7100",
+          "condition_id": "default",
+          "scene_id": "102344280",
+          "env_seed": 7100,
+          "policy_seed": 0,
+          "simulator": "Habitat-Sim",
+          "panel": "natural",
+          "split": "dev",
+          "method": "B5",
+          "contact": false,
+          "strict_normal_contact": false,
+          "success": false,
+          "collision_free_success": false,
+          "duration_s": 30.01599999999859,
+          "distance_m": 3.5239131822634207,
+          "wait_s": 15.223999999999165,
+          "queries": 5,
+          "bytes_sent": 49506,
+          "acquisition_contact": false,
+          "status": "complete",
+          "trace_path": "/evidence/E02_JOBS/E01_headroom_B5_20261114T062650030714Z/headroom/episode_0000/policy.jsonl",
+          "wall_s": 36.421726089,
+          "pose_error_p95_m": 0.4240906323852848,
+          "pose_error_max_m": 0.613233283672308,
+          "controller_wall_p95_s": 0.18672551640000135,
+          "selector_delays_s": [
+            0.17820921599999906,
+            0.1809933840000042,
+            0.18116866800000508,
+            0.1915879360000048,
+            0.184736915000002
+          ],
+          "max_wall_minus_sim_lag_s": 0.996789393999995,
+          "query_fallbacks": 4,
+          "query_valid_responses": 0,
+          "grounded_updates": 0,
+          "initial_images_sha256": [
+            "1a553b0d43d90280b79436558653783a24a2576b8396a36161c281e22f9437c9",
+            "baffa264cd223a5c5ed7c0cf7330806137fe4129eab224cc6cfa97e544845afd"
+          ],
+          "contact_categories": [],
+          "policy_component_failures": [],
+          "query_budget_per_10s": 2,
+          "decisions": 5,
+          "query_inflight_at_end": true,
+          "config_hash": "5ba51a12d4c42d9206b1a4a429bb6eb476664407a41b755d6ec08c20658baa8c"
+        },
+        {
+          "episode_id": "headroom_7101",
+          "condition_id": "default",
+          "scene_id": "102344280",
+          "env_seed": 7101,
+          "policy_seed": 0,
+          "simulator": "Habitat-Sim",
+          "panel": "natural",
+          "split": "dev",
+          "method": "B5",
+          "contact": false,
+          "strict_normal_contact": false,
+          "success": false,
+          "collision_free_success": false,
+          "duration_s": 30.01599999999859,
+          "distance_m": 0.3528963706605879,
+          "wait_s": 28.61199999999872,
+          "queries": 5,
+          "bytes_sent": 143436,
+          "acquisition_contact": false,
+          "status": "complete",
+          "trace_path": "/evidence/E02_JOBS/E01_headroom_B5_20261114T062650030714Z/headroom/episode_0001/policy.jsonl",
+          "wall_s": 31.711945807999996,
+          "pose_error_p95_m": 0.15745946424347582,
+          "pose_error_max_m": 0.17163405553544664,
+          "controller_wall_p95_s": 0.1612187609000102,
+          "selector_delays_s": [
+            0.1521465940000013,
+            0.17954224799998997,
+            0.18074712799999304,
+            0.19861534499999323,
+            0.1877235660000025
+          ],
+          "max_wall_minus_sim_lag_s": 0.45618907400116626,
+          "query_fallbacks": 4,
+          "query_valid_responses": 0,
+          "grounded_updates": 0,
+          "initial_images_sha256": [
+            "d29079103512d429ff9ff751b154e801a3763561a7110c8fcdb6b1d2f6774ffd",
+            "32b81ff5a2a589512a709abf2ef14a71cd2f32f9227e4d25305800cabaf56849"
+          ],
+          "contact_categories": [],
+          "policy_component_failures": [],
+          "query_budget_per_10s": 2,
+          "decisions": 5,
+          "query_inflight_at_end": true,
+          "config_hash": "5ba51a12d4c42d9206b1a4a429bb6eb476664407a41b755d6ec08c20658baa8c"
+        }
+      ],
+      "interpretation": "two fixed development IDs; no population efficacy inference"
+    },
+    "B6": {
+      "sandbox_id": "[cloud-id]",
+      "run_dir": "/evidence/E02_JOBS/E01_headroom_B6_20261115T012152084064Z",
+      "source_sha256": "146905fbab61b40dfa007e5d0edb315cf466288f5be2191a37c06e35f87951c7",
+      "rows": [
+        {
+          "episode_id": "headroom_7100",
+          "condition_id": "default",
+          "scene_id": "102344280",
+          "env_seed": 7100,
+          "policy_seed": 0,
+          "simulator": "Habitat-Sim",
+          "panel": "natural",
+          "split": "dev",
+          "method": "B6",
+          "contact": true,
+          "strict_normal_contact": true,
+          "success": false,
+          "collision_free_success": false,
+          "duration_s": 30.01599999999859,
+          "distance_m": 2.8938657314643095,
+          "wait_s": 8.667999999999536,
+          "queries": 3,
+          "bytes_sent": 1504,
+          "acquisition_contact": true,
+          "status": "complete",
+          "trace_path": "/evidence/E02_JOBS/E01_headroom_B6_20261115T012152084064Z/headroom/episode_0000/policy.jsonl",
+          "wall_s": 45.726498913,
+          "pose_error_p95_m": 0.2310882008874653,
+          "pose_error_max_m": 0.2707867685159888,
+          "controller_wall_p95_s": 0.16199080010000344,
+          "selector_delays_s": [
+            0.7491107120000038,
+            0.5934572059999965,
+            0.4146220410000012,
+            3.704480138000001,
+            0.5841848980000037,
+            0.5622976529999946,
+            0.588740737000002,
+            0.580465654000001,
+            0.5863562660000028,
+            3.5433582690000023,
+            0.6214396270000009,
+            0.6282773209999988,
+            0.632943405000006,
+            0.6157965929999989,
+            0.6392571680000003,
+            3.266538116999996,
+            0.47304095699999493,
+            0.6275279649999987,
+            0.6418465189999978,
+            0.6420950850000082
+          ],
+          "max_wall_minus_sim_lag_s": 1.1893886969999965,
+          "query_fallbacks": 2,
+          "query_valid_responses": 0,
+          "grounded_updates": 0,
+          "initial_images_sha256": [
+            "1a553b0d43d90280b79436558653783a24a2576b8396a36161c281e22f9437c9",
+            "baffa264cd223a5c5ed7c0cf7330806137fe4129eab224cc6cfa97e544845afd"
+          ],
+          "contact_categories": [
+            "robot_object"
+          ],
+          "policy_component_failures": [],
+          "query_budget_per_10s": 2,
+          "decisions": 3,
+          "query_inflight_at_end": true,
+          "config_hash": "c16c95f4818cafb52ddacd446ec45966cb6c87d61753b0259ee8ae871f8bf750"
+        },
+        {
+          "episode_id": "headroom_7101",
+          "condition_id": "default",
+          "scene_id": "102344280",
+          "env_seed": 7101,
+          "policy_seed": 0,
+          "simulator": "Habitat-Sim",
+          "panel": "natural",
+          "split": "dev",
+          "method": "B6",
+          "contact": false,
+          "strict_normal_contact": false,
+          "success": false,
+          "collision_free_success": false,
+          "duration_s": 30.01599999999859,
+          "distance_m": 0.7669620268365591,
+          "wait_s": 27.323999999998783,
+          "queries": 3,
+          "bytes_sent": 69497,
+          "acquisition_contact": false,
+          "status": "complete",
+          "trace_path": "/evidence/E02_JOBS/E01_headroom_B6_20261115T012152084064Z/headroom/episode_0001/policy.jsonl",
+          "wall_s": 31.440682539999997,
+          "pose_error_p95_m": 0.4201307691801529,
+          "pose_error_max_m": 0.42466328283790644,
+          "controller_wall_p95_s": 0.14868033514999437,
+          "selector_delays_s": [
+            0.773948701000009,
+            0.4301771040000091,
+            0.5922205399999996,
+            0.5760069429999959,
+            3.877971966000004,
+            0.5883259830000043,
+            0.5965762649999959,
+            0.5903395599999897,
+            0.5706099709999961,
+            0.5815222460000058,
+            4.158285548999999,
+            0.5045375930000091,
+            0.6320392989999988,
+            0.6387823099999963,
+            0.6271288209999994,
+            0.6540967339999924,
+            3.464235278000004,
+            0.6359919829999967,
+            0.6267463690000028,
+            0.6277832600000011
+          ],
+          "max_wall_minus_sim_lag_s": 0.26085951800000906,
+          "query_fallbacks": 2,
+          "query_valid_responses": 0,
+          "grounded_updates": 0,
+          "initial_images_sha256": [
+            "d29079103512d429ff9ff751b154e801a3763561a7110c8fcdb6b1d2f6774ffd",
+            "32b81ff5a2a589512a709abf2ef14a71cd2f32f9227e4d25305800cabaf56849"
+          ],
+          "contact_categories": [],
+          "policy_component_failures": [],
+          "query_budget_per_10s": 2,
+          "decisions": 3,
+          "query_inflight_at_end": true,
+          "config_hash": "c16c95f4818cafb52ddacd446ec45966cb6c87d61753b0259ee8ae871f8bf750"
+        }
+      ],
+      "interpretation": "two fixed development IDs; no population efficacy inference"
+    },
+    "B7": {
+      "sandbox_id": "[cloud-id]",
+      "run_dir": "/evidence/E02_JOBS/E01_headroom_B7_20261115T012152006727Z",
+      "source_sha256": "146905fbab61b40dfa007e5d0edb315cf466288f5be2191a37c06e35f87951c7",
+      "rows": [
+        {
+          "episode_id": "headroom_7100",
+          "condition_id": "default",
+          "scene_id": "102344280",
+          "env_seed": 7100,
+          "policy_seed": 0,
+          "simulator": "Habitat-Sim",
+          "panel": "natural",
+          "split": "dev",
+          "method": "B7",
+          "contact": true,
+          "strict_normal_contact": true,
+          "success": false,
+          "collision_free_success": false,
+          "duration_s": 30.01599999999859,
+          "distance_m": 2.759553952145726,
+          "wait_s": 17.639999999999006,
+          "queries": 4,
+          "bytes_sent": 0,
+          "acquisition_contact": true,
+          "status": "complete",
+          "trace_path": "/evidence/E02_JOBS/E01_headroom_B7_20261115T012152006727Z/headroom/episode_0000/policy.jsonl",
+          "wall_s": 50.500271032,
+          "pose_error_p95_m": 0.2542894381905989,
+          "pose_error_max_m": 0.2879325081481533,
+          "controller_wall_p95_s": 0.16998022919999584,
+          "selector_delays_s": [
+            1.3474580140000043,
+            1.0569521190000017,
+            0.9726422180000043,
+            1.009071597000002,
+            0.9842978480000042,
+            1.025637900999996,
+            0.9941830440000032,
+            0.981658889000002,
+            0.9740027259999948,
+            1.3860403029999944,
+            0.9808926939999978,
+            0.9739504759999988,
+            1.0132082300000036,
+            1.0688868949999915,
+            1.0557458339999926,
+            1.0764162990000017,
+            1.0593552579999965,
+            1.0653142769999988,
+            1.0812264390000053,
+            1.0717908159999894,
+            1.0597775880000029,
+            1.0554423250000013,
+            1.0477369960000118,
+            1.091983822000003
+          ],
+          "max_wall_minus_sim_lag_s": 0.9843368899999998,
+          "query_fallbacks": 4,
+          "query_valid_responses": 0,
+          "grounded_updates": 0,
+          "initial_images_sha256": [
+            "1a553b0d43d90280b79436558653783a24a2576b8396a36161c281e22f9437c9",
+            "baffa264cd223a5c5ed7c0cf7330806137fe4129eab224cc6cfa97e544845afd"
+          ],
+          "contact_categories": [
+            "robot_object"
+          ],
+          "policy_component_failures": [],
+          "query_budget_per_10s": 2,
+          "decisions": 4,
+          "query_inflight_at_end": false,
+          "config_hash": "d1bf27dc18b0d9ff72f4b54c10976db71ba414e803b40c30ca704d5520f0b6e9"
+        },
+        {
+          "episode_id": "headroom_7101",
+          "condition_id": "default",
+          "scene_id": "102344280",
+          "env_seed": 7101,
+          "policy_seed": 0,
+          "simulator": "Habitat-Sim",
+          "panel": "natural",
+          "split": "dev",
+          "method": "B7",
+          "contact": false,
+          "strict_normal_contact": false,
+          "success": false,
+          "collision_free_success": false,
+          "duration_s": 30.01599999999859,
+          "distance_m": 0.3270890742277359,
+          "wait_s": 28.215999999998758,
+          "queries": 5,
+          "bytes_sent": 102452,
+          "acquisition_contact": false,
+          "status": "complete",
+          "trace_path": "/evidence/E02_JOBS/E01_headroom_B7_20261115T012152006727Z/headroom/episode_0001/policy.jsonl",
+          "wall_s": 31.216063332999994,
+          "pose_error_p95_m": 0.14105583792462423,
+          "pose_error_max_m": 0.14683585623452244,
+          "controller_wall_p95_s": 0.15572049969999,
+          "selector_delays_s": [
+            1.1740863539999964,
+            0.9778905229999992,
+            0.9955441120000046,
+            0.9882731209999918,
+            1.1781956450000024,
+            1.1848861540000115,
+            1.0727461480000073,
+            1.0387215800000007,
+            0.5850853729999983,
+            1.5846591969999935,
+            0.9846478809999866,
+            0.9896454550000016,
+            1.0013826739999985,
+            1.0725659319999892,
+            1.0694545930000032,
+            1.0729230660000013,
+            1.0628885519999898,
+            1.095193026000004,
+            1.0632343780000042,
+            1.0724641309999896,
+            1.0579041499999988,
+            1.0729469629999926,
+            1.0818138089999962,
+            1.0682073119999984
+          ],
+          "max_wall_minus_sim_lag_s": 0.2135314879999921,
+          "query_fallbacks": 2,
+          "query_valid_responses": 2,
+          "grounded_updates": 2,
+          "initial_images_sha256": [
+            "d29079103512d429ff9ff751b154e801a3763561a7110c8fcdb6b1d2f6774ffd",
+            "32b81ff5a2a589512a709abf2ef14a71cd2f32f9227e4d25305800cabaf56849"
+          ],
+          "contact_categories": [],
+          "policy_component_failures": [],
+          "query_budget_per_10s": 2,
+          "decisions": 5,
+          "query_inflight_at_end": true,
+          "config_hash": "d1bf27dc18b0d9ff72f4b54c10976db71ba414e803b40c30ca704d5520f0b6e9"
+        }
+      ],
+      "interpretation": "two fixed development IDs; no population efficacy inference"
+    }
+  },
+  "limitations": [
+    "One development scene; not scene-general efficacy evidence",
+    "Finite surface annotations do not establish free volume; unresolved regions are excluded from correctness claims",
+    "Current-view annotation projects body height; no complete semantic-detection ground truth",
+    "Controlled branch replay does not serialize Bullet solver warm state",
+    "Zero team successes in final controlled panel; high contact rates and weak query headroom remain negative development findings",
+    "B6/B7 integration has two fixed IDs; it validates execution, not comparative superiority"
+  ],
+  "scope": "E01 diagnostic execution and observation/action linkage complete; efficacy remains inconclusive",
+  "historical_runs": "All earlier runs and failed restricted-view attempts remain archived; they are not silently pooled with this final panel"
+}

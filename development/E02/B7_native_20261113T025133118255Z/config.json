@@ -1,0 +1,67 @@
+{
+  "source": {
+    "repo": "https://github.com/sircesoc/Conflict_Aware_Active_Perception",
+    "commit": "295210b9394150ced284f832872a1479f3a5e97c",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "2d1a1de67f0874ec1defa17d71ccb7c6e3b71d15e40190136c8c68619979a6e9"
+      },
+      {
+        "path": "astar_safe_ref.py",
+        "sha256": "c22f20ef93cc2300f799ffbed2fe5e7de22b619bbdc4b3e8389904f6e98c4664"
+      },
+      {
+        "path": "compare_formulations.py",
+        "sha256": "a207215361f7b238a6c59c5904b84464168a5aa7ededc699ab819a1730adb867"
+      },
+      {
+        "path": "conflict_cbf.py",
+        "sha256": "0eb80739f60e6078c2220ab34f7b7c6237e0e5922dd639af21ee5ea8ec514f26"
+      },
+      {
+        "path": "requirements.txt",
+        "sha256": "8d13c873d5e1c06707e6109604f771e14c09c79c9f6de63704165bb010b4f8c4"
+      },
+      {
+        "path": "risk_aware_eig.py",
+        "sha256": "57eba04351caa651a48dcd684f3378f6bc83e5b284fc810f50a152beaa80f6e0"
+      },
+      {
+        "path": "run_conflict_cbf.py",
+        "sha256": "a9b38d9e1e380446b70bf430e424477025ca1cfdc7d4fc1c86dd3563dbcf7b01"
+      },
+      {
+        "path": "unicycle_dynamics.py",
+        "sha256": "9b7b62d0b6d80bc7ab8bc81f619f8361b2185a9771c1d579fdb4326875679163"
+      },
+      {
+        "path": "params/yq_large_cloud.mat",
+        "sha256": "89150bdf97348313b9d3d7b7a4f6e53c92ad4d6e11b65e8a81c798ce2839ac72"
+      }
+    ]
+  },
+  "argv": [
+    "compare_formulations.py",
+    "/tmp/b7/B7/params/yq_large_cloud.mat",
+    "--formulations",
+    "eq2",
+    "--dt",
+    ".05",
+    "--phi-max",
+    "60",
+    "--start",
+    "-1.8",
+    "-1.8",
+    "--goal",
+    "6",
+    "-11",
+    "--max-steps",
+    "2000"
+  ],
+  "scope": "official bounded native Eq.2 experiment; not Habitat or SafeBelief result",
+  "known_source_deviations_from_paper": [
+    "official risk_aware_eig.py uses a smooth-FOV proximity proxy, not rendered Fisher Hessians",
+    "official native observations update sigma via simulated decay; Habitat adapter must replace this with actual sensing"
+  ]
+}

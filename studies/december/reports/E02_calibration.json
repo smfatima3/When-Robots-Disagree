@@ -1,0 +1,214 @@
+{
+  "archived_calibration_table": [
+    {
+      "brier_acquisition_contact": 0.22606426251955233,
+      "brier_contact": 0.2972370614277628,
+      "brier_nonacquisition_contact": 0.3011329728009328,
+      "brier_success": 0.060254638480554824,
+      "calibration_states": 100,
+      "duration_mse": 0.015171012451273317,
+      "response_nll": 0.5101031161280629,
+      "seed": 17,
+      "training_states": 400,
+      "variant": "safety_and_task"
+    },
+    {
+      "brier_acquisition_contact": 0.2102797352463228,
+      "brier_contact": 0.271356877847734,
+      "brier_nonacquisition_contact": 0.2728357573338192,
+      "brier_success": 0.05217075871896996,
+      "calibration_states": 100,
+      "duration_mse": 0.01388673828279522,
+      "response_nll": 0.5293789155676215,
+      "seed": 29,
+      "training_states": 400,
+      "variant": "safety_and_task"
+    },
+    {
+      "brier_acquisition_contact": 0.21488358366626092,
+      "brier_contact": 0.2910819088934487,
+      "brier_nonacquisition_contact": 0.2942380559006441,
+      "brier_success": 0.05888880434434869,
+      "calibration_states": 100,
+      "duration_mse": 0.013940971972499421,
+      "response_nll": 0.523032357813909,
+      "seed": 43,
+      "training_states": 400,
+      "variant": "safety_and_task"
+    },
+    {
+      "brier_success": 0.06484783652569996,
+      "calibration_states": 100,
+      "duration_mse": 0.015107763904779812,
+      "response_nll": 0.5101031161280629,
+      "seed": 17,
+      "training_states": 400,
+      "variant": "task_only"
+    },
+    {
+      "brier_success": 0.06324924803683989,
+      "calibration_states": 100,
+      "duration_mse": 0.01407711393631302,
+      "response_nll": 0.5293789155676215,
+      "seed": 29,
+      "training_states": 400,
+      "variant": "task_only"
+    },
+    {
+      "brier_success": 0.06584644137903702,
+      "calibration_states": 100,
+      "duration_mse": 0.01438415532378842,
+      "response_nll": 0.523032357813909,
+      "seed": 43,
+      "training_states": 400,
+      "variant": "task_only"
+    },
+    {
+      "brier_acquisition_contact": 0.19953521230259283,
+      "brier_contact": 0.27359504256649797,
+      "brier_nonacquisition_contact": 0.2735316315584319,
+      "brier_success": 0.05256597464236778,
+      "calibration_states": 100,
+      "duration_mse": 0.013405407505587075,
+      "response_nll": 0.5080615607039948,
+      "seed": 17,
+      "training_states": 400,
+      "variant": "A1_no_action"
+    },
+    {
+      "brier_acquisition_contact": 0.21274721663367488,
+      "brier_contact": 0.282257125910245,
+      "brier_nonacquisition_contact": 0.2853248802448607,
+      "brier_success": 0.03955110151835501,
+      "calibration_states": 100,
+      "duration_mse": 0.010304041597622654,
+      "response_nll": 0.49508639363968654,
+      "seed": 29,
+      "training_states": 400,
+      "variant": "A1_no_action"
+    },
+    {
+      "brier_acquisition_contact": 0.19963064744335193,
+      "brier_contact": 0.2714549476709716,
+      "brier_nonacquisition_contact": 0.2708743954518483,
+      "brier_success": 0.05195751280789859,
+      "calibration_states": 100,
+      "duration_mse": 0.01257850089489092,
+      "response_nll": 0.5212760320908992,
+      "seed": 43,
+      "training_states": 400,
+      "variant": "A1_no_action"
+    },
+    {
+      "brier_acquisition_contact": 0.2159355611263965,
+      "brier_contact": 0.286899100776471,
+      "brier_nonacquisition_contact": 0.2879339459396386,
+      "brier_success": 0.06622971061343111,
+      "calibration_states": 100,
+      "duration_mse": 0.019300763762048867,
+      "response_nll": 0.46331978605708235,
+      "seed": 17,
+      "training_states": 400,
+      "variant": "A2_collapsed"
+    },
+    {
+      "brier_acquisition_contact": 0.22083542160004244,
+      "brier_contact": 0.2824348982487823,
+      "brier_nonacquisition_contact": 0.284277604193859,
+      "brier_success": 0.047268378327059705,
+      "calibration_states": 100,
+      "duration_mse": 0.012047424471920492,
+      "response_nll": 0.49271667590091817,
+      "seed": 29,
+      "training_states": 400,
+      "variant": "A2_collapsed"
+    },
+    {
+      "brier_acquisition_contact": 0.21246281370184675,
+      "brier_contact": 0.2864260922867343,
+      "brier_nonacquisition_contact": 0.2860260069671705,
+      "brier_success": 0.056235420917367426,
+      "calibration_states": 100,
+      "duration_mse": 0.015225586609539914,
+      "response_nll": 0.4658451585955007,
+      "seed": 43,
+      "training_states": 400,
+      "variant": "A2_collapsed"
+    },
+    {
+      "brier_acquisition_contact": 0.21807540115803978,
+      "brier_contact": 0.2878983731175701,
+      "brier_nonacquisition_contact": 0.2930052774740746,
+      "brier_success": 0.059512196353948756,
+      "calibration_states": 100,
+      "duration_mse": 0.015122643744481839,
+      "response_nll": 0.4832998697663914,
+      "seed": 17,
+      "training_states": 400,
+      "variant": "A3_no_lineage"
+    },
+    {
+      "brier_acquisition_contact": 0.20776409985379554,
+      "brier_contact": 0.2633428440004274,
+      "brier_nonacquisition_contact": 0.2646655048252533,
+      "brier_success": 0.05209200299911092,
+      "calibration_states": 100,
+      "duration_mse": 0.01384265824506749,
+      "response_nll": 0.5326551792379299,
+      "seed": 29,
+      "training_states": 400,
+      "variant": "A3_no_lineage"
+    },
+    {
+      "brier_acquisition_contact": 0.21581003276635508,
+      "brier_contact": 0.29257032296633817,
+      "brier_nonacquisition_contact": 0.29459659450725256,
+      "brier_success": 0.06295491005516517,
+      "calibration_states": 100,
+      "duration_mse": 0.014902794258087338,
+      "response_nll": 0.5264342843302436,
+      "seed": 43,
+      "training_states": 400,
+      "variant": "A3_no_lineage"
+    }
+  ],
+  "calibration_fresh_states": 100,
+  "models": [
+    {
+      "calibration_reply_classes": {
+        "invalid_or_late": 10,
+        "timeout": 83,
+        "valid_no_update_ambiguous": 0,
+        "valid_occupied_update": 7
+      },
+      "fresh_vs_wait_spearman": -0.11657856874025035,
+      "model": "safety_and_task_17_calibration_predictions.npz",
+      "paired_states": 100,
+      "scope": "in-calibration diagnostic for observed branch assignment"
+    },
+    {
+      "calibration_reply_classes": {
+        "invalid_or_late": 10,
+        "timeout": 83,
+        "valid_no_update_ambiguous": 0,
+        "valid_occupied_update": 7
+      },
+      "fresh_vs_wait_spearman": 0.058326262135638046,
+      "model": "safety_and_task_29_calibration_predictions.npz",
+      "paired_states": 100,
+      "scope": "in-calibration diagnostic for observed branch assignment"
+    },
+    {
+      "calibration_reply_classes": {
+        "invalid_or_late": 10,
+        "timeout": 83,
+        "valid_no_update_ambiguous": 0,
+        "valid_occupied_update": 7
+      },
+      "fresh_vs_wait_spearman": -0.1098424524559887,
+      "model": "safety_and_task_43_calibration_predictions.npz",
+      "paired_states": 100,
+      "scope": "in-calibration diagnostic for observed branch assignment"
+    }
+  ]
+}

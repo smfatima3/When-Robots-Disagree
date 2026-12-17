@@ -1,0 +1,51 @@
+{
+  "evidence_class": "actual_model_inference_not_navigation_efficacy",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+  "frozen": true,
+  "training": false,
+  "dtype": "torch.bfloat16",
+  "device": "NVIDIA H100 80GB HBM3",
+  "torch": "2.14.1+cu130",
+  "prompt": "Locate visible objects that could obstruct a mobile robot. Return only a JSON list of objects with label and bbox_format_xyxy in pixel coordinates of the original image. Do not infer unseen objects.",
+  "prompt_sha256": "e118ac5e5e80990a2b03900cdf9aa3336736ede27afb11b437304106ab4a1e16",
+  "max_new_tokens": 256,
+  "do_sample": false,
+  "files": {
+    "README.md": "1fa65dbb08bc9ffe0b020409c8686f08b23008c5a68554353305fd2de6f2b81e",
+    "chat_template.json": "ad60d90252ed0b0705ba14e2d0ad0fec0beac1ea955642b54059b36052d8bc96",
+    "config.json": "77d9ec7321cc572e3579e2c84799c9cadaded63c49ce93b101733349fc330c43",
+    "generation_config.json": "0a3aea82869fe29f20dc95ccf3e2bcff380eca1f5ad6447a4a4b37110b08e43e",
+    "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+    "model-00001-of-00005.safetensors": "e97b877e47fde53a6c6e77aafb36e58e91ee9d95c4a3eeac6f1b5c0e6a1c986e",
+    "model-00002-of-00005.safetensors": "a9a300a43b4724eee2abe7c18ceb26768d0ab011eb0cad19d9bfd2476a24d024",
+    "model-00003-of-00005.safetensors": "111223d173e00bbee81cba1216fad28668df3476706b7fd26f4d5b50f8b3a507",
+    "model-00004-of-00005.safetensors": "ef47f634fa57d46ee134edcc09f34085a47da1e16c12a2abe0d67118be6d72ed",
+    "model-00005-of-00005.safetensors": "0c859795ad3a627a9b95bcb762e059d5b768a4a36fdd4affeff269d93fdecc67",
+    "model.safetensors.index.json": "73b333b0b16e5286ddba615d2caebcd495cf7e616f52eb217a81781393d79de9",
+    "preprocessor_config.json": "f2058c716eef96ccaed1cc1e2d0c08306b62586d535b28d9d08e691b2fab7ca0",
+    "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "tokenizer_config.json": "4abd3520120e266da84c0864fee064d1fb10806f02225911a47253dd38dc5f56",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  "peak_gpu_bytes": 16725711360,
+  "records": [
+    {
+      "robot": 0,
+      "image_sha256": "426213489cd685be1b33806e88743caaf93696e9b345f77f27c88ac4075fe998",
+      "latency_s": 6.641671772999985,
+      "response": "```json\n[\n\t{\"label\": \"door\", \"bbox_2d\": [325, 119, 489, 317]},\n\t{\"label\": \"window\", \"bbox_2d\": [70, 93, 196, 263]}\n]\n```"
+    },
+    {
+      "robot": 1,
+      "image_sha256": "8de633c71a66d275e83bc684e0c2cbd28baac10b03d0585363771f5510010f4e",
+      "latency_s": 0.6948703349999619,
+      "response": "```json\n[\n\t{\"label\": \"cross\", \"bbox_2d\": [583, 164, 672, 220], \"bbox_format\": \"xyxy\"}\n]\n```"
+    }
+  ],
+  "limitations": [
+    "Offline inference on rendered images; no live-world latency claim",
+    "Boxes not calibrated or validated; no confidence interpreted as risk"
+  ],
+  "E00_complete": false
+}

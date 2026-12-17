@@ -1,0 +1,148 @@
+{
+  "evidence_class": "actual_HSSD_two_body_navigation_instrumentation",
+  "env_seed": 17,
+  "scene_id": "102344280",
+  "source_split": "train",
+  "study_use": "dev",
+  "duration_sim_s": 9.999999999999998,
+  "wall_s": 11.414421787000038,
+  "raw_contact_records_including_support": 4418,
+  "robot_ids": [
+    135,
+    136
+  ],
+  "final_true_positions": [
+    [
+      -2.43924617767334,
+      0.2600000500679016,
+      -4.724252223968506
+    ],
+    [
+      -2.4062087535858154,
+      0.25999993085861206,
+      -6.459990978240967
+    ]
+  ],
+  "final_estimated_poses": [
+    [
+      -2.4383674315524133,
+      -5.035987653354284,
+      -0.0003900465536467678
+    ],
+    [
+      -2.3923045133134115,
+      -6.532168269678336,
+      0.5428704134046956
+    ]
+  ],
+  "E00_complete": false,
+  "live_qwen": true,
+  "model_deliveries": [
+    {
+      "raw": "```json\n{\n  \"objects\": [\n    {\n      \"label\": \"door\",\n      \"bbox_xyxy\": [279, 126, 428, 305]\n    },\n    {\n      \"label\": \"window\",\n      \"bbox_xyxy\": [62, 108, 170, 257]\n    }\n  ]\n}\n```",
+      "valid_boxes": [
+        {
+          "label": "door",
+          "bbox_xyxy": [
+            159.42857142857142,
+            72.0,
+            244.57142857142858,
+            174.28571428571428
+          ],
+          "processed_bbox_xyxy": [
+            279,
+            126,
+            428,
+            305
+          ]
+        },
+        {
+          "label": "window",
+          "bbox_xyxy": [
+            35.42857142857143,
+            61.714285714285715,
+            97.14285714285714,
+            146.85714285714286
+          ],
+          "processed_bbox_xyxy": [
+            62,
+            108,
+            170,
+            257
+          ]
+        }
+      ],
+      "validation_error": null,
+      "inference_wall_s": 4.063535154000078,
+      "capture_time_s": 0.0,
+      "image_sha256": "b35cae3c8765422072ae6fab59513c5906611af39b868f5dff7c9dcd387242c9",
+      "prompt": "Return only JSON with a list named objects. For each visible navigation obstacle give label and bbox_xyxy in image pixels, width 560 and height 420. Only report visible objects.",
+      "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "response_status": "parsed_uncalibrated",
+      "fallback": "continue_common_depth_controller",
+      "grounding_not_calibrated": true,
+      "preprocessing": {
+        "original_wh": [
+          320,
+          240
+        ],
+        "processed_wh": [
+          560,
+          420
+        ],
+        "do_resize": false,
+        "image_grid_thw": [
+          1,
+          30,
+          40
+        ],
+        "processed_rgb_sha256": "e91cb57bde56a7d98075ac750caee7c79cc97a7b3679e95f7f3252614224fc0e",
+        "coordinate_rule": "absolute_processed_pixels_rescaled_to_original"
+      },
+      "delivery_world_time_s": 4.096000000000003,
+      "world_advanced_since_capture_s": 4.096000000000003,
+      "payload_bytes": 1373
+    },
+    {
+      "raw": "```json\n{\n  \"objects\": [\n    {\n      \"label\": \"navigation obstacle\",\n      \"bbox_xyxy\": [319, 264, 587, 274]\n    }\n  ]\n}\n```",
+      "valid_boxes": [],
+      "validation_error": "ValueError: box_outside_original_image",
+      "inference_wall_s": 0.6098970259999987,
+      "capture_time_s": 0.0,
+      "image_sha256": "a7324ba030e9a5420e21e103957d54b7f92f9deb4bed7bc7c69aa8eb78d0f00d",
+      "prompt": "Return only JSON with a list named objects. For each visible navigation obstacle give label and bbox_xyxy in image pixels, width 560 and height 420. Only report visible objects.",
+      "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "response_status": "rejected",
+      "fallback": "continue_common_depth_controller",
+      "grounding_not_calibrated": true,
+      "preprocessing": {
+        "original_wh": [
+          320,
+          240
+        ],
+        "processed_wh": [
+          560,
+          420
+        ],
+        "do_resize": false,
+        "image_grid_thw": [
+          1,
+          30,
+          40
+        ],
+        "processed_rgb_sha256": "f690e88bc23bc10b97ff68a55ea8fb7414e6da0f480b48e642fc661faca43a66",
+        "coordinate_rule": "absolute_processed_pixels_rescaled_to_original"
+      },
+      "delivery_world_time_s": 4.776000000000003,
+      "world_advanced_since_capture_s": 4.776000000000003,
+      "payload_bytes": 1026
+    }
+  ],
+  "limitations": [
+    "Qwen is semantic grounding only; controller uses depth geometry; no learned query selector",
+    "No success/contact endpoint reported: support-contact classifier not validated",
+    "Cuboid mobile bodies and command odometry are development abstractions",
+    "One 10-second probe is not the required 20-complete-episode profile",
+    "No baseline or treatment efficacy comparison"
+  ]
+}

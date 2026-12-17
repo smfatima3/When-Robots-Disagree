@@ -1,0 +1,13 @@
+{
+  "batch": "20261114T054401798622Z",
+  "profile": "workspace",
+  "source_sha256": "df0f66c5802c2e11a39dfb6e2c4dd93fd2255b2f2573d3f95823ae63e28b0c2f",
+  "source_archive": "full_query_training_20261114T012149023344Z.tar.gz",
+  "local_output": "[workspace]\\outputs\\Primary_Continuation\\E02\\reduced_training_20261114T054401798622Z",
+  "planned_total_rollouts": 1500,
+  "previously_completed": 658,
+  "remaining_expected": 842,
+  "shards": 8,
+  "panel_sha256": "c6a84a5b90e8050cc57f02308d840fa776f961399ce74f074f8ae6e4b30ed373",
+  "resume_code_sha256": "f9dd7f3649ea9c86f0b6b8d29aece67b1988d8128106eabbb5d0e2b4e2441e7a"
+}

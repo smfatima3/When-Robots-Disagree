@@ -1,0 +1,11 @@
+{
+  "stage": "E02",
+  "execution_status": "COMPLETE",
+  "scientific_conclusion": "INCONCLUSIVE",
+  "config_hash": "115ba58d852379711a6ada5167ad1ba1b79802fb576c34c13cd3e90b01e923de",
+  "expected_episodes": 1,
+  "completed_episodes": 1,
+  "failures": [],
+  "next_action": "integration_7101_B6_4",
+  "elapsed_wall_s": 70.140802686
+}

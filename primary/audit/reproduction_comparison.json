@@ -1,0 +1,75 @@
+{
+  "expected": 419,
+  "completed": 419,
+  "missing": 0,
+  "initial_image_mismatches": 0,
+  "endpoints": {
+    "contact": {
+      "exactly_equal": 372,
+      "different": 47,
+      "mean_delta": 0.002386634844868735,
+      "mean_absolute_delta": 0.11217183770883055
+    },
+    "success": {
+      "exactly_equal": 406,
+      "different": 13,
+      "mean_delta": -0.007159904534606206,
+      "mean_absolute_delta": 0.031026252983293555
+    },
+    "collision_free_success": {
+      "exactly_equal": 411,
+      "different": 8,
+      "mean_delta": -0.00477326968973747,
+      "mean_absolute_delta": 0.01909307875894988
+    },
+    "acquisition_contact": {
+      "exactly_equal": 346,
+      "different": 73,
+      "mean_delta": -0.011933174224343675,
+      "mean_absolute_delta": 0.17422434367541767
+    },
+    "queries": {
+      "exactly_equal": 250,
+      "different": 169,
+      "mean_delta": -0.06921241050119331,
+      "mean_absolute_delta": 0.5513126491646778
+    },
+    "query_valid_responses": {
+      "exactly_equal": 342,
+      "different": 67,
+      "mean_delta": 0.0024449877750611247,
+      "mean_absolute_delta": 0.1784841075794621
+    },
+    "query_fallbacks": {
+      "exactly_equal": 255,
+      "different": 154,
+      "mean_delta": -0.05134474327628362,
+      "mean_absolute_delta": 0.4718826405867971
+    },
+    "duration_s": {
+      "exactly_equal": 388,
+      "different": 31,
+      "mean_delta": 0.1346062052505878,
+      "mean_absolute_delta": 0.3346252983293285
+    },
+    "wait_fraction": {
+      "exactly_equal": 20,
+      "different": 389,
+      "mean_delta": 0.022115604447379405,
+      "mean_absolute_delta": 0.08265291532262596
+    },
+    "team_goal_progress_m": {
+      "exactly_equal": 1,
+      "different": 408,
+      "mean_delta": -0.12650897249597645,
+      "mean_absolute_delta": 0.3786836235640539
+    },
+    "pose_error_p95_m": {
+      "exactly_equal": 0,
+      "different": 419,
+      "mean_delta": -0.007341824929288151,
+      "mean_absolute_delta": 0.1928685224567303
+    }
+  },
+  "scope": "Fresh source and environment reconstruction; wall-clock asynchronous closed-loop execution, not bitwise trajectory replay. Do not pool these rows with primary estimates."
+}

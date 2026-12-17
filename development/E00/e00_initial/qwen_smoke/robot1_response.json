@@ -1,0 +1,6 @@
+{
+  "robot": 1,
+  "image_sha256": "8de633c71a66d275e83bc684e0c2cbd28baac10b03d0585363771f5510010f4e",
+  "latency_s": 0.6948703349999619,
+  "response": "```json\n[\n\t{\"label\": \"cross\", \"bbox_2d\": [583, 164, 672, 220], \"bbox_format\": \"xyxy\"}\n]\n```"
+}

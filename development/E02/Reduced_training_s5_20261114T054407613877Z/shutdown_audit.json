@@ -1,0 +1,21 @@
+{
+  "shard": 5,
+  "sandbox_id": "[cloud-id]",
+  "sandbox_exit_code": 137,
+  "audited_utc": "2026-11-14T06:37:42.433118+00:00",
+  "ledger": {
+    "stage": "E02",
+    "phase": "full_query_training_resume_reduced",
+    "execution_status": "RUNNING",
+    "scientific_conclusion": "INCONCLUSIVE",
+    "expected_episodes": 105,
+    "completed_episodes": 103,
+    "failures": [],
+    "config_hash": "d2b6098170e03854d53cc796f43b1b62e2e4f5577acd2bc211ba1cb09e0e8249",
+    "next_action": "102344115_6019_wait",
+    "source_implementation_sha256": "df0f66c5802c2e11a39dfb6e2c4dd93fd2255b2f2573d3f95823ae63e28b0c2f",
+    "elapsed_wall_s": 3105.065933537
+  },
+  "saved_rows": 103,
+  "rows_sha256": "c54b4a9696afeb019d5a991023d66ffaaedc735eaae629a5395ac2143ab117f0"
+}

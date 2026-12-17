@@ -1,0 +1,33 @@
+{
+  "status": "COMPLETE_VALIDATION",
+  "expected": 4220,
+  "saved": 4220,
+  "missing": [],
+  "errors": [],
+  "stage_counts": {
+    "E03": 1320,
+    "E04": 1480,
+    "E05": 1420
+  },
+  "method_counts": {
+    "P": 1380,
+    "B3": 380,
+    "B6": 380,
+    "B7": 120,
+    "B0": 120,
+    "B5": 120,
+    "B8": 360,
+    "A1": 180,
+    "A2": 180,
+    "A3": 300,
+    "A4": 180,
+    "A5": 180,
+    "A6": 180,
+    "CONSERVATIVE": 20,
+    "FIXED": 20,
+    "MECHANISM": 100,
+    "RANDOM": 20
+  },
+  "records_sha256": "f96fd9ed496a4890f38ba8b86295ba33528c092dfe17aaa65b7558f56cc99c9e",
+  "scope": "Schema, frozen-case membership, physical counts and initial-image pairing audit only; not proof of efficacy or complete trace authenticity."
+}

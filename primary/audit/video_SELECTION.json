@@ -1,0 +1,4133 @@
+{
+  "created_utc": "2026-11-17T02:05:02.817650+00:00",
+  "timing": "POST-OUTCOME descriptive review selection, not preregistered selection and not new inferential data",
+  "rule": "Round-robin stage/panel/condition strata, ascending SHA256(SafeBelief-E07-clips-v1|canonical record key), until 50 P contact rollouts; all P successes; available matched B3/B6/B7 runs for those P records.",
+  "outcome_conditioning": "Uses contact/success strata explicitly; retains failures and successes, not a favorable-example sample.",
+  "failure_P_clips": 50,
+  "success_P_clips": 29,
+  "unique_clips": 178,
+  "selected_records": [
+    {
+      "stage": "E03",
+      "panel": "challenge",
+      "scene_id": "104348010_171512832",
+      "episode_id": "congestion_104348010_171512832",
+      "condition_id": "congestion",
+      "env_seed": 42200,
+      "method": "P",
+      "policy_seed": 43,
+      "record_id": "94dbfba109d1cb03e438",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_concurrent4/jobs/0041_E03_P_43_3/rollouts/episode_0017/policy.jsonl"
+    },
+    {
+      "stage": "E03",
+      "panel": "natural",
+      "scene_id": "104348361_171513414",
+      "episode_id": "natural_104348361_171513414_0",
+      "condition_id": "default",
+      "env_seed": 32500,
+      "method": "P",
+      "policy_seed": 29,
+      "record_id": "734cfc514ce5e04c1bee",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_concurrent4/jobs/0051_E03_P_29_4/rollouts/episode_0010/policy.jsonl"
+    },
+    {
+      "stage": "E04",
+      "panel": "natural",
+      "scene_id": "104348361_171513414",
+      "episode_id": "natural_104348361_171513414_0",
+      "condition_id": "budget_0",
+      "env_seed": 32500,
+      "method": "P",
+      "policy_seed": 43,
+      "record_id": "c0cb01ac8e914f3e8ba1",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0137_E04_P_43_3/rollouts/episode_0001/policy.jsonl"
+    },
+    {
+      "stage": "E04",
+      "panel": "natural",
+      "scene_id": "104348010_171512832",
+      "episode_id": "natural_104348010_171512832_0",
+      "condition_id": "budget_1",
+      "env_seed": 32200,
+      "method": "P",
+      "policy_seed": 17,
+      "record_id": "b3f8df47f96107480082",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0113_E04_P_17_2/rollouts/episode_0010/policy.jsonl"
+    },
+    {
+      "stage": "E04",
+      "panel": "natural",
+      "scene_id": "104348361_171513414",
+      "episode_id": "natural_104348361_171513414_0",
+      "condition_id": "budget_4",
+      "env_seed": 32500,
+      "method": "P",
+      "policy_seed": 17,
+      "record_id": "3229b980b329cee64175",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0135_E04_P_17_3/rollouts/episode_0003/policy.jsonl"
+    },
+    {
+      "stage": "E04",
+      "panel": "natural",
+      "scene_id": "102344094",
+      "episode_id": "natural_102344094_0",
+      "condition_id": "masked_closed_loop",
+      "env_seed": 31100,
+      "method": "P",
+      "policy_seed": 17,
+      "record_id": "0f76e0888e853d81c488",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/E04_concurrent_bridge/jobs/0066_E04_P_17_0/rollouts/episode_0004/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "103997586_171030666",
+      "episode_id": "natural_103997586_171030666_0",
+      "condition_id": "all_queries_fail",
+      "env_seed": 31900,
+      "method": "P",
+      "policy_seed": 17,
+      "record_id": "6020bfc6e26350fe9a2f",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0176_E05_P_17_6/rollouts/episode_0006/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102344094",
+      "episode_id": "natural_102344094_0",
+      "condition_id": "confidently_wrong_agreement",
+      "env_seed": 31100,
+      "method": "P",
+      "policy_seed": 29,
+      "record_id": "e23344fb1567eab46e66",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0151_E05_P_29_1/rollouts/episode_0000/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102344094",
+      "episode_id": "natural_102344094_0",
+      "condition_id": "correlated_pose_bias",
+      "env_seed": 31100,
+      "method": "P",
+      "policy_seed": 17,
+      "record_id": "18ffbd9716dceb9a3193",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0140_E05_P_17_0/rollouts/episode_0018/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "105515184_173104128",
+      "episode_id": "natural_105515184_173104128_0",
+      "condition_id": "duplicated_lineage",
+      "env_seed": 32900,
+      "method": "P",
+      "policy_seed": 29,
+      "record_id": "03ef1a43f48ab42393db",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0209_E05_P_29_12/rollouts/episode_0011/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102344529",
+      "episode_id": "natural_102344529_0",
+      "condition_id": "map_loss_10",
+      "env_seed": 31200,
+      "method": "P",
+      "policy_seed": 29,
+      "record_id": "3f8d5682c2b38949712e",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0151_E05_P_29_1/rollouts/episode_0008/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102344094",
+      "episode_id": "natural_102344094_0",
+      "condition_id": "map_loss_30",
+      "env_seed": 31100,
+      "method": "P",
+      "policy_seed": 29,
+      "record_id": "a03790b037c1ce9490f4",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0143_E05_P_29_0/rollouts/episode_0016/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "104862501_172226556",
+      "episode_id": "natural_104862501_172226556_0",
+      "condition_id": "mixed_severe",
+      "env_seed": 32800,
+      "method": "P",
+      "policy_seed": 29,
+      "record_id": "1664c6c34d6df4effc55",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0209_E05_P_29_12/rollouts/episode_0004/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "105515184_173104128",
+      "episode_id": "natural_105515184_173104128_0",
+      "condition_id": "response_delay_0_5",
+      "env_seed": 32900,
+      "method": "P",
+      "policy_seed": 17,
+      "record_id": "a301f0c4f87a516defe7",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0206_E05_P_17_12/rollouts/episode_0007/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "103997586_171030666",
+      "episode_id": "natural_103997586_171030666_0",
+      "condition_id": "response_delay_2",
+      "env_seed": 31900,
+      "method": "P",
+      "policy_seed": 29,
+      "record_id": "5fd549a7fdec7a87b4d0",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0174_E05_P_29_5/rollouts/episode_0018/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102344094",
+      "episode_id": "natural_102344094_0",
+      "condition_id": "robots_3",
+      "env_seed": 31100,
+      "method": "P",
+      "policy_seed": 17,
+      "record_id": "0ff5318fe1a52a4ba499",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0148_E05_P_17_1/rollouts/episode_0004/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "104862417_172226382",
+      "episode_id": "natural_104862417_172226382_0",
+      "condition_id": "robots_4",
+      "env_seed": 32700,
+      "method": "P",
+      "policy_seed": 29,
+      "record_id": "edd2bef47e1d09606464",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0204_E05_P_29_11/rollouts/episode_0013/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816600",
+      "episode_id": "natural_102816600_0",
+      "condition_id": "unresolvable_view",
+      "env_seed": 31600,
+      "method": "P",
+      "policy_seed": 29,
+      "record_id": "a39506ec3a6029883335",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0169_E05_P_29_4/rollouts/episode_0006/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816600",
+      "episode_id": "natural_102816600_0",
+      "condition_id": "wrong_response",
+      "env_seed": 31600,
+      "method": "P",
+      "policy_seed": 43,
+      "record_id": "4d63c14649d48dde193f",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0170_E05_P_43_4/rollouts/episode_0004/policy.jsonl"
+    },
+    {
+      "stage": "E03",
+      "panel": "challenge",
+      "scene_id": "102816036",
+      "episode_id": "congestion_102816036",
+      "condition_id": "congestion",
+      "env_seed": 41400,
+      "method": "P",
+      "policy_seed": 29,
+      "record_id": "50d172566469bda4e047",
+      "contact": true,
+      "success": false,
+      "trace_path": "/evidence/PRIMARY_SAGEMAKER/cohort_v2_notebook_resume2/jobs/0018_E03_P_29_1/rollouts/episode_0009/policy.jsonl"
+    },
+    {
+      "stage": "E03",
+      "panel": "natural",
+      "scene_id": "104862417_172226382",
+      "episode_id": "natural_104862417_172226382_0",
+      "condition_id": "default",
+      "env_seed": 32700,
+      "method": "P",
+      "policy_seed": 43,
+      "record_id": "131fdf3a8b3ba84039af",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_concurrent4/jobs/0063_E03_P_43_5/rollouts/episode_0002/policy.jsonl"
+    },
+    {
+      "stage": "E04",
+      "panel": "natural",
+      "scene_id": "102344529",
+      "episode_id": "natural_102344529_0",
+      "condition_id": "budget_0",
+      "env_seed": 31200,
+      "method": "P",
+      "policy_seed": 29,
+      "record_id": "c02ad23db76425f6ec69",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/E04_concurrent_bridge/jobs/0067_E04_P_29_0/rollouts/episode_0009/policy.jsonl"
+    },
+    {
+      "stage": "E04",
+      "panel": "natural",
+      "scene_id": "104348010_171512832",
+      "episode_id": "natural_104348010_171512832_0",
+      "condition_id": "budget_1",
+      "env_seed": 32200,
+      "method": "P",
+      "policy_seed": 29,
+      "record_id": "08178010f760465d8a38",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0114_E04_P_29_2/rollouts/episode_0010/policy.jsonl"
+    },
+    {
+      "stage": "E04",
+      "panel": "natural",
+      "scene_id": "104348361_171513414",
+      "episode_id": "natural_104348361_171513414_0",
+      "condition_id": "budget_4",
+      "env_seed": 32500,
+      "method": "P",
+      "policy_seed": 43,
+      "record_id": "71d82fddfc0d848002a5",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0137_E04_P_43_3/rollouts/episode_0003/policy.jsonl"
+    },
+    {
+      "stage": "E04",
+      "panel": "natural",
+      "scene_id": "103997586_171030666",
+      "episode_id": "natural_103997586_171030666_0",
+      "condition_id": "masked_closed_loop",
+      "env_seed": 31900,
+      "method": "P",
+      "policy_seed": 43,
+      "record_id": "4c8ed77f80af5a630c25",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_concurrent4/jobs/0093_E04_P_43_1/rollouts/episode_0016/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102344094",
+      "episode_id": "natural_102344094_0",
+      "condition_id": "all_queries_fail",
+      "env_seed": 31100,
+      "method": "P",
+      "policy_seed": 17,
+      "record_id": "91501f91dd167b6ec7b9",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0148_E05_P_17_1/rollouts/episode_0002/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816036",
+      "episode_id": "natural_102816036_0",
+      "condition_id": "confidently_wrong_agreement",
+      "env_seed": 31400,
+      "method": "P",
+      "policy_seed": 29,
+      "record_id": "abff43d1c2d205820b6f",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0159_E05_P_29_2/rollouts/episode_0019/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "105515184_173104128",
+      "episode_id": "natural_105515184_173104128_0",
+      "condition_id": "correlated_pose_bias",
+      "env_seed": 32900,
+      "method": "P",
+      "policy_seed": 17,
+      "record_id": "94a4f74f6d290b6cc64b",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0206_E05_P_17_12/rollouts/episode_0012/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "104348010_171512832",
+      "episode_id": "natural_104348010_171512832_0",
+      "condition_id": "duplicated_lineage",
+      "env_seed": 32200,
+      "method": "P",
+      "policy_seed": 17,
+      "record_id": "eb6f364cdd4a2ea05145",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0186_E05_P_17_8/rollouts/episode_0000/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102344529",
+      "episode_id": "natural_102344529_0",
+      "condition_id": "map_loss_10",
+      "env_seed": 31200,
+      "method": "P",
+      "policy_seed": 43,
+      "record_id": "74f35e58ece7d6f7210b",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0152_E05_P_43_1/rollouts/episode_0008/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816600",
+      "episode_id": "natural_102816600_0",
+      "condition_id": "map_loss_30",
+      "env_seed": 31600,
+      "method": "P",
+      "policy_seed": 17,
+      "record_id": "2b2ab08c5c5b386f59c0",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0166_E05_P_17_4/rollouts/episode_0001/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "104348361_171513414",
+      "episode_id": "natural_104348361_171513414_0",
+      "condition_id": "mixed_severe",
+      "env_seed": 32500,
+      "method": "P",
+      "policy_seed": 29,
+      "record_id": "d3f63c9ff6bb0b036934",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0199_E05_P_29_10/rollouts/episode_0005/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "104862417_172226382",
+      "episode_id": "natural_104862417_172226382_0",
+      "condition_id": "response_delay_0_5",
+      "env_seed": 32700,
+      "method": "P",
+      "policy_seed": 17,
+      "record_id": "0d8a1144ba60f8a81c7a",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0201_E05_P_17_11/rollouts/episode_0001/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "104348028_171512877",
+      "episode_id": "natural_104348028_171512877_0",
+      "condition_id": "response_delay_2",
+      "env_seed": 32300,
+      "method": "P",
+      "policy_seed": 43,
+      "record_id": "9ded313d56ae610b805a",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0190_E05_P_43_8/rollouts/episode_0010/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "104348361_171513414",
+      "episode_id": "natural_104348361_171513414_0",
+      "condition_id": "robots_3",
+      "env_seed": 32500,
+      "method": "P",
+      "policy_seed": 17,
+      "record_id": "a261c850b37df5174360",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0196_E05_P_17_10/rollouts/episode_0006/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "104862417_172226382",
+      "episode_id": "natural_104862417_172226382_0",
+      "condition_id": "robots_4",
+      "env_seed": 32700,
+      "method": "P",
+      "policy_seed": 43,
+      "record_id": "5563cd825e63b0cf232e",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0205_E05_P_43_11/rollouts/episode_0013/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102344529",
+      "episode_id": "natural_102344529_0",
+      "condition_id": "unresolvable_view",
+      "env_seed": 31200,
+      "method": "P",
+      "policy_seed": 17,
+      "record_id": "1b1a2ebca6d026f59928",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0148_E05_P_17_1/rollouts/episode_0014/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102344529",
+      "episode_id": "natural_102344529_0",
+      "condition_id": "wrong_response",
+      "env_seed": 31200,
+      "method": "P",
+      "policy_seed": 17,
+      "record_id": "7073b7444a302cd963a7",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0148_E05_P_17_1/rollouts/episode_0012/policy.jsonl"
+    },
+    {
+      "stage": "E03",
+      "panel": "challenge",
+      "scene_id": "102816036",
+      "episode_id": "congestion_102816036",
+      "condition_id": "congestion",
+      "env_seed": 41400,
+      "method": "P",
+      "policy_seed": 17,
+      "record_id": "76cdf359cc6e40a8f17c",
+      "contact": true,
+      "success": false,
+      "trace_path": "/evidence/PRIMARY_SAGEMAKER/cohort_v2_notebook_resume2/jobs/0011_E03_P_17_1/rollouts/episode_0009/policy.jsonl"
+    },
+    {
+      "stage": "E03",
+      "panel": "natural",
+      "scene_id": "103997586_171030666",
+      "episode_id": "natural_103997586_171030666_0",
+      "condition_id": "default",
+      "env_seed": 31900,
+      "method": "P",
+      "policy_seed": 17,
+      "record_id": "5f7a695a4885c7ad215a",
+      "contact": true,
+      "success": false,
+      "trace_path": "/evidence/PRIMARY_SAGEMAKER/cohort_v2_notebook_resume2/jobs/0022_E03_P_17_2/rollouts/episode_0014/policy.jsonl"
+    },
+    {
+      "stage": "E04",
+      "panel": "natural",
+      "scene_id": "105515184_173104128",
+      "episode_id": "natural_105515184_173104128_0",
+      "condition_id": "budget_0",
+      "env_seed": 32900,
+      "method": "P",
+      "policy_seed": 29,
+      "record_id": "896a292ae2d59b036a84",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0136_E04_P_29_3/rollouts/episode_0017/policy.jsonl"
+    },
+    {
+      "stage": "E04",
+      "panel": "natural",
+      "scene_id": "104348361_171513414",
+      "episode_id": "natural_104348361_171513414_0",
+      "condition_id": "budget_1",
+      "env_seed": 32500,
+      "method": "P",
+      "policy_seed": 43,
+      "record_id": "2ebdb49a672cb1fb7db0",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0137_E04_P_43_3/rollouts/episode_0002/policy.jsonl"
+    },
+    {
+      "stage": "E04",
+      "panel": "natural",
+      "scene_id": "104348010_171512832",
+      "episode_id": "natural_104348010_171512832_0",
+      "condition_id": "budget_4",
+      "env_seed": 32200,
+      "method": "P",
+      "policy_seed": 17,
+      "record_id": "e3b499df3952d5328c5a",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0113_E04_P_17_2/rollouts/episode_0011/policy.jsonl"
+    },
+    {
+      "stage": "E04",
+      "panel": "natural",
+      "scene_id": "104862417_172226382",
+      "episode_id": "natural_104862417_172226382_0",
+      "condition_id": "masked_closed_loop",
+      "env_seed": 32700,
+      "method": "P",
+      "policy_seed": 43,
+      "record_id": "e720c2492022685671c9",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0137_E04_P_43_3/rollouts/episode_0008/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "103997586_171030666",
+      "episode_id": "natural_103997586_171030666_0",
+      "condition_id": "all_queries_fail",
+      "env_seed": 31900,
+      "method": "P",
+      "policy_seed": 29,
+      "record_id": "b4ebbd0d1c043d1e83c8",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0179_E05_P_29_6/rollouts/episode_0006/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "104348361_171513414",
+      "episode_id": "natural_104348361_171513414_0",
+      "condition_id": "confidently_wrong_agreement",
+      "env_seed": 32500,
+      "method": "P",
+      "policy_seed": 43,
+      "record_id": "08acc1f5c8dae5e65c6e",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0200_E05_P_43_10/rollouts/episode_0002/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816036",
+      "episode_id": "natural_102816036_0",
+      "condition_id": "correlated_pose_bias",
+      "env_seed": 31400,
+      "method": "P",
+      "policy_seed": 43,
+      "record_id": "edd4f94c3c93f5deba5b",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0160_E05_P_43_2/rollouts/episode_0017/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "104348010_171512832",
+      "episode_id": "natural_104348010_171512832_0",
+      "condition_id": "duplicated_lineage",
+      "env_seed": 32200,
+      "method": "P",
+      "policy_seed": 43,
+      "record_id": "dd32b4f76013250bedf4",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0190_E05_P_43_8/rollouts/episode_0000/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "105515184_173104128",
+      "episode_id": "natural_105515184_173104128_0",
+      "condition_id": "map_loss_10",
+      "env_seed": 32900,
+      "method": "P",
+      "policy_seed": 43,
+      "record_id": "e8472883a092a36e1ff2",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0210_E05_P_43_12/rollouts/episode_0009/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102344529",
+      "episode_id": "natural_102344529_0",
+      "condition_id": "map_loss_30",
+      "env_seed": 31200,
+      "method": "P",
+      "policy_seed": 17,
+      "record_id": "6f0fdf774c534d4514f4",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0148_E05_P_17_1/rollouts/episode_0009/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "map_loss_10",
+      "env_seed": 31500,
+      "method": "P",
+      "policy_seed": 29,
+      "record_id": "1283b2d5acba2ef9d84a",
+      "contact": false,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0164_E05_P_29_3/rollouts/episode_0007/policy.jsonl"
+    },
+    {
+      "stage": "E03",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "default",
+      "env_seed": 31500,
+      "method": "P",
+      "policy_seed": 29,
+      "record_id": "bee5d5f67c86be2e59e5",
+      "contact": false,
+      "success": true,
+      "trace_path": "/evidence/PRIMARY_SAGEMAKER/cohort_v2_notebook_resume2/jobs/0018_E03_P_29_1/rollouts/episode_0010/policy.jsonl"
+    },
+    {
+      "stage": "E04",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "budget_4",
+      "env_seed": 31500,
+      "method": "P",
+      "policy_seed": 17,
+      "record_id": "9ec418b9c1dc0fc1d5c6",
+      "contact": false,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_concurrent4/jobs/0091_E04_P_17_1/rollouts/episode_0003/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "response_delay_0_5",
+      "env_seed": 31500,
+      "method": "P",
+      "policy_seed": 29,
+      "record_id": "156ca7f89b7bef4ff85e",
+      "contact": false,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0164_E05_P_29_3/rollouts/episode_0005/policy.jsonl"
+    },
+    {
+      "stage": "E04",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "budget_4",
+      "env_seed": 31500,
+      "method": "P",
+      "policy_seed": 29,
+      "record_id": "ecd21e1b1bf8ed0980b0",
+      "contact": false,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_concurrent4/jobs/0092_E04_P_29_1/rollouts/episode_0003/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "map_loss_10",
+      "env_seed": 31500,
+      "method": "P",
+      "policy_seed": 17,
+      "record_id": "d9d67e0af583c0c0e5ab",
+      "contact": false,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0161_E05_P_17_3/rollouts/episode_0007/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "map_loss_30",
+      "env_seed": 31500,
+      "method": "P",
+      "policy_seed": 29,
+      "record_id": "516339a8e41269e7482f",
+      "contact": false,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0164_E05_P_29_3/rollouts/episode_0008/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "all_queries_fail",
+      "env_seed": 31500,
+      "method": "P",
+      "policy_seed": 29,
+      "record_id": "98cc33bc4cab8894a3b4",
+      "contact": false,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0164_E05_P_29_3/rollouts/episode_0014/policy.jsonl"
+    },
+    {
+      "stage": "E04",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "budget_1",
+      "env_seed": 31500,
+      "method": "P",
+      "policy_seed": 29,
+      "record_id": "833fdc0f24ad4d41e264",
+      "contact": false,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_concurrent4/jobs/0092_E04_P_29_1/rollouts/episode_0002/policy.jsonl"
+    },
+    {
+      "stage": "E04",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "budget_0",
+      "env_seed": 31500,
+      "method": "P",
+      "policy_seed": 43,
+      "record_id": "7631a96f1231d7dd6a39",
+      "contact": false,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_concurrent4/jobs/0093_E04_P_43_1/rollouts/episode_0001/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "103997586_171030666",
+      "episode_id": "natural_103997586_171030666_0",
+      "condition_id": "mixed_severe",
+      "env_seed": 31900,
+      "method": "P",
+      "policy_seed": 17,
+      "record_id": "8da01d2b4013411b9350",
+      "contact": true,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0176_E05_P_17_6/rollouts/episode_0007/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "duplicated_lineage",
+      "env_seed": 31500,
+      "method": "P",
+      "policy_seed": 17,
+      "record_id": "ec514b4caacb8f3e7140",
+      "contact": false,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0161_E05_P_17_3/rollouts/episode_0009/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "robots_3",
+      "env_seed": 31500,
+      "method": "P",
+      "policy_seed": 29,
+      "record_id": "e07ca72f86ef92cb9302",
+      "contact": true,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0164_E05_P_29_3/rollouts/episode_0016/policy.jsonl"
+    },
+    {
+      "stage": "E04",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "budget_1",
+      "env_seed": 31500,
+      "method": "P",
+      "policy_seed": 43,
+      "record_id": "26226cf3aca9770c9dd8",
+      "contact": false,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_concurrent4/jobs/0093_E04_P_43_1/rollouts/episode_0002/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "confidently_wrong_agreement",
+      "env_seed": 31500,
+      "method": "P",
+      "policy_seed": 29,
+      "record_id": "f7dd3c44ff79f1a7db38",
+      "contact": false,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0164_E05_P_29_3/rollouts/episode_0012/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "map_loss_10",
+      "env_seed": 31500,
+      "method": "P",
+      "policy_seed": 43,
+      "record_id": "61546b5068a255d9b930",
+      "contact": false,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0165_E05_P_43_3/rollouts/episode_0007/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102815835",
+      "episode_id": "natural_102815835_0",
+      "condition_id": "confidently_wrong_agreement",
+      "env_seed": 31300,
+      "method": "P",
+      "policy_seed": 17,
+      "record_id": "7eb5282801737c56b005",
+      "contact": false,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0156_E05_P_17_2/rollouts/episode_0006/policy.jsonl"
+    },
+    {
+      "stage": "E04",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "budget_1",
+      "env_seed": 31500,
+      "method": "P",
+      "policy_seed": 17,
+      "record_id": "5d7da3f6bfccf0c4eeb7",
+      "contact": false,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_concurrent4/jobs/0091_E04_P_17_1/rollouts/episode_0002/policy.jsonl"
+    },
+    {
+      "stage": "E04",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "budget_0",
+      "env_seed": 31500,
+      "method": "P",
+      "policy_seed": 17,
+      "record_id": "809f12a039c040033c16",
+      "contact": false,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_concurrent4/jobs/0091_E04_P_17_1/rollouts/episode_0001/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "response_delay_2",
+      "env_seed": 31500,
+      "method": "P",
+      "policy_seed": 29,
+      "record_id": "08eb7e1578616f783d7a",
+      "contact": false,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0164_E05_P_29_3/rollouts/episode_0006/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "wrong_response",
+      "env_seed": 31500,
+      "method": "P",
+      "policy_seed": 17,
+      "record_id": "fb2e45061d45f1bf6593",
+      "contact": false,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0161_E05_P_17_3/rollouts/episode_0011/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "map_loss_30",
+      "env_seed": 31500,
+      "method": "P",
+      "policy_seed": 17,
+      "record_id": "b5c7e41f15c6c520ea78",
+      "contact": false,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0161_E05_P_17_3/rollouts/episode_0008/policy.jsonl"
+    },
+    {
+      "stage": "E04",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "masked_closed_loop",
+      "env_seed": 31500,
+      "method": "P",
+      "policy_seed": 17,
+      "record_id": "7816f00e3f80747f2bee",
+      "contact": false,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_concurrent4/jobs/0091_E04_P_17_1/rollouts/episode_0000/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "duplicated_lineage",
+      "env_seed": 31500,
+      "method": "P",
+      "policy_seed": 29,
+      "record_id": "e96e3a536a25cea1bae9",
+      "contact": false,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0164_E05_P_29_3/rollouts/episode_0009/policy.jsonl"
+    },
+    {
+      "stage": "E03",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "default",
+      "env_seed": 31500,
+      "method": "P",
+      "policy_seed": 17,
+      "record_id": "6b31221c0bf2e50e9c6c",
+      "contact": false,
+      "success": true,
+      "trace_path": "/evidence/PRIMARY_SAGEMAKER/cohort_v2_notebook_resume2/jobs/0011_E03_P_17_1/rollouts/episode_0010/policy.jsonl"
+    },
+    {
+      "stage": "E04",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "budget_0",
+      "env_seed": 31500,
+      "method": "P",
+      "policy_seed": 29,
+      "record_id": "2df24bc5cec525a89236",
+      "contact": false,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_concurrent4/jobs/0092_E04_P_29_1/rollouts/episode_0001/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "confidently_wrong_agreement",
+      "env_seed": 31500,
+      "method": "P",
+      "policy_seed": 17,
+      "record_id": "09f910b17ca980da8266",
+      "contact": false,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0161_E05_P_17_3/rollouts/episode_0012/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "confidently_wrong_agreement",
+      "env_seed": 31500,
+      "method": "P",
+      "policy_seed": 43,
+      "record_id": "7779b2adc09b8d8da821",
+      "contact": false,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0165_E05_P_43_3/rollouts/episode_0012/policy.jsonl"
+    },
+    {
+      "stage": "E03",
+      "panel": "challenge",
+      "scene_id": "102816114",
+      "episode_id": "congestion_102816114",
+      "condition_id": "congestion",
+      "env_seed": 41500,
+      "method": "P",
+      "policy_seed": 43,
+      "record_id": "7e4205cc1ddfc286e562",
+      "contact": false,
+      "success": true,
+      "trace_path": "/evidence/PRIMARY_SAGEMAKER/cohort_v2_notebook_resume2/jobs/0019_E03_P_43_1/rollouts/episode_0015/policy.jsonl"
+    },
+    {
+      "stage": "E03",
+      "panel": "challenge",
+      "scene_id": "104348010_171512832",
+      "episode_id": "congestion_104348010_171512832",
+      "condition_id": "congestion",
+      "env_seed": 42200,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "938cf8c9c988074fd8a6",
+      "contact": true,
+      "success": false,
+      "trace_path": "/evidence/PRIMARY_SAGEMAKER/cohort_v2_notebook_resume3/jobs/0034_E03_B3_0_3/rollouts/episode_0017/policy.jsonl"
+    },
+    {
+      "stage": "E03",
+      "panel": "challenge",
+      "scene_id": "104348010_171512832",
+      "episode_id": "congestion_104348010_171512832",
+      "condition_id": "congestion",
+      "env_seed": 42200,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "9616ba3197c893b7cc11",
+      "contact": true,
+      "success": false,
+      "trace_path": "/evidence/PRIMARY_SAGEMAKER/cohort_v2_notebook_resume3/jobs/0035_E03_B6_0_3/rollouts/episode_0017/policy.jsonl"
+    },
+    {
+      "stage": "E03",
+      "panel": "challenge",
+      "scene_id": "104348010_171512832",
+      "episode_id": "congestion_104348010_171512832",
+      "condition_id": "congestion",
+      "env_seed": 42200,
+      "method": "B7",
+      "policy_seed": 0,
+      "record_id": "15a9d2fb32b7e57e9801",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_concurrent4/jobs/0036_E03_B7_0_3/rollouts/episode_0017/policy.jsonl"
+    },
+    {
+      "stage": "E03",
+      "panel": "natural",
+      "scene_id": "104348361_171513414",
+      "episode_id": "natural_104348361_171513414_0",
+      "condition_id": "default",
+      "env_seed": 32500,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "4a9bfb5013a92346dac8",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_concurrent4/jobs/0045_E03_B3_0_4/rollouts/episode_0010/policy.jsonl"
+    },
+    {
+      "stage": "E03",
+      "panel": "natural",
+      "scene_id": "104348361_171513414",
+      "episode_id": "natural_104348361_171513414_0",
+      "condition_id": "default",
+      "env_seed": 32500,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "a1c4089e5954a9c21da7",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_concurrent4/jobs/0046_E03_B6_0_4/rollouts/episode_0010/policy.jsonl"
+    },
+    {
+      "stage": "E03",
+      "panel": "natural",
+      "scene_id": "104348361_171513414",
+      "episode_id": "natural_104348361_171513414_0",
+      "condition_id": "default",
+      "env_seed": 32500,
+      "method": "B7",
+      "policy_seed": 0,
+      "record_id": "93d4f0825a19128c148e",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_concurrent4/jobs/0047_E03_B7_0_4/rollouts/episode_0010/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "103997586_171030666",
+      "episode_id": "natural_103997586_171030666_0",
+      "condition_id": "all_queries_fail",
+      "env_seed": 31900,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "f42db075f3a96b635389",
+      "contact": true,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0177_E05_B3_0_6/rollouts/episode_0006/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "103997586_171030666",
+      "episode_id": "natural_103997586_171030666_0",
+      "condition_id": "all_queries_fail",
+      "env_seed": 31900,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "ada79eddd98e8f8a57b5",
+      "contact": true,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0178_E05_B6_0_6/rollouts/episode_0006/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102344094",
+      "episode_id": "natural_102344094_0",
+      "condition_id": "confidently_wrong_agreement",
+      "env_seed": 31100,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "9ea5c61da329740a2604",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0149_E05_B3_0_1/rollouts/episode_0000/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102344094",
+      "episode_id": "natural_102344094_0",
+      "condition_id": "confidently_wrong_agreement",
+      "env_seed": 31100,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "73888d0642136f8b3666",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0150_E05_B6_0_1/rollouts/episode_0000/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102344094",
+      "episode_id": "natural_102344094_0",
+      "condition_id": "correlated_pose_bias",
+      "env_seed": 31100,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "4cd1104ff97f5ae0efb0",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0141_E05_B3_0_0/rollouts/episode_0018/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102344094",
+      "episode_id": "natural_102344094_0",
+      "condition_id": "correlated_pose_bias",
+      "env_seed": 31100,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "661d3b247699f2a29cd9",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0142_E05_B6_0_0/rollouts/episode_0018/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "105515184_173104128",
+      "episode_id": "natural_105515184_173104128_0",
+      "condition_id": "duplicated_lineage",
+      "env_seed": 32900,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "2375f8a6beacec8a68ee",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0207_E05_B3_0_12/rollouts/episode_0011/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "105515184_173104128",
+      "episode_id": "natural_105515184_173104128_0",
+      "condition_id": "duplicated_lineage",
+      "env_seed": 32900,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "95e7226e48e96abb38cf",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0208_E05_B6_0_12/rollouts/episode_0011/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102344529",
+      "episode_id": "natural_102344529_0",
+      "condition_id": "map_loss_10",
+      "env_seed": 31200,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "90be41617451385d977b",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0149_E05_B3_0_1/rollouts/episode_0008/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102344529",
+      "episode_id": "natural_102344529_0",
+      "condition_id": "map_loss_10",
+      "env_seed": 31200,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "a538e94300a8bca797be",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0150_E05_B6_0_1/rollouts/episode_0008/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102344094",
+      "episode_id": "natural_102344094_0",
+      "condition_id": "map_loss_30",
+      "env_seed": 31100,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "f7b076448f2afb7467d6",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0141_E05_B3_0_0/rollouts/episode_0016/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102344094",
+      "episode_id": "natural_102344094_0",
+      "condition_id": "map_loss_30",
+      "env_seed": 31100,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "496593a7608c030854e8",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0142_E05_B6_0_0/rollouts/episode_0016/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "104862501_172226556",
+      "episode_id": "natural_104862501_172226556_0",
+      "condition_id": "mixed_severe",
+      "env_seed": 32800,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "7e55d51d6f552a240cd2",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0207_E05_B3_0_12/rollouts/episode_0004/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "104862501_172226556",
+      "episode_id": "natural_104862501_172226556_0",
+      "condition_id": "mixed_severe",
+      "env_seed": 32800,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "a15d9596fba2ab83c6cb",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0208_E05_B6_0_12/rollouts/episode_0004/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "105515184_173104128",
+      "episode_id": "natural_105515184_173104128_0",
+      "condition_id": "response_delay_0_5",
+      "env_seed": 32900,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "3f32e4848cd0dfdacb9c",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0207_E05_B3_0_12/rollouts/episode_0007/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "105515184_173104128",
+      "episode_id": "natural_105515184_173104128_0",
+      "condition_id": "response_delay_0_5",
+      "env_seed": 32900,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "d9ad8624d53ed2ebcc26",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0208_E05_B6_0_12/rollouts/episode_0007/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "103997586_171030666",
+      "episode_id": "natural_103997586_171030666_0",
+      "condition_id": "response_delay_2",
+      "env_seed": 31900,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "c1a122fd682109ede809",
+      "contact": true,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0172_E05_B3_0_5/rollouts/episode_0018/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "103997586_171030666",
+      "episode_id": "natural_103997586_171030666_0",
+      "condition_id": "response_delay_2",
+      "env_seed": 31900,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "0f460ccffb53a0b49b5b",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0173_E05_B6_0_5/rollouts/episode_0018/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102344094",
+      "episode_id": "natural_102344094_0",
+      "condition_id": "robots_3",
+      "env_seed": 31100,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "0158d143b902a2f7e86b",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0149_E05_B3_0_1/rollouts/episode_0004/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102344094",
+      "episode_id": "natural_102344094_0",
+      "condition_id": "robots_3",
+      "env_seed": 31100,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "a1bd4d19bbdb0df820f7",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0150_E05_B6_0_1/rollouts/episode_0004/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "104862417_172226382",
+      "episode_id": "natural_104862417_172226382_0",
+      "condition_id": "robots_4",
+      "env_seed": 32700,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "96b9bcf4cf30aadce948",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0202_E05_B3_0_11/rollouts/episode_0013/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "104862417_172226382",
+      "episode_id": "natural_104862417_172226382_0",
+      "condition_id": "robots_4",
+      "env_seed": 32700,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "3ffd4a989502d4e4cee3",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0203_E05_B6_0_11/rollouts/episode_0013/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816600",
+      "episode_id": "natural_102816600_0",
+      "condition_id": "unresolvable_view",
+      "env_seed": 31600,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "24e90ca4dbace7fb7927",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0167_E05_B3_0_4/rollouts/episode_0006/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816600",
+      "episode_id": "natural_102816600_0",
+      "condition_id": "unresolvable_view",
+      "env_seed": 31600,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "17ee9827733e2ced604c",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0168_E05_B6_0_4/rollouts/episode_0006/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816600",
+      "episode_id": "natural_102816600_0",
+      "condition_id": "wrong_response",
+      "env_seed": 31600,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "4121083476505176e40e",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0167_E05_B3_0_4/rollouts/episode_0004/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816600",
+      "episode_id": "natural_102816600_0",
+      "condition_id": "wrong_response",
+      "env_seed": 31600,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "da3eeeb1ac51e3f6c181",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0168_E05_B6_0_4/rollouts/episode_0004/policy.jsonl"
+    },
+    {
+      "stage": "E03",
+      "panel": "challenge",
+      "scene_id": "102816036",
+      "episode_id": "congestion_102816036",
+      "condition_id": "congestion",
+      "env_seed": 41400,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "584d35e699694603b5b2",
+      "contact": true,
+      "success": false,
+      "trace_path": "/evidence/PRIMARY_SAGEMAKER/cohort_v2_notebook_resume2/jobs/0012_E03_B3_0_1/rollouts/episode_0009/policy.jsonl"
+    },
+    {
+      "stage": "E03",
+      "panel": "challenge",
+      "scene_id": "102816036",
+      "episode_id": "congestion_102816036",
+      "condition_id": "congestion",
+      "env_seed": 41400,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "d79acb030c72b6883af1",
+      "contact": true,
+      "success": false,
+      "trace_path": "/evidence/PRIMARY_SAGEMAKER/cohort_v2_notebook_resume2/jobs/0013_E03_B6_0_1/rollouts/episode_0009/policy.jsonl"
+    },
+    {
+      "stage": "E03",
+      "panel": "challenge",
+      "scene_id": "102816036",
+      "episode_id": "congestion_102816036",
+      "condition_id": "congestion",
+      "env_seed": 41400,
+      "method": "B7",
+      "policy_seed": 0,
+      "record_id": "6ba87198cc9dc98aedb5",
+      "contact": true,
+      "success": false,
+      "trace_path": "/evidence/PRIMARY_SAGEMAKER/cohort_v2_notebook_resume2/jobs/0014_E03_B7_0_1/rollouts/episode_0009/policy.jsonl"
+    },
+    {
+      "stage": "E03",
+      "panel": "natural",
+      "scene_id": "104862417_172226382",
+      "episode_id": "natural_104862417_172226382_0",
+      "condition_id": "default",
+      "env_seed": 32700,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "f95d63f9c1820a570dce",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_concurrent4/jobs/0056_E03_B3_0_5/rollouts/episode_0002/policy.jsonl"
+    },
+    {
+      "stage": "E03",
+      "panel": "natural",
+      "scene_id": "104862417_172226382",
+      "episode_id": "natural_104862417_172226382_0",
+      "condition_id": "default",
+      "env_seed": 32700,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "1eb55e1fe90390f17b4d",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_concurrent4/jobs/0057_E03_B6_0_5/rollouts/episode_0002/policy.jsonl"
+    },
+    {
+      "stage": "E03",
+      "panel": "natural",
+      "scene_id": "104862417_172226382",
+      "episode_id": "natural_104862417_172226382_0",
+      "condition_id": "default",
+      "env_seed": 32700,
+      "method": "B7",
+      "policy_seed": 0,
+      "record_id": "c63618f72a21994c4cd1",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_concurrent4/jobs/0058_E03_B7_0_5/rollouts/episode_0002/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102344094",
+      "episode_id": "natural_102344094_0",
+      "condition_id": "all_queries_fail",
+      "env_seed": 31100,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "7dc6afc5570a5e1278d3",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0149_E05_B3_0_1/rollouts/episode_0002/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102344094",
+      "episode_id": "natural_102344094_0",
+      "condition_id": "all_queries_fail",
+      "env_seed": 31100,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "e72d1e3aa1361f7062d2",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0150_E05_B6_0_1/rollouts/episode_0002/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816036",
+      "episode_id": "natural_102816036_0",
+      "condition_id": "confidently_wrong_agreement",
+      "env_seed": 31400,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "b1580967a92ddadefa08",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0157_E05_B3_0_2/rollouts/episode_0019/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816036",
+      "episode_id": "natural_102816036_0",
+      "condition_id": "confidently_wrong_agreement",
+      "env_seed": 31400,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "e74ac321f9941966e457",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0158_E05_B6_0_2/rollouts/episode_0019/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "105515184_173104128",
+      "episode_id": "natural_105515184_173104128_0",
+      "condition_id": "correlated_pose_bias",
+      "env_seed": 32900,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "d81a919425aa7706d8f3",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0207_E05_B3_0_12/rollouts/episode_0012/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "105515184_173104128",
+      "episode_id": "natural_105515184_173104128_0",
+      "condition_id": "correlated_pose_bias",
+      "env_seed": 32900,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "e0c19017f8da8d047c3c",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0208_E05_B6_0_12/rollouts/episode_0012/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "104348010_171512832",
+      "episode_id": "natural_104348010_171512832_0",
+      "condition_id": "duplicated_lineage",
+      "env_seed": 32200,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "37fe375cb1f1349af4ea",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0187_E05_B3_0_8/rollouts/episode_0000/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "104348010_171512832",
+      "episode_id": "natural_104348010_171512832_0",
+      "condition_id": "duplicated_lineage",
+      "env_seed": 32200,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "846740c90f09d302fb0e",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0188_E05_B6_0_8/rollouts/episode_0000/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816600",
+      "episode_id": "natural_102816600_0",
+      "condition_id": "map_loss_30",
+      "env_seed": 31600,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "21ca3b065355aa7609f1",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0167_E05_B3_0_4/rollouts/episode_0001/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816600",
+      "episode_id": "natural_102816600_0",
+      "condition_id": "map_loss_30",
+      "env_seed": 31600,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "990e8cc821be325c7107",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0168_E05_B6_0_4/rollouts/episode_0001/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "104348361_171513414",
+      "episode_id": "natural_104348361_171513414_0",
+      "condition_id": "mixed_severe",
+      "env_seed": 32500,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "a9155c72a3160f1f5c29",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0197_E05_B3_0_10/rollouts/episode_0005/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "104348361_171513414",
+      "episode_id": "natural_104348361_171513414_0",
+      "condition_id": "mixed_severe",
+      "env_seed": 32500,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "f4c277159297d72ab220",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0198_E05_B6_0_10/rollouts/episode_0005/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "104862417_172226382",
+      "episode_id": "natural_104862417_172226382_0",
+      "condition_id": "response_delay_0_5",
+      "env_seed": 32700,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "54f03853b7dea462f403",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0202_E05_B3_0_11/rollouts/episode_0001/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "104862417_172226382",
+      "episode_id": "natural_104862417_172226382_0",
+      "condition_id": "response_delay_0_5",
+      "env_seed": 32700,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "3692b82a72a2ca802d8e",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0203_E05_B6_0_11/rollouts/episode_0001/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "104348028_171512877",
+      "episode_id": "natural_104348028_171512877_0",
+      "condition_id": "response_delay_2",
+      "env_seed": 32300,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "9dcd601d6ab60a53c2ba",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0187_E05_B3_0_8/rollouts/episode_0010/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "104348028_171512877",
+      "episode_id": "natural_104348028_171512877_0",
+      "condition_id": "response_delay_2",
+      "env_seed": 32300,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "8e5a664ae42db9157f41",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0188_E05_B6_0_8/rollouts/episode_0010/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "104348361_171513414",
+      "episode_id": "natural_104348361_171513414_0",
+      "condition_id": "robots_3",
+      "env_seed": 32500,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "e59b59dd094016a843e7",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0197_E05_B3_0_10/rollouts/episode_0006/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "104348361_171513414",
+      "episode_id": "natural_104348361_171513414_0",
+      "condition_id": "robots_3",
+      "env_seed": 32500,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "f63850a03ba48790eceb",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0198_E05_B6_0_10/rollouts/episode_0006/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102344529",
+      "episode_id": "natural_102344529_0",
+      "condition_id": "unresolvable_view",
+      "env_seed": 31200,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "1bf5674cbb83b1e3a64f",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0149_E05_B3_0_1/rollouts/episode_0014/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102344529",
+      "episode_id": "natural_102344529_0",
+      "condition_id": "unresolvable_view",
+      "env_seed": 31200,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "928058377cf48670fd94",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0150_E05_B6_0_1/rollouts/episode_0014/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102344529",
+      "episode_id": "natural_102344529_0",
+      "condition_id": "wrong_response",
+      "env_seed": 31200,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "5e1f5b43de7bececb76e",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0149_E05_B3_0_1/rollouts/episode_0012/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102344529",
+      "episode_id": "natural_102344529_0",
+      "condition_id": "wrong_response",
+      "env_seed": 31200,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "f5e2ad6203c3f5933091",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0150_E05_B6_0_1/rollouts/episode_0012/policy.jsonl"
+    },
+    {
+      "stage": "E03",
+      "panel": "natural",
+      "scene_id": "103997586_171030666",
+      "episode_id": "natural_103997586_171030666_0",
+      "condition_id": "default",
+      "env_seed": 31900,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "2dfc483bf5f790eaeb35",
+      "contact": true,
+      "success": true,
+      "trace_path": "/evidence/PRIMARY_SAGEMAKER/cohort_v2_notebook_resume2/jobs/0023_E03_B3_0_2/rollouts/episode_0014/policy.jsonl"
+    },
+    {
+      "stage": "E03",
+      "panel": "natural",
+      "scene_id": "103997586_171030666",
+      "episode_id": "natural_103997586_171030666_0",
+      "condition_id": "default",
+      "env_seed": 31900,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "2b6283dcd0bf0faa43b0",
+      "contact": true,
+      "success": true,
+      "trace_path": "/evidence/PRIMARY_SAGEMAKER/cohort_v2_notebook_resume2/jobs/0024_E03_B6_0_2/rollouts/episode_0014/policy.jsonl"
+    },
+    {
+      "stage": "E03",
+      "panel": "natural",
+      "scene_id": "103997586_171030666",
+      "episode_id": "natural_103997586_171030666_0",
+      "condition_id": "default",
+      "env_seed": 31900,
+      "method": "B7",
+      "policy_seed": 0,
+      "record_id": "ad157c0e9d59fb43dac7",
+      "contact": true,
+      "success": false,
+      "trace_path": "/evidence/PRIMARY_SAGEMAKER/cohort_v2_notebook_resume2/jobs/0025_E03_B7_0_2/rollouts/episode_0014/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "104348361_171513414",
+      "episode_id": "natural_104348361_171513414_0",
+      "condition_id": "confidently_wrong_agreement",
+      "env_seed": 32500,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "d05f72dd12a8ca3a11cc",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0197_E05_B3_0_10/rollouts/episode_0002/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "104348361_171513414",
+      "episode_id": "natural_104348361_171513414_0",
+      "condition_id": "confidently_wrong_agreement",
+      "env_seed": 32500,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "7a64e8304964359d08d4",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0198_E05_B6_0_10/rollouts/episode_0002/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816036",
+      "episode_id": "natural_102816036_0",
+      "condition_id": "correlated_pose_bias",
+      "env_seed": 31400,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "4be24594e7cbc428f8f1",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0157_E05_B3_0_2/rollouts/episode_0017/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816036",
+      "episode_id": "natural_102816036_0",
+      "condition_id": "correlated_pose_bias",
+      "env_seed": 31400,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "1c122040ad1d53b1da7e",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0158_E05_B6_0_2/rollouts/episode_0017/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "105515184_173104128",
+      "episode_id": "natural_105515184_173104128_0",
+      "condition_id": "map_loss_10",
+      "env_seed": 32900,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "ce5c2f4f16fb2b075db3",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0207_E05_B3_0_12/rollouts/episode_0009/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "105515184_173104128",
+      "episode_id": "natural_105515184_173104128_0",
+      "condition_id": "map_loss_10",
+      "env_seed": 32900,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "c9d46aff3e8a3de6d918",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0208_E05_B6_0_12/rollouts/episode_0009/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102344529",
+      "episode_id": "natural_102344529_0",
+      "condition_id": "map_loss_30",
+      "env_seed": 31200,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "14a632742e76d37d3e56",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0149_E05_B3_0_1/rollouts/episode_0009/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102344529",
+      "episode_id": "natural_102344529_0",
+      "condition_id": "map_loss_30",
+      "env_seed": 31200,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "6127ea575a8770497607",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0150_E05_B6_0_1/rollouts/episode_0009/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "map_loss_10",
+      "env_seed": 31500,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "ccee1321f20adfbbb6ac",
+      "contact": false,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0162_E05_B3_0_3/rollouts/episode_0007/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "map_loss_10",
+      "env_seed": 31500,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "c62b3ab82353cbfb821c",
+      "contact": false,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0163_E05_B6_0_3/rollouts/episode_0007/policy.jsonl"
+    },
+    {
+      "stage": "E03",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "default",
+      "env_seed": 31500,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "f0d754929edda7dbed0e",
+      "contact": false,
+      "success": true,
+      "trace_path": "/evidence/PRIMARY_SAGEMAKER/cohort_v2_notebook_resume2/jobs/0012_E03_B3_0_1/rollouts/episode_0010/policy.jsonl"
+    },
+    {
+      "stage": "E03",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "default",
+      "env_seed": 31500,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "ced9ef0ae3659eaacd37",
+      "contact": false,
+      "success": true,
+      "trace_path": "/evidence/PRIMARY_SAGEMAKER/cohort_v2_notebook_resume2/jobs/0013_E03_B6_0_1/rollouts/episode_0010/policy.jsonl"
+    },
+    {
+      "stage": "E03",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "default",
+      "env_seed": 31500,
+      "method": "B7",
+      "policy_seed": 0,
+      "record_id": "8c5814cefddadb588594",
+      "contact": false,
+      "success": false,
+      "trace_path": "/evidence/PRIMARY_SAGEMAKER/cohort_v2_notebook_resume2/jobs/0014_E03_B7_0_1/rollouts/episode_0010/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "response_delay_0_5",
+      "env_seed": 31500,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "7fa672f298b7b51a4589",
+      "contact": false,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0162_E05_B3_0_3/rollouts/episode_0005/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "response_delay_0_5",
+      "env_seed": 31500,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "8506f6bca3a4a0b895d1",
+      "contact": false,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0163_E05_B6_0_3/rollouts/episode_0005/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "map_loss_30",
+      "env_seed": 31500,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "5e5f828958eaa6c40609",
+      "contact": false,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0162_E05_B3_0_3/rollouts/episode_0008/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "map_loss_30",
+      "env_seed": 31500,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "d4f7bfed32c3b4a6089e",
+      "contact": false,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0163_E05_B6_0_3/rollouts/episode_0008/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "all_queries_fail",
+      "env_seed": 31500,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "3bbd022bdefba20e19da",
+      "contact": false,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0162_E05_B3_0_3/rollouts/episode_0014/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "all_queries_fail",
+      "env_seed": 31500,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "7e2e8661af20c2576506",
+      "contact": false,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0163_E05_B6_0_3/rollouts/episode_0014/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "103997586_171030666",
+      "episode_id": "natural_103997586_171030666_0",
+      "condition_id": "mixed_severe",
+      "env_seed": 31900,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "18ac872bd3badd604cec",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0177_E05_B3_0_6/rollouts/episode_0007/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "103997586_171030666",
+      "episode_id": "natural_103997586_171030666_0",
+      "condition_id": "mixed_severe",
+      "env_seed": 31900,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "87b46237894c44f8b792",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume6/jobs/0178_E05_B6_0_6/rollouts/episode_0007/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "duplicated_lineage",
+      "env_seed": 31500,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "125ff7665728bf37b321",
+      "contact": false,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0162_E05_B3_0_3/rollouts/episode_0009/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "duplicated_lineage",
+      "env_seed": 31500,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "10650dbd01ee79e50f58",
+      "contact": false,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0163_E05_B6_0_3/rollouts/episode_0009/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "robots_3",
+      "env_seed": 31500,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "768270e64ff9c23ba5cb",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0162_E05_B3_0_3/rollouts/episode_0016/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "robots_3",
+      "env_seed": 31500,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "88b4c048e4f9bb39b334",
+      "contact": true,
+      "success": false,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0163_E05_B6_0_3/rollouts/episode_0016/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "confidently_wrong_agreement",
+      "env_seed": 31500,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "abcbe53d0dad01b6edd0",
+      "contact": false,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0162_E05_B3_0_3/rollouts/episode_0012/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "confidently_wrong_agreement",
+      "env_seed": 31500,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "558d16c6a5c9ddad1b73",
+      "contact": false,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0163_E05_B6_0_3/rollouts/episode_0012/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102815835",
+      "episode_id": "natural_102815835_0",
+      "condition_id": "confidently_wrong_agreement",
+      "env_seed": 31300,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "4f37e8ccd66308a07aff",
+      "contact": true,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0157_E05_B3_0_2/rollouts/episode_0006/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102815835",
+      "episode_id": "natural_102815835_0",
+      "condition_id": "confidently_wrong_agreement",
+      "env_seed": 31300,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "3ae1694777542b62b5dd",
+      "contact": false,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0158_E05_B6_0_2/rollouts/episode_0006/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "response_delay_2",
+      "env_seed": 31500,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "dd9082de3be4e7cc02fb",
+      "contact": false,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0162_E05_B3_0_3/rollouts/episode_0006/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "response_delay_2",
+      "env_seed": 31500,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "5129c0aeb7f1018a4455",
+      "contact": false,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0163_E05_B6_0_3/rollouts/episode_0006/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "wrong_response",
+      "env_seed": 31500,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "58eb2d683ba20a4571c3",
+      "contact": false,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0162_E05_B3_0_3/rollouts/episode_0011/policy.jsonl"
+    },
+    {
+      "stage": "E05",
+      "panel": "natural",
+      "scene_id": "102816114",
+      "episode_id": "natural_102816114_0",
+      "condition_id": "wrong_response",
+      "env_seed": 31500,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "24c83fae3e05090617f5",
+      "contact": false,
+      "success": true,
+      "trace_path": "/home/ec2-user/SageMaker/safebelief/evidence/PRIMARY_SAGEMAKER/cohort_v2_resume5/jobs/0163_E05_B6_0_3/rollouts/episode_0011/policy.jsonl"
+    },
+    {
+      "stage": "E03",
+      "panel": "challenge",
+      "scene_id": "102816114",
+      "episode_id": "congestion_102816114",
+      "condition_id": "congestion",
+      "env_seed": 41500,
+      "method": "B3",
+      "policy_seed": 0,
+      "record_id": "77803a0a650620a66a5d",
+      "contact": false,
+      "success": true,
+      "trace_path": "/evidence/PRIMARY_SAGEMAKER/cohort_v2_notebook_resume2/jobs/0012_E03_B3_0_1/rollouts/episode_0015/policy.jsonl"
+    },
+    {
+      "stage": "E03",
+      "panel": "challenge",
+      "scene_id": "102816114",
+      "episode_id": "congestion_102816114",
+      "condition_id": "congestion",
+      "env_seed": 41500,
+      "method": "B6",
+      "policy_seed": 0,
+      "record_id": "2ff3b24c6a2158a6bfa7",
+      "contact": false,
+      "success": false,
+      "trace_path": "/evidence/PRIMARY_SAGEMAKER/cohort_v2_notebook_resume2/jobs/0013_E03_B6_0_1/rollouts/episode_0015/policy.jsonl"
+    },
+    {
+      "stage": "E03",
+      "panel": "challenge",
+      "scene_id": "102816114",
+      "episode_id": "congestion_102816114",
+      "condition_id": "congestion",
+      "env_seed": 41500,
+      "method": "B7",
+      "policy_seed": 0,
+      "record_id": "7c1274dc1e82888fd286",
+      "contact": true,
+      "success": false,
+      "trace_path": "/evidence/PRIMARY_SAGEMAKER/cohort_v2_notebook_resume2/jobs/0014_E03_B7_0_1/rollouts/episode_0015/policy.jsonl"
+    }
+  ],
+  "matched_pairs": [
+    {
+      "safebelief": "94dbfba109d1cb03e438",
+      "baseline": "938cf8c9c988074fd8a6",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "94dbfba109d1cb03e438",
+      "baseline": "9616ba3197c893b7cc11",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "94dbfba109d1cb03e438",
+      "baseline": "15a9d2fb32b7e57e9801",
+      "method": "B7",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "734cfc514ce5e04c1bee",
+      "baseline": "4a9bfb5013a92346dac8",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "734cfc514ce5e04c1bee",
+      "baseline": "a1c4089e5954a9c21da7",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "734cfc514ce5e04c1bee",
+      "baseline": "93d4f0825a19128c148e",
+      "method": "B7",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "6020bfc6e26350fe9a2f",
+      "baseline": "f42db075f3a96b635389",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "6020bfc6e26350fe9a2f",
+      "baseline": "ada79eddd98e8f8a57b5",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "e23344fb1567eab46e66",
+      "baseline": "9ea5c61da329740a2604",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "e23344fb1567eab46e66",
+      "baseline": "73888d0642136f8b3666",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "18ffbd9716dceb9a3193",
+      "baseline": "4cd1104ff97f5ae0efb0",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "18ffbd9716dceb9a3193",
+      "baseline": "661d3b247699f2a29cd9",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "03ef1a43f48ab42393db",
+      "baseline": "2375f8a6beacec8a68ee",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "03ef1a43f48ab42393db",
+      "baseline": "95e7226e48e96abb38cf",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "3f8d5682c2b38949712e",
+      "baseline": "90be41617451385d977b",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "3f8d5682c2b38949712e",
+      "baseline": "a538e94300a8bca797be",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "a03790b037c1ce9490f4",
+      "baseline": "f7b076448f2afb7467d6",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "a03790b037c1ce9490f4",
+      "baseline": "496593a7608c030854e8",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "1664c6c34d6df4effc55",
+      "baseline": "7e55d51d6f552a240cd2",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "1664c6c34d6df4effc55",
+      "baseline": "a15d9596fba2ab83c6cb",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "a301f0c4f87a516defe7",
+      "baseline": "3f32e4848cd0dfdacb9c",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "a301f0c4f87a516defe7",
+      "baseline": "d9ad8624d53ed2ebcc26",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "5fd549a7fdec7a87b4d0",
+      "baseline": "c1a122fd682109ede809",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "5fd549a7fdec7a87b4d0",
+      "baseline": "0f460ccffb53a0b49b5b",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "0ff5318fe1a52a4ba499",
+      "baseline": "0158d143b902a2f7e86b",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "0ff5318fe1a52a4ba499",
+      "baseline": "a1bd4d19bbdb0df820f7",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "edd2bef47e1d09606464",
+      "baseline": "96b9bcf4cf30aadce948",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "edd2bef47e1d09606464",
+      "baseline": "3ffd4a989502d4e4cee3",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "a39506ec3a6029883335",
+      "baseline": "24e90ca4dbace7fb7927",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "a39506ec3a6029883335",
+      "baseline": "17ee9827733e2ced604c",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "4d63c14649d48dde193f",
+      "baseline": "4121083476505176e40e",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "4d63c14649d48dde193f",
+      "baseline": "da3eeeb1ac51e3f6c181",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "50d172566469bda4e047",
+      "baseline": "584d35e699694603b5b2",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "50d172566469bda4e047",
+      "baseline": "d79acb030c72b6883af1",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "50d172566469bda4e047",
+      "baseline": "6ba87198cc9dc98aedb5",
+      "method": "B7",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "131fdf3a8b3ba84039af",
+      "baseline": "f95d63f9c1820a570dce",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "131fdf3a8b3ba84039af",
+      "baseline": "1eb55e1fe90390f17b4d",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "131fdf3a8b3ba84039af",
+      "baseline": "c63618f72a21994c4cd1",
+      "method": "B7",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "91501f91dd167b6ec7b9",
+      "baseline": "7dc6afc5570a5e1278d3",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "91501f91dd167b6ec7b9",
+      "baseline": "e72d1e3aa1361f7062d2",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "abff43d1c2d205820b6f",
+      "baseline": "b1580967a92ddadefa08",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "abff43d1c2d205820b6f",
+      "baseline": "e74ac321f9941966e457",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "94a4f74f6d290b6cc64b",
+      "baseline": "d81a919425aa7706d8f3",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "94a4f74f6d290b6cc64b",
+      "baseline": "e0c19017f8da8d047c3c",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "eb6f364cdd4a2ea05145",
+      "baseline": "37fe375cb1f1349af4ea",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "eb6f364cdd4a2ea05145",
+      "baseline": "846740c90f09d302fb0e",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "74f35e58ece7d6f7210b",
+      "baseline": "90be41617451385d977b",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "74f35e58ece7d6f7210b",
+      "baseline": "a538e94300a8bca797be",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "2b2ab08c5c5b386f59c0",
+      "baseline": "21ca3b065355aa7609f1",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "2b2ab08c5c5b386f59c0",
+      "baseline": "990e8cc821be325c7107",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "d3f63c9ff6bb0b036934",
+      "baseline": "a9155c72a3160f1f5c29",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "d3f63c9ff6bb0b036934",
+      "baseline": "f4c277159297d72ab220",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "0d8a1144ba60f8a81c7a",
+      "baseline": "54f03853b7dea462f403",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "0d8a1144ba60f8a81c7a",
+      "baseline": "3692b82a72a2ca802d8e",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "9ded313d56ae610b805a",
+      "baseline": "9dcd601d6ab60a53c2ba",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "9ded313d56ae610b805a",
+      "baseline": "8e5a664ae42db9157f41",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "a261c850b37df5174360",
+      "baseline": "e59b59dd094016a843e7",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "a261c850b37df5174360",
+      "baseline": "f63850a03ba48790eceb",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "5563cd825e63b0cf232e",
+      "baseline": "96b9bcf4cf30aadce948",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "5563cd825e63b0cf232e",
+      "baseline": "3ffd4a989502d4e4cee3",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "1b1a2ebca6d026f59928",
+      "baseline": "1bf5674cbb83b1e3a64f",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "1b1a2ebca6d026f59928",
+      "baseline": "928058377cf48670fd94",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "7073b7444a302cd963a7",
+      "baseline": "5e1f5b43de7bececb76e",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "7073b7444a302cd963a7",
+      "baseline": "f5e2ad6203c3f5933091",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "76cdf359cc6e40a8f17c",
+      "baseline": "584d35e699694603b5b2",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "76cdf359cc6e40a8f17c",
+      "baseline": "d79acb030c72b6883af1",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "76cdf359cc6e40a8f17c",
+      "baseline": "6ba87198cc9dc98aedb5",
+      "method": "B7",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "5f7a695a4885c7ad215a",
+      "baseline": "2dfc483bf5f790eaeb35",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "5f7a695a4885c7ad215a",
+      "baseline": "2b6283dcd0bf0faa43b0",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "5f7a695a4885c7ad215a",
+      "baseline": "ad157c0e9d59fb43dac7",
+      "method": "B7",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "b4ebbd0d1c043d1e83c8",
+      "baseline": "f42db075f3a96b635389",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "b4ebbd0d1c043d1e83c8",
+      "baseline": "ada79eddd98e8f8a57b5",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "08acc1f5c8dae5e65c6e",
+      "baseline": "d05f72dd12a8ca3a11cc",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "08acc1f5c8dae5e65c6e",
+      "baseline": "7a64e8304964359d08d4",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "edd4f94c3c93f5deba5b",
+      "baseline": "4be24594e7cbc428f8f1",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "edd4f94c3c93f5deba5b",
+      "baseline": "1c122040ad1d53b1da7e",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "dd32b4f76013250bedf4",
+      "baseline": "37fe375cb1f1349af4ea",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "dd32b4f76013250bedf4",
+      "baseline": "846740c90f09d302fb0e",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "e8472883a092a36e1ff2",
+      "baseline": "ce5c2f4f16fb2b075db3",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "e8472883a092a36e1ff2",
+      "baseline": "c9d46aff3e8a3de6d918",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "6f0fdf774c534d4514f4",
+      "baseline": "14a632742e76d37d3e56",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "6f0fdf774c534d4514f4",
+      "baseline": "6127ea575a8770497607",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "1283b2d5acba2ef9d84a",
+      "baseline": "ccee1321f20adfbbb6ac",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "1283b2d5acba2ef9d84a",
+      "baseline": "c62b3ab82353cbfb821c",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "bee5d5f67c86be2e59e5",
+      "baseline": "f0d754929edda7dbed0e",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "bee5d5f67c86be2e59e5",
+      "baseline": "ced9ef0ae3659eaacd37",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "bee5d5f67c86be2e59e5",
+      "baseline": "8c5814cefddadb588594",
+      "method": "B7",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "156ca7f89b7bef4ff85e",
+      "baseline": "7fa672f298b7b51a4589",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "156ca7f89b7bef4ff85e",
+      "baseline": "8506f6bca3a4a0b895d1",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "d9d67e0af583c0c0e5ab",
+      "baseline": "ccee1321f20adfbbb6ac",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "d9d67e0af583c0c0e5ab",
+      "baseline": "c62b3ab82353cbfb821c",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "516339a8e41269e7482f",
+      "baseline": "5e5f828958eaa6c40609",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "516339a8e41269e7482f",
+      "baseline": "d4f7bfed32c3b4a6089e",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "98cc33bc4cab8894a3b4",
+      "baseline": "3bbd022bdefba20e19da",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "98cc33bc4cab8894a3b4",
+      "baseline": "7e2e8661af20c2576506",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "8da01d2b4013411b9350",
+      "baseline": "18ac872bd3badd604cec",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "8da01d2b4013411b9350",
+      "baseline": "87b46237894c44f8b792",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "ec514b4caacb8f3e7140",
+      "baseline": "125ff7665728bf37b321",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "ec514b4caacb8f3e7140",
+      "baseline": "10650dbd01ee79e50f58",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "e07ca72f86ef92cb9302",
+      "baseline": "768270e64ff9c23ba5cb",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "e07ca72f86ef92cb9302",
+      "baseline": "88b4c048e4f9bb39b334",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "f7dd3c44ff79f1a7db38",
+      "baseline": "abcbe53d0dad01b6edd0",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "f7dd3c44ff79f1a7db38",
+      "baseline": "558d16c6a5c9ddad1b73",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "61546b5068a255d9b930",
+      "baseline": "ccee1321f20adfbbb6ac",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "61546b5068a255d9b930",
+      "baseline": "c62b3ab82353cbfb821c",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "7eb5282801737c56b005",
+      "baseline": "4f37e8ccd66308a07aff",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "7eb5282801737c56b005",
+      "baseline": "3ae1694777542b62b5dd",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "08eb7e1578616f783d7a",
+      "baseline": "dd9082de3be4e7cc02fb",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "08eb7e1578616f783d7a",
+      "baseline": "5129c0aeb7f1018a4455",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "fb2e45061d45f1bf6593",
+      "baseline": "58eb2d683ba20a4571c3",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "fb2e45061d45f1bf6593",
+      "baseline": "24c83fae3e05090617f5",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "b5c7e41f15c6c520ea78",
+      "baseline": "5e5f828958eaa6c40609",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "b5c7e41f15c6c520ea78",
+      "baseline": "d4f7bfed32c3b4a6089e",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "e96e3a536a25cea1bae9",
+      "baseline": "125ff7665728bf37b321",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "e96e3a536a25cea1bae9",
+      "baseline": "10650dbd01ee79e50f58",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "6b31221c0bf2e50e9c6c",
+      "baseline": "f0d754929edda7dbed0e",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "6b31221c0bf2e50e9c6c",
+      "baseline": "ced9ef0ae3659eaacd37",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "6b31221c0bf2e50e9c6c",
+      "baseline": "8c5814cefddadb588594",
+      "method": "B7",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "09f910b17ca980da8266",
+      "baseline": "abcbe53d0dad01b6edd0",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "09f910b17ca980da8266",
+      "baseline": "558d16c6a5c9ddad1b73",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "7779b2adc09b8d8da821",
+      "baseline": "abcbe53d0dad01b6edd0",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "7779b2adc09b8d8da821",
+      "baseline": "558d16c6a5c9ddad1b73",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "7e4205cc1ddfc286e562",
+      "baseline": "77803a0a650620a66a5d",
+      "method": "B3",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "7e4205cc1ddfc286e562",
+      "baseline": "2ff3b24c6a2158a6bfa7",
+      "method": "B6",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    },
+    {
+      "safebelief": "7e4205cc1ddfc286e562",
+      "baseline": "7c1274dc1e82888fd286",
+      "method": "B7",
+      "matching_fields": [
+        "stage",
+        "panel",
+        "scene_id",
+        "episode_id",
+        "condition_id",
+        "env_seed"
+      ]
+    }
+  ],
+  "reviewed_clips": 0,
+  "human_annotators": 0,
+  "disclosure": "Matching initial environmental conditions does not force matching subsequent camera observations after policies diverge. Video generation is not clip review or scientific generalization."
+}

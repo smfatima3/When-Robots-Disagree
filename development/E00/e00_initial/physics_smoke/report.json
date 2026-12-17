@@ -1,0 +1,21 @@
+{
+  "evidence_class": "actual_simulator_instrumentation_primitives_not_benchmark",
+  "habitat_sim_version": "0.3.3",
+  "bullet": true,
+  "world_time_s": 4.000000000000003,
+  "wall_time_s": 0.38393685599999117,
+  "robot_ids": [
+    2,
+    3
+  ],
+  "floor_id": 1,
+  "raw_contact_records": 2221,
+  "active_robot_robot_contact_records": 436,
+  "contact_observed": true,
+  "E00_complete": false,
+  "limitations": [
+    "Primitive instrumentation only",
+    "No human model, navigation, Qwen, HSSD, or baseline validation",
+    "Camera poses use evaluator placement solely for instrumentation, not online policy"
+  ]
+}

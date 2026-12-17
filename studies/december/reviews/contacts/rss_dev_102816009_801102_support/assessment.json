@@ -1,0 +1,8 @@
+{
+  "label": "no_active_contact",
+  "rationale": "The reviewer saw open space in front of Robot 0 and no nearby object in its path.",
+  "reviewer": "Human reviewer in project chat",
+  "other_camera_notes": {
+    "robot_1": "A square box is in front of Robot 1; the reviewer described that view as robot-object."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "robot": 0,
+  "image_sha256": "426213489cd685be1b33806e88743caaf93696e9b345f77f27c88ac4075fe998",
+  "latency_s": 6.641671772999985,
+  "response": "```json\n[\n\t{\"label\": \"door\", \"bbox_2d\": [325, 119, 489, 317]},\n\t{\"label\": \"window\", \"bbox_2d\": [70, 93, 196, 263]}\n]\n```"
+}

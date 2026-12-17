@@ -1,0 +1,137 @@
+{
+  "simulator_commits": {
+    "habitat-sim": {
+      "tag": "v0.3.3",
+      "commit": "acbe6f4922e68145e401e55c30f9dfea460a3f24"
+    },
+    "habitat-lab": {
+      "tag": "v0.3.4",
+      "commit": "cdbb4880519505adf45fba0f0c0c3a3fd18a2a55"
+    }
+  },
+  "model_snapshot_hashes": {
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+    "files": {
+      "README.md": "1fa65dbb08bc9ffe0b020409c8686f08b23008c5a68554353305fd2de6f2b81e",
+      "chat_template.json": "ad60d90252ed0b0705ba14e2d0ad0fec0beac1ea955642b54059b36052d8bc96",
+      "config.json": "77d9ec7321cc572e3579e2c84799c9cadaded63c49ce93b101733349fc330c43",
+      "generation_config.json": "0a3aea82869fe29f20dc95ccf3e2bcff380eca1f5ad6447a4a4b37110b08e43e",
+      "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+      "model-00001-of-00005.safetensors": "e97b877e47fde53a6c6e77aafb36e58e91ee9d95c4a3eeac6f1b5c0e6a1c986e",
+      "model-00002-of-00005.safetensors": "a9a300a43b4724eee2abe7c18ceb26768d0ab011eb0cad19d9bfd2476a24d024",
+      "model-00003-of-00005.safetensors": "111223d173e00bbee81cba1216fad28668df3476706b7fd26f4d5b50f8b3a507",
+      "model-00004-of-00005.safetensors": "ef47f634fa57d46ee134edcc09f34085a47da1e16c12a2abe0d67118be6d72ed",
+      "model-00005-of-00005.safetensors": "0c859795ad3a627a9b95bcb762e059d5b768a4a36fdd4affeff269d93fdecc67",
+      "model.safetensors.index.json": "73b333b0b16e5286ddba615d2caebcd495cf7e616f52eb217a81781393d79de9",
+      "preprocessor_config.json": "f2058c716eef96ccaed1cc1e2d0c08306b62586d535b28d9d08e691b2fab7ca0",
+      "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "tokenizer_config.json": "4abd3520120e266da84c0864fee064d1fb10806f02225911a47253dd38dc5f56",
+      "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    }
+  },
+  "dataset_hashes_licenses": {
+    "path": "protocol/ASSET_MANIFEST_INDEX.json",
+    "sha256": "5bf150c7a579f07297b282112274f25b7672ecb91a385c036522acb0cff184a9"
+  },
+  "scene_splits": {
+    "path": "protocol/SCENE_SPLITS_E02.json",
+    "sha256": "ed50c59cf5c2647d8bfb4329ef082b928399b06befca1a72c88bede32deca3b3"
+  },
+  "geometry_motion_sensor_contract": {
+    "path": "protocol/PRIMARY_GEOMETRY_CONTRACT.json",
+    "sha256": "a01eb3a03bdd6204ef53bd9feca8021143f48e63ec9d205da1a5258caa066ca4"
+  },
+  "contact_validation_report": {
+    "path": "protocol/E00_review_initial_E01.json",
+    "sha256": "ffa677cf29440a71505692b5a20bb8746c552de0d31a9d3fd5192d94adc9a8e0"
+  },
+  "baseline_fidelity_reports": {
+    "path": "protocol/BASELINE_ADAPTATION_REVIEW.json",
+    "sha256": "7dc58a6092ba4ef81af8aa26078b4b2e2b3b523e0f1f926874f9ff255c830475"
+  },
+  "query_cost_contract": {
+    "path": "protocol/PRIMARY_QUERY_CONTRACT.json",
+    "sha256": "8080a7957faaba7a37153695e5ac18794b7166e0848cd73abc850b3a8e0cd296"
+  },
+  "task_success_deadline_contract": {
+    "path": "protocol/PRIMARY_GEOMETRY_CONTRACT.json",
+    "sha256": "a01eb3a03bdd6204ef53bd9feca8021143f48e63ec9d205da1a5258caa066ca4"
+  },
+  "resource_ceiling": {
+    "path": "protocol/RESOURCE_AUTHORIZATION.json",
+    "sha256": "e63cc6f18620329c002e7fe231528fef96bd64f72e016155c5967344acda3f9a"
+  },
+  "environment_export": {
+    "status": "installed_and_smoked_on_actual_H100",
+    "container": {
+      "image_id": "im-01M74RE7T3P1W7V820VFB76HEX",
+      "sandbox_id": "[cloud-id]"
+    },
+    "files": [
+      "../../evidence/e00_initial/habitat_conda_explicit_final.txt",
+      "../../evidence/e00_initial/habitat_pip_freeze_final.txt",
+      "../../evidence/e00_initial/model_pip_freeze_final.txt"
+    ]
+  },
+  "analysis_protocol": {
+    "path": "protocol/PRIMARY_PREREGISTRATION.md",
+    "sha256": "ec3ba2ab2103fc95ceb6aae32f34af30a23bbce1133fcf4af7e8d9b7a35f9424"
+  },
+  "measurement_definitions": {
+    "path": "protocol/evidence/E00_measurement_report.json",
+    "sha256": "3f5a8e9330719595ec75ea82494970cdaaa5f3dd8a93dfc63e42273999d7c9f6"
+  },
+  "observation_boundary": {
+    "path": "protocol/E01_observation_boundary.json",
+    "sha256": "29cf65c72e7484ff0104e694572b342ddfaffeadb9e24dabb1aae807f0c19d52"
+  },
+  "development_intervention_protocol": {
+    "path": "protocol/E01_intervention.json",
+    "sha256": "0852889fe00a9c11e8cf0e39d8f5f791971c48b8988fab1205976c6593749ebd"
+  },
+  "baseline_implementations": {
+    "path": "protocol/source_tree.json",
+    "sha256": "64b727d2595cd6c483b0cff609769a944f4e11b077cd75187bae9a218a412c09"
+  },
+  "development_checkpoints": {
+    "path": "protocol/model_manifest.json",
+    "sha256": "0b9cc608c00f1e3c6c6decc96755bea5f2114939ee435a3c0074e17eba9eb745"
+  },
+  "tuning_budgets": {
+    "path": "protocol/TUNING_AND_CALIBRATION.json",
+    "sha256": "3dc561f3a6f91815b7a807ed3e16aa999c2a0fdc713bbc352b33406aa1ab8f13"
+  },
+  "calibration_procedure": {
+    "path": "protocol/TUNING_AND_CALIBRATION.json",
+    "sha256": "3dc561f3a6f91815b7a807ed3e16aa999c2a0fdc713bbc352b33406aa1ab8f13"
+  },
+  "primary_protocol": {
+    "path": "protocol/PRIMARY_PREREGISTRATION.md",
+    "sha256": "ec3ba2ab2103fc95ceb6aae32f34af30a23bbce1133fcf4af7e8d9b7a35f9424"
+  },
+  "test_manifest": {
+    "path": "protocol/test_manifest.json",
+    "sha256": "af39109352084469fa25a1cecfb5a7a62763ebb5645ddd3804f462a723b46569"
+  },
+  "sample_sizes": {
+    "path": "protocol/EXPLORATORY_POWER_AND_ALLOCATION.json",
+    "sha256": "7e1b29f866293196d5a2399e23e1ffc7734d669cfcff044e637e564c626ab9b9"
+  },
+  "analysis_code": {
+    "path": "analysis/primary_results.py",
+    "sha256": "b9b33f30414f05f73f73b8c0a28eaaecf950f84d1c9aefc518410c1f82c55133"
+  },
+  "exclusions": {
+    "path": "protocol/EXCLUSIONS_AND_RETRIES.json",
+    "sha256": "42c81b693eb18e8fb21bf3b76126949666faee35d4014424ecbb4901748f881c"
+  },
+  "resource_plan": {
+    "path": "protocol/RESOURCE_AUTHORIZATION.json",
+    "sha256": "e63cc6f18620329c002e7fe231528fef96bd64f72e016155c5967344acda3f9a"
+  },
+  "sagemaker_migration": {
+    "path": "protocol/SAGEMAKER_MIGRATION_AMENDMENT.json",
+    "sha256": "42ee8639b6a0ac24e0bf24676db9b1a7db4da4cf756207a422d3cb102663acfc"
+  }
+}

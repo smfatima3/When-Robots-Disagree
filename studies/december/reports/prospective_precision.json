@@ -1,0 +1,119 @@
+{
+  "basis": "Historical E03 natural cohort only; 20 historical layouts, five paired IDs per layout; 3 SafeBelief seeds averaged per ID. New test data unobserved.",
+  "historical_records_sha256": "f96fd9ed496a4890f38ba8b86295ba33528c092dfe17aaa65b7558f56cc99c9e",
+  "seed": 31415,
+  "iterations": 3000,
+  "endpoints": [
+    "prohibited contact",
+    "team success"
+  ],
+  "order": [
+    "B3",
+    "B6",
+    "B7"
+  ],
+  "designs": [
+    {
+      "scenes": 20,
+      "episodes_per_scene": 1,
+      "scenarios": [
+        {
+          "assumed_contact_difference": -0.1,
+          "assumed_success_difference": 0.0,
+          "all_three_joint_claims_power": 0.0,
+          "mc_standard_error": 0.0
+        },
+        {
+          "assumed_contact_difference": -0.1,
+          "assumed_success_difference": 0.05,
+          "all_three_joint_claims_power": 0.0016666666666666668,
+          "mc_standard_error": 0.0007447346034861208
+        }
+      ],
+      "median_95pct_halfwidth": {
+        "B3": [
+          0.16322731396288204,
+          0.14405179483524308
+        ],
+        "B6": [
+          0.1669132437467854,
+          0.14405179483524308
+        ],
+        "B7": [
+          0.14734860134136837,
+          0.6073614619083052
+        ]
+      }
+    },
+    {
+      "scenes": 30,
+      "episodes_per_scene": 1,
+      "scenarios": [
+        {
+          "assumed_contact_difference": -0.1,
+          "assumed_success_difference": 0.0,
+          "all_three_joint_claims_power": 0.0,
+          "mc_standard_error": 0.0
+        },
+        {
+          "assumed_contact_difference": -0.1,
+          "assumed_success_difference": 0.05,
+          "all_three_joint_claims_power": 0.006666666666666667,
+          "mc_standard_error": 0.0014857346355952692
+        }
+      ],
+      "median_95pct_halfwidth": {
+        "B3": [
+          0.12944801100119746,
+          0.1139368830136689
+        ],
+        "B6": [
+          0.13351117216231564,
+          0.11393688301366882
+        ],
+        "B7": [
+          0.1175523811634433,
+          0.4959085570353965
+        ]
+      }
+    },
+    {
+      "scenes": 40,
+      "episodes_per_scene": 1,
+      "scenarios": [
+        {
+          "assumed_contact_difference": -0.1,
+          "assumed_success_difference": 0.0,
+          "all_three_joint_claims_power": 0.001,
+          "mc_standard_error": 0.0005770615218501404
+        },
+        {
+          "assumed_contact_difference": -0.1,
+          "assumed_success_difference": 0.05,
+          "all_three_joint_claims_power": 0.018,
+          "mc_standard_error": 0.002427344227751803
+        }
+      ],
+      "median_95pct_halfwidth": {
+        "B3": [
+          0.11115497345540637,
+          0.09716692882313983
+        ],
+        "B6": [
+          0.11422568423858512,
+          0.08620174575218857
+        ],
+        "B7": [
+          0.100954302504455,
+          0.4294694083467376
+        ]
+      }
+    }
+  ],
+  "chosen": {
+    "scenes": 20,
+    "ids_per_scene": 1
+  },
+  "designation": "EXPLORATORY if adequacy for joint noninferiority is unestablished",
+  "interpretation": "Working alternatives re-center historical contrasts and retain their covariance. Simulations assume historical variability transports; they do not establish an effect. The notebook default is a feasibility-limited allocation. No adaptive expansion from held-out outcomes."
+}

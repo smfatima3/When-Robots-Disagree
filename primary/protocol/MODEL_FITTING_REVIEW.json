@@ -1,0 +1,2923 @@
+{
+  "status": {
+    "execution_status": "COMPLETE",
+    "scientific_conclusion": "INCONCLUSIVE",
+    "comparative_ready": false,
+    "scope": "full-query estimator fitting, not held-out efficacy",
+    "trained_checkpoints": 15,
+    "actual_training_states": 400,
+    "actual_calibration_states": 100,
+    "remaining": [
+      "full baseline/common-harness integration",
+      "frozen test manifest and evidence review"
+    ]
+  },
+  "reports": [
+    {
+      "variant": "safety_and_task",
+      "seed": 17,
+      "training_states": 400,
+      "calibration_states": 100,
+      "calibration_brier": {
+        "contact": 0.2972370614277628,
+        "success": 0.060254638480554824,
+        "acquisition_contact": 0.22606426251955233,
+        "nonacquisition_contact": 0.3011329728009328
+      },
+      "calibration_duration_mse": 0.015171012451273317,
+      "response_nll": 0.5101031161280629,
+      "checkpoint": "/evidence/E02_JOBS/Full_query_models_hina_20261115T012027952873Z/models/safety_and_task_17.pt",
+      "sha256": "6d40f2a40424637151eb2f34e35346618dca646fa2270b210ca1061333ec9f16",
+      "temperatures": [
+        7.999963951903506,
+        1.593331144321141,
+        1.0416108384527643,
+        7.999963396599823,
+        7.9999645988348185
+      ],
+      "leave_one_scene_out_calibration": [
+        {
+          "held_out_scene": "102344439",
+          "temperatures_from_other_scenes": [
+            7.999964859068228,
+            1.7269408367233305,
+            1.0679282405445638,
+            7.999969957134961,
+            7.9999652986000385
+          ],
+          "response_temperature": 1.5670760827435004,
+          "brier_by_head": [
+            0.26992730396765247,
+            0.04142713511341361,
+            0.012005556656807961,
+            0.21834956758377325,
+            0.28021700855282183
+          ],
+          "response_nll": 0.7419307827949524,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102344457",
+          "temperatures_from_other_scenes": [
+            7.999962817109804,
+            1.7521873106630435,
+            1.0661536717917468,
+            7.806092105483607,
+            7.999963185289864
+          ],
+          "response_temperature": 1.5882292181086417,
+          "brier_by_head": [
+            0.3501996623814396,
+            0.028439114331678114,
+            0.008049084805333274,
+            0.28353356213569725,
+            0.3604580583425412
+          ],
+          "response_nll": 0.5682300329208374,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102344469",
+          "temperatures_from_other_scenes": [
+            7.999962421377246,
+            1.555084799803955,
+            1.019897887870511,
+            7.999954587510054,
+            7.999963294901811
+          ],
+          "response_temperature": 1.7405453727356066,
+          "brier_by_head": [
+            0.3339919300839565,
+            0.063428192856026,
+            0.015433478073642688,
+            0.24480963663487454,
+            0.33710460339392667
+          ],
+          "response_nll": 0.4348689913749695,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102815859",
+          "temperatures_from_other_scenes": [
+            7.9999653349279445,
+            1.2942671383635211,
+            1.0126863840151215,
+            7.999956095164748,
+            7.99996618293023
+          ],
+          "response_temperature": 1.8368670937744078,
+          "brier_by_head": [
+            0.2348293743716484,
+            0.11342512220516783,
+            0.02584422673386679,
+            0.15918290016432773,
+            0.22675224938974456
+          ],
+          "response_nll": 0.3373289108276367,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        }
+      ],
+      "training_history": [
+        {
+          "epoch": 0,
+          "loss": 2.315457820892334
+        },
+        {
+          "epoch": 20,
+          "loss": 1.5404942035675049
+        },
+        {
+          "epoch": 40,
+          "loss": 1.0612146854400635
+        },
+        {
+          "epoch": 60,
+          "loss": 0.8507958650588989
+        },
+        {
+          "epoch": 80,
+          "loss": 0.7792239189147949
+        },
+        {
+          "epoch": 100,
+          "loss": 0.7260689735412598
+        },
+        {
+          "epoch": 120,
+          "loss": 0.6640580892562866
+        },
+        {
+          "epoch": 140,
+          "loss": 0.5968901515007019
+        },
+        {
+          "epoch": 160,
+          "loss": 0.5267137289047241
+        },
+        {
+          "epoch": 180,
+          "loss": 0.46428215503692627
+        },
+        {
+          "epoch": 200,
+          "loss": 0.4089968204498291
+        },
+        {
+          "epoch": 220,
+          "loss": 0.3589757978916168
+        },
+        {
+          "epoch": 240,
+          "loss": 0.315757691860199
+        },
+        {
+          "epoch": 260,
+          "loss": 0.27868616580963135
+        },
+        {
+          "epoch": 280,
+          "loss": 0.24654144048690796
+        },
+        {
+          "epoch": 300,
+          "loss": 0.21941016614437103
+        },
+        {
+          "epoch": 320,
+          "loss": 0.1965327262878418
+        },
+        {
+          "epoch": 340,
+          "loss": 0.17695362865924835
+        },
+        {
+          "epoch": 360,
+          "loss": 0.15988123416900635
+        },
+        {
+          "epoch": 380,
+          "loss": 0.14490336179733276
+        }
+      ],
+      "wall_s": 3.3028119929999775,
+      "scope": "final calibration fitted on four separate scenes; scene-held-out temperature diagnostics included; not E03 efficacy evidence"
+    },
+    {
+      "variant": "safety_and_task",
+      "seed": 29,
+      "training_states": 400,
+      "calibration_states": 100,
+      "calibration_brier": {
+        "contact": 0.271356877847734,
+        "success": 0.05217075871896996,
+        "acquisition_contact": 0.2102797352463228,
+        "nonacquisition_contact": 0.2728357573338192
+      },
+      "calibration_duration_mse": 0.01388673828279522,
+      "response_nll": 0.5293789155676215,
+      "checkpoint": "/evidence/E02_JOBS/Full_query_models_hina_20261115T012027952873Z/models/safety_and_task_29.pt",
+      "sha256": "299db907e6642604b04a575e566462e72b120ea8d6634014dd5e71bfa564309a",
+      "temperatures": [
+        7.999961263614337,
+        1.3963252048437556,
+        1.0220197161057278,
+        7.708408838694964,
+        7.999962869229545
+      ],
+      "leave_one_scene_out_calibration": [
+        {
+          "held_out_scene": "102344439",
+          "temperatures_from_other_scenes": [
+            7.999961470721847,
+            1.5288046867761342,
+            1.0509536238000052,
+            7.346141962799295,
+            7.999962919338968
+          ],
+          "response_temperature": 1.4491931381080223,
+          "brier_by_head": [
+            0.27324537092104206,
+            0.03620398688319142,
+            0.011258752051406666,
+            0.22345480037669735,
+            0.2786940162465596
+          ],
+          "response_nll": 0.8534862995147705,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102344457",
+          "temperatures_from_other_scenes": [
+            7.999961392957378,
+            1.5502188398274606,
+            1.0298816740633854,
+            6.272018304076318,
+            7.999962792756282
+          ],
+          "response_temperature": 1.6375250127725414,
+          "brier_by_head": [
+            0.29945748419571927,
+            0.011833405645858282,
+            0.004424455801894555,
+            0.26979044257460005,
+            0.31180279016580004
+          ],
+          "response_nll": 0.5356834530830383,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102344469",
+          "temperatures_from_other_scenes": [
+            7.999959489701006,
+            1.364436474867344,
+            0.994177440065821,
+            7.238449436046662,
+            7.99996131452785
+          ],
+          "response_temperature": 1.7136998565645025,
+          "brier_by_head": [
+            0.2996083496263861,
+            0.05844946681156455,
+            0.015123188687098605,
+            0.22198478626114132,
+            0.30160929894616795
+          ],
+          "response_nll": 0.4577904939651489,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102815859",
+          "temperatures_from_other_scenes": [
+            7.999962475023138,
+            1.076326958131792,
+            1.0119144839865502,
+            7.999963445914951,
+            7.999964184318594
+          ],
+          "response_temperature": 1.8450775575423173,
+          "brier_by_head": [
+            0.21311631753563445,
+            0.10844545739254109,
+            0.02517040548733834,
+            0.13847413183590454,
+            0.19923693714307067
+          ],
+          "response_nll": 0.34220945835113525,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        }
+      ],
+      "training_history": [
+        {
+          "epoch": 0,
+          "loss": 2.3899877071380615
+        },
+        {
+          "epoch": 20,
+          "loss": 1.605665922164917
+        },
+        {
+          "epoch": 40,
+          "loss": 1.107440710067749
+        },
+        {
+          "epoch": 60,
+          "loss": 0.8681456446647644
+        },
+        {
+          "epoch": 80,
+          "loss": 0.7913459539413452
+        },
+        {
+          "epoch": 100,
+          "loss": 0.7415850162506104
+        },
+        {
+          "epoch": 120,
+          "loss": 0.6908390522003174
+        },
+        {
+          "epoch": 140,
+          "loss": 0.6317129135131836
+        },
+        {
+          "epoch": 160,
+          "loss": 0.5651065111160278
+        },
+        {
+          "epoch": 180,
+          "loss": 0.500950813293457
+        },
+        {
+          "epoch": 200,
+          "loss": 0.4442278742790222
+        },
+        {
+          "epoch": 220,
+          "loss": 0.3942798376083374
+        },
+        {
+          "epoch": 240,
+          "loss": 0.3491308093070984
+        },
+        {
+          "epoch": 260,
+          "loss": 0.30875280499458313
+        },
+        {
+          "epoch": 280,
+          "loss": 0.27473321557044983
+        },
+        {
+          "epoch": 300,
+          "loss": 0.24568480253219604
+        },
+        {
+          "epoch": 320,
+          "loss": 0.2199004888534546
+        },
+        {
+          "epoch": 340,
+          "loss": 0.19695979356765747
+        },
+        {
+          "epoch": 360,
+          "loss": 0.17650820314884186
+        },
+        {
+          "epoch": 380,
+          "loss": 0.15816470980644226
+        }
+      ],
+      "wall_s": 0.9070800639999561,
+      "scope": "final calibration fitted on four separate scenes; scene-held-out temperature diagnostics included; not E03 efficacy evidence"
+    },
+    {
+      "variant": "safety_and_task",
+      "seed": 43,
+      "training_states": 400,
+      "calibration_states": 100,
+      "calibration_brier": {
+        "contact": 0.2910819088934487,
+        "success": 0.05888880434434869,
+        "acquisition_contact": 0.21488358366626092,
+        "nonacquisition_contact": 0.2942380559006441
+      },
+      "calibration_duration_mse": 0.013940971972499421,
+      "response_nll": 0.523032357813909,
+      "checkpoint": "/evidence/E02_JOBS/Full_query_models_hina_20261115T012027952873Z/models/safety_and_task_43.pt",
+      "sha256": "d63266b82f52598ae067969d36973c9553cf9f44797726453efdf98fa90dfa33",
+      "temperatures": [
+        7.999962509752101,
+        1.365910147136153,
+        0.9679991600936547,
+        7.999955478856051,
+        7.99996313605782
+      ],
+      "leave_one_scene_out_calibration": [
+        {
+          "held_out_scene": "102344439",
+          "temperatures_from_other_scenes": [
+            7.999963332853895,
+            1.4914674017350698,
+            1.011162611593759,
+            7.999949462275741,
+            7.999963778894905
+          ],
+          "response_temperature": 1.580414688374648,
+          "brier_by_head": [
+            0.2704038730507522,
+            0.03965839447159772,
+            0.011637777552737084,
+            0.19054892107842342,
+            0.2800895297509691
+          ],
+          "response_nll": 0.6586342453956604,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102344457",
+          "temperatures_from_other_scenes": [
+            7.999960484411515,
+            1.4983698591023513,
+            0.972009526792621,
+            5.500399721979464,
+            7.99996102828238
+          ],
+          "response_temperature": 1.5650106982130123,
+          "brier_by_head": [
+            0.35987186621651435,
+            0.030864972358118622,
+            0.007641467465189958,
+            0.3199044476321705,
+            0.3666076415678692
+          ],
+          "response_nll": 0.5738500952720642,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102344469",
+          "temperatures_from_other_scenes": [
+            7.9999620757513465,
+            1.273151030281682,
+            0.9376362073100133,
+            7.999948958841308,
+            7.99996273178408
+          ],
+          "response_temperature": 1.712081971796221,
+          "brier_by_head": [
+            0.3109542027702531,
+            0.07483444875657534,
+            0.01726422641795402,
+            0.22285140131188372,
+            0.3119526501133137
+          ],
+          "response_nll": 0.46642372012138367,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102815859",
+          "temperatures_from_other_scenes": [
+            7.999963739757984,
+            1.1816670783557326,
+            0.9502076980434822,
+            7.999970250688172,
+            7.9999645542016875
+          ],
+          "response_temperature": 1.7615205203465625,
+          "brier_by_head": [
+            0.22309772173459194,
+            0.09397911728885561,
+            0.020032398808806313,
+            0.15732908124528727,
+            0.21830243324274307
+          ],
+          "response_nll": 0.41762015223503113,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        }
+      ],
+      "training_history": [
+        {
+          "epoch": 0,
+          "loss": 2.3310818672180176
+        },
+        {
+          "epoch": 20,
+          "loss": 1.5461045503616333
+        },
+        {
+          "epoch": 40,
+          "loss": 1.070055603981018
+        },
+        {
+          "epoch": 60,
+          "loss": 0.8547219038009644
+        },
+        {
+          "epoch": 80,
+          "loss": 0.7831602096557617
+        },
+        {
+          "epoch": 100,
+          "loss": 0.732241153717041
+        },
+        {
+          "epoch": 120,
+          "loss": 0.6779915690422058
+        },
+        {
+          "epoch": 140,
+          "loss": 0.6131811738014221
+        },
+        {
+          "epoch": 160,
+          "loss": 0.5448386669158936
+        },
+        {
+          "epoch": 180,
+          "loss": 0.4828525185585022
+        },
+        {
+          "epoch": 200,
+          "loss": 0.42776626348495483
+        },
+        {
+          "epoch": 220,
+          "loss": 0.378339946269989
+        },
+        {
+          "epoch": 240,
+          "loss": 0.3345828354358673
+        },
+        {
+          "epoch": 260,
+          "loss": 0.2964339554309845
+        },
+        {
+          "epoch": 280,
+          "loss": 0.261946439743042
+        },
+        {
+          "epoch": 300,
+          "loss": 0.23091939091682434
+        },
+        {
+          "epoch": 320,
+          "loss": 0.2040039449930191
+        },
+        {
+          "epoch": 340,
+          "loss": 0.1809399127960205
+        },
+        {
+          "epoch": 360,
+          "loss": 0.1610565483570099
+        },
+        {
+          "epoch": 380,
+          "loss": 0.14413753151893616
+        }
+      ],
+      "wall_s": 0.9060546820001036,
+      "scope": "final calibration fitted on four separate scenes; scene-held-out temperature diagnostics included; not E03 efficacy evidence"
+    },
+    {
+      "variant": "task_only",
+      "seed": 17,
+      "training_states": 400,
+      "calibration_states": 100,
+      "calibration_brier": {
+        "success": 0.06484783652569996
+      },
+      "calibration_duration_mse": 0.015107763904779812,
+      "response_nll": 0.5101031161280629,
+      "checkpoint": "/evidence/E02_JOBS/Full_query_models_hina_20261115T012027952873Z/models/task_only_17.pt",
+      "sha256": "d0a0f42273c27029f24cc6a7ac1e98704e8e0c9059f12977009812d8090075ac",
+      "temperatures": [
+        1.0,
+        3.0354719254107563,
+        1.0396428299371459,
+        1.0,
+        1.0
+      ],
+      "leave_one_scene_out_calibration": [
+        {
+          "held_out_scene": "102344439",
+          "temperatures_from_other_scenes": [
+            1.0,
+            3.275607341101686,
+            1.0651117192212298,
+            1.0,
+            1.0
+          ],
+          "response_temperature": 1.5670760827435004,
+          "brier_by_head": [
+            0.23281960603642252,
+            0.040696736097846034,
+            0.009473538550384278,
+            0.2608798283283638,
+            0.3293472869246878
+          ],
+          "response_nll": 0.7419307827949524,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102344457",
+          "temperatures_from_other_scenes": [
+            1.0,
+            3.2315080562722858,
+            1.040143714680362,
+            1.0,
+            1.0
+          ],
+          "response_temperature": 1.5882292181086417,
+          "brier_by_head": [
+            0.2323679035626551,
+            0.03330409787580193,
+            0.00876780254887695,
+            0.2604666800860627,
+            0.34282957650975465
+          ],
+          "response_nll": 0.5682300329208374,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102344469",
+          "temperatures_from_other_scenes": [
+            1.0,
+            3.0189182575591467,
+            1.0231933619937912,
+            1.0,
+            1.0
+          ],
+          "response_temperature": 1.7405453727356066,
+          "brier_by_head": [
+            0.24852635405620593,
+            0.07434394783085681,
+            0.016572562146371282,
+            0.2590825275314763,
+            0.28528076910047123
+          ],
+          "response_nll": 0.4348689913749695,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102815859",
+          "temperatures_from_other_scenes": [
+            1.0,
+            2.5734592509040803,
+            1.0305554430980128,
+            1.0,
+            1.0
+          ],
+          "response_temperature": 1.8368670937744078,
+          "brier_by_head": [
+            0.2802196269952583,
+            0.11469913827045469,
+            0.025891916129473492,
+            0.30613416443118785,
+            0.18571130950435047
+          ],
+          "response_nll": 0.3373289108276367,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        }
+      ],
+      "training_history": [
+        {
+          "epoch": 0,
+          "loss": 2.336580276489258
+        },
+        {
+          "epoch": 20,
+          "loss": 1.2470028400421143
+        },
+        {
+          "epoch": 40,
+          "loss": 0.7503294944763184
+        },
+        {
+          "epoch": 60,
+          "loss": 0.5520477890968323
+        },
+        {
+          "epoch": 80,
+          "loss": 0.49076029658317566
+        },
+        {
+          "epoch": 100,
+          "loss": 0.454481840133667
+        },
+        {
+          "epoch": 120,
+          "loss": 0.41965240240097046
+        },
+        {
+          "epoch": 140,
+          "loss": 0.38356417417526245
+        },
+        {
+          "epoch": 160,
+          "loss": 0.3478311598300934
+        },
+        {
+          "epoch": 180,
+          "loss": 0.31271782517433167
+        },
+        {
+          "epoch": 200,
+          "loss": 0.2775013744831085
+        },
+        {
+          "epoch": 220,
+          "loss": 0.24332308769226074
+        },
+        {
+          "epoch": 240,
+          "loss": 0.2142382562160492
+        },
+        {
+          "epoch": 260,
+          "loss": 0.18984732031822205
+        },
+        {
+          "epoch": 280,
+          "loss": 0.16955295205116272
+        },
+        {
+          "epoch": 300,
+          "loss": 0.15274374186992645
+        },
+        {
+          "epoch": 320,
+          "loss": 0.13857322931289673
+        },
+        {
+          "epoch": 340,
+          "loss": 0.1262473315000534
+        },
+        {
+          "epoch": 360,
+          "loss": 0.11529810726642609
+        },
+        {
+          "epoch": 380,
+          "loss": 0.1054602786898613
+        }
+      ],
+      "wall_s": 0.9513768150000033,
+      "scope": "final calibration fitted on four separate scenes; scene-held-out temperature diagnostics included; not E03 efficacy evidence"
+    },
+    {
+      "variant": "task_only",
+      "seed": 29,
+      "training_states": 400,
+      "calibration_states": 100,
+      "calibration_brier": {
+        "success": 0.06324924803683989
+      },
+      "calibration_duration_mse": 0.01407711393631302,
+      "response_nll": 0.5293789155676215,
+      "checkpoint": "/evidence/E02_JOBS/Full_query_models_hina_20261115T012027952873Z/models/task_only_29.pt",
+      "sha256": "96d796c5c110ec36377af628f06cf76dca141478f0b14dc24e4f637445f8c8cf",
+      "temperatures": [
+        1.0,
+        2.973223486685522,
+        1.030767594469485,
+        1.0,
+        1.0
+      ],
+      "leave_one_scene_out_calibration": [
+        {
+          "held_out_scene": "102344439",
+          "temperatures_from_other_scenes": [
+            1.0,
+            3.373926326959273,
+            1.0608672309338165,
+            1.0,
+            1.0
+          ],
+          "response_temperature": 1.4491931381080223,
+          "brier_by_head": [
+            0.37735124961943306,
+            0.016652066082080107,
+            0.003639623217037858,
+            0.25255318821043393,
+            0.37317416300623596
+          ],
+          "response_nll": 0.8534862995147705,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102344457",
+          "temperatures_from_other_scenes": [
+            1.0,
+            3.1802750219917604,
+            1.036904170009691,
+            1.0,
+            1.0
+          ],
+          "response_temperature": 1.6375250127725414,
+          "brier_by_head": [
+            0.3933134540209007,
+            0.03580247259857366,
+            0.007666245032277021,
+            0.2515605654653909,
+            0.4001366656575222
+          ],
+          "response_nll": 0.5356834530830383,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102344469",
+          "temperatures_from_other_scenes": [
+            1.0,
+            2.8561060871508417,
+            1.0251768772092786,
+            1.0,
+            1.0
+          ],
+          "response_temperature": 1.7136998565645025,
+          "brier_by_head": [
+            0.3151029618613573,
+            0.08689675503423712,
+            0.01727658770927393,
+            0.25579696187942436,
+            0.30840322863565367
+          ],
+          "response_nll": 0.4577904939651489,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102815859",
+          "temperatures_from_other_scenes": [
+            1.0,
+            2.4218097018572813,
+            1.0009301489435374,
+            1.0,
+            1.0
+          ],
+          "response_temperature": 1.8450775575423173,
+          "brier_by_head": [
+            0.14661174119314593,
+            0.12222006892617088,
+            0.028242324792115116,
+            0.2539319090961256,
+            0.1442177451726266
+          ],
+          "response_nll": 0.34220945835113525,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        }
+      ],
+      "training_history": [
+        {
+          "epoch": 0,
+          "loss": 2.398275375366211
+        },
+        {
+          "epoch": 20,
+          "loss": 1.2927935123443604
+        },
+        {
+          "epoch": 40,
+          "loss": 0.7896649837493896
+        },
+        {
+          "epoch": 60,
+          "loss": 0.5636426210403442
+        },
+        {
+          "epoch": 80,
+          "loss": 0.49652019143104553
+        },
+        {
+          "epoch": 100,
+          "loss": 0.45767712593078613
+        },
+        {
+          "epoch": 120,
+          "loss": 0.4228893518447876
+        },
+        {
+          "epoch": 140,
+          "loss": 0.38829517364501953
+        },
+        {
+          "epoch": 160,
+          "loss": 0.3534700572490692
+        },
+        {
+          "epoch": 180,
+          "loss": 0.318801611661911
+        },
+        {
+          "epoch": 200,
+          "loss": 0.2861440181732178
+        },
+        {
+          "epoch": 220,
+          "loss": 0.2558147609233856
+        },
+        {
+          "epoch": 240,
+          "loss": 0.2296091616153717
+        },
+        {
+          "epoch": 260,
+          "loss": 0.20717281103134155
+        },
+        {
+          "epoch": 280,
+          "loss": 0.18755674362182617
+        },
+        {
+          "epoch": 300,
+          "loss": 0.1700132042169571
+        },
+        {
+          "epoch": 320,
+          "loss": 0.15408581495285034
+        },
+        {
+          "epoch": 340,
+          "loss": 0.13947612047195435
+        },
+        {
+          "epoch": 360,
+          "loss": 0.12602975964546204
+        },
+        {
+          "epoch": 380,
+          "loss": 0.11367129534482956
+        }
+      ],
+      "wall_s": 0.9332192920001035,
+      "scope": "final calibration fitted on four separate scenes; scene-held-out temperature diagnostics included; not E03 efficacy evidence"
+    },
+    {
+      "variant": "task_only",
+      "seed": 43,
+      "training_states": 400,
+      "calibration_states": 100,
+      "calibration_brier": {
+        "success": 0.06584644137903702
+      },
+      "calibration_duration_mse": 0.01438415532378842,
+      "response_nll": 0.523032357813909,
+      "checkpoint": "/evidence/E02_JOBS/Full_query_models_hina_20261115T012027952873Z/models/task_only_43.pt",
+      "sha256": "d13a12fcf9c6dfc48c4780ff71bd019e6fc6b5ff6dc8ea5516df8403238b022a",
+      "temperatures": [
+        1.0,
+        3.1356576071467948,
+        1.03747820554526,
+        1.0,
+        1.0
+      ],
+      "leave_one_scene_out_calibration": [
+        {
+          "held_out_scene": "102344439",
+          "temperatures_from_other_scenes": [
+            1.0,
+            3.44407301679952,
+            1.0553903169334486,
+            1.0,
+            1.0
+          ],
+          "response_temperature": 1.580414688374648,
+          "brier_by_head": [
+            0.21527421742277056,
+            0.02500748396765472,
+            0.004831052680368335,
+            0.2479943154909302,
+            0.27682216258183096
+          ],
+          "response_nll": 0.6586342453956604,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102344457",
+          "temperatures_from_other_scenes": [
+            1.0,
+            3.29189579953847,
+            1.0401175290124025,
+            1.0,
+            1.0
+          ],
+          "response_temperature": 1.5650106982130123,
+          "brier_by_head": [
+            0.21295302439975472,
+            0.042545385836825114,
+            0.010482712839470717,
+            0.2513859417682229,
+            0.2790721366335804
+          ],
+          "response_nll": 0.5738500952720642,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102344469",
+          "temperatures_from_other_scenes": [
+            1.0,
+            3.084719580767551,
+            1.021334754736969,
+            1.0,
+            1.0
+          ],
+          "response_temperature": 1.712081971796221,
+          "brier_by_head": [
+            0.24132905449530914,
+            0.07305494532793579,
+            0.014573477978177827,
+            0.2529017157344266,
+            0.2571255855542863
+          ],
+          "response_nll": 0.46642372012138367,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102815859",
+          "temperatures_from_other_scenes": [
+            1.0,
+            2.6742666996994005,
+            1.033310754229001,
+            1.0,
+            1.0
+          ],
+          "response_temperature": 1.7615205203465625,
+          "brier_by_head": [
+            0.30654783484898845,
+            0.12783474661016503,
+            0.02781510811554007,
+            0.2354462426016942,
+            0.2240695750962567
+          ],
+          "response_nll": 0.41762015223503113,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        }
+      ],
+      "training_history": [
+        {
+          "epoch": 0,
+          "loss": 2.27944016456604
+        },
+        {
+          "epoch": 20,
+          "loss": 1.2322956323623657
+        },
+        {
+          "epoch": 40,
+          "loss": 0.75
+        },
+        {
+          "epoch": 60,
+          "loss": 0.5498266220092773
+        },
+        {
+          "epoch": 80,
+          "loss": 0.4896278977394104
+        },
+        {
+          "epoch": 100,
+          "loss": 0.4518200159072876
+        },
+        {
+          "epoch": 120,
+          "loss": 0.4164493680000305
+        },
+        {
+          "epoch": 140,
+          "loss": 0.38036036491394043
+        },
+        {
+          "epoch": 160,
+          "loss": 0.34395337104797363
+        },
+        {
+          "epoch": 180,
+          "loss": 0.3054932951927185
+        },
+        {
+          "epoch": 200,
+          "loss": 0.2677658200263977
+        },
+        {
+          "epoch": 220,
+          "loss": 0.23733291029930115
+        },
+        {
+          "epoch": 240,
+          "loss": 0.21312911808490753
+        },
+        {
+          "epoch": 260,
+          "loss": 0.19214236736297607
+        },
+        {
+          "epoch": 280,
+          "loss": 0.1727144420146942
+        },
+        {
+          "epoch": 300,
+          "loss": 0.15485595166683197
+        },
+        {
+          "epoch": 320,
+          "loss": 0.1387188583612442
+        },
+        {
+          "epoch": 340,
+          "loss": 0.12428225576877594
+        },
+        {
+          "epoch": 360,
+          "loss": 0.11157982051372528
+        },
+        {
+          "epoch": 380,
+          "loss": 0.10048308223485947
+        }
+      ],
+      "wall_s": 0.9292103780001071,
+      "scope": "final calibration fitted on four separate scenes; scene-held-out temperature diagnostics included; not E03 efficacy evidence"
+    },
+    {
+      "variant": "A1_no_action",
+      "seed": 17,
+      "training_states": 400,
+      "calibration_states": 100,
+      "calibration_brier": {
+        "contact": 0.27359504256649797,
+        "success": 0.05256597464236778,
+        "acquisition_contact": 0.19953521230259283,
+        "nonacquisition_contact": 0.2735316315584319
+      },
+      "calibration_duration_mse": 0.013405407505587075,
+      "response_nll": 0.5080615607039948,
+      "checkpoint": "/evidence/E02_JOBS/Full_query_models_hina_20261115T012027952873Z/models/A1_no_action_17.pt",
+      "sha256": "7fd1e9628b77e6166a5810b0f8160f5d1af7dadd87748d0cef325923e8babf89",
+      "temperatures": [
+        7.999956086312124,
+        1.131901067794731,
+        0.9984367716370991,
+        6.654018178499903,
+        7.999956549601666
+      ],
+      "leave_one_scene_out_calibration": [
+        {
+          "held_out_scene": "102344439",
+          "temperatures_from_other_scenes": [
+            7.999955030981716,
+            1.2466232262699573,
+            1.0458000168899342,
+            5.953881505892062,
+            7.999955502493573
+          ],
+          "response_temperature": 1.4078758683021,
+          "brier_by_head": [
+            0.3048589095640334,
+            0.04124118238420626,
+            0.010539605870335497,
+            0.23293297479957692,
+            0.30430323265970927
+          ],
+          "response_nll": 0.6497030854225159,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102344457",
+          "temperatures_from_other_scenes": [
+            7.999957374394643,
+            1.19093133385417,
+            1.0088147856170293,
+            6.1532276103984795,
+            7.999957952034113
+          ],
+          "response_temperature": 1.4123468178737082,
+          "brier_by_head": [
+            0.25700574056261155,
+            0.03590194107732739,
+            0.010413314628521136,
+            0.22422257545873966,
+            0.2601242745145682
+          ],
+          "response_nll": 0.6053380966186523,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102344469",
+          "temperatures_from_other_scenes": [
+            7.999953237172046,
+            1.0943841922910191,
+            0.9536231929117893,
+            6.0682745748461535,
+            7.999953889338077
+          ],
+          "response_temperature": 1.5204157393503992,
+          "brier_by_head": [
+            0.32632780101886283,
+            0.052542848234044516,
+            0.01576926733615374,
+            0.23396655094120647,
+            0.3245824411897226
+          ],
+          "response_nll": 0.46945324540138245,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102815859",
+          "temperatures_from_other_scenes": [
+            7.999959285553465,
+            0.9748107009648892,
+            0.9843186437311257,
+            7.999972277771169,
+            7.999959796424536
+          ],
+          "response_temperature": 1.621313946588451,
+          "brier_by_head": [
+            0.20618775910498022,
+            0.08163544055118747,
+            0.018143146197041892,
+            0.12667336191308232,
+            0.20511661326031957
+          ],
+          "response_nll": 0.3394753336906433,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        }
+      ],
+      "training_history": [
+        {
+          "epoch": 0,
+          "loss": 2.2974419593811035
+        },
+        {
+          "epoch": 20,
+          "loss": 1.5352821350097656
+        },
+        {
+          "epoch": 40,
+          "loss": 1.0726830959320068
+        },
+        {
+          "epoch": 60,
+          "loss": 0.8752079606056213
+        },
+        {
+          "epoch": 80,
+          "loss": 0.8171736001968384
+        },
+        {
+          "epoch": 100,
+          "loss": 0.7866462469100952
+        },
+        {
+          "epoch": 120,
+          "loss": 0.7582705616950989
+        },
+        {
+          "epoch": 140,
+          "loss": 0.726868748664856
+        },
+        {
+          "epoch": 160,
+          "loss": 0.6899035573005676
+        },
+        {
+          "epoch": 180,
+          "loss": 0.6501445770263672
+        },
+        {
+          "epoch": 200,
+          "loss": 0.6073017716407776
+        },
+        {
+          "epoch": 220,
+          "loss": 0.5614396333694458
+        },
+        {
+          "epoch": 240,
+          "loss": 0.5166994333267212
+        },
+        {
+          "epoch": 260,
+          "loss": 0.47304871678352356
+        },
+        {
+          "epoch": 280,
+          "loss": 0.43259263038635254
+        },
+        {
+          "epoch": 300,
+          "loss": 0.395646870136261
+        },
+        {
+          "epoch": 320,
+          "loss": 0.3618876338005066
+        },
+        {
+          "epoch": 340,
+          "loss": 0.3313121497631073
+        },
+        {
+          "epoch": 360,
+          "loss": 0.3032630681991577
+        },
+        {
+          "epoch": 380,
+          "loss": 0.27740317583084106
+        }
+      ],
+      "wall_s": 0.9034753749999709,
+      "scope": "final calibration fitted on four separate scenes; scene-held-out temperature diagnostics included; not E03 efficacy evidence"
+    },
+    {
+      "variant": "A1_no_action",
+      "seed": 29,
+      "training_states": 400,
+      "calibration_states": 100,
+      "calibration_brier": {
+        "contact": 0.282257125910245,
+        "success": 0.03955110151835501,
+        "acquisition_contact": 0.21274721663367488,
+        "nonacquisition_contact": 0.2853248802448607
+      },
+      "calibration_duration_mse": 0.010304041597622654,
+      "response_nll": 0.49508639363968654,
+      "checkpoint": "/evidence/E02_JOBS/Full_query_models_hina_20261115T012027952873Z/models/A1_no_action_29.pt",
+      "sha256": "317dbbf66629b067fffa4867d82acc6590443c6e064db1feacda60d0b2229a45",
+      "temperatures": [
+        7.999955780082368,
+        0.9933200990374967,
+        0.9831396354316703,
+        7.999968969129013,
+        7.999957644634029
+      ],
+      "leave_one_scene_out_calibration": [
+        {
+          "held_out_scene": "102344439",
+          "temperatures_from_other_scenes": [
+            7.999953145969623,
+            1.1215233791036772,
+            1.0049074531217719,
+            6.541778957728986,
+            7.99995460116853
+          ],
+          "response_temperature": 1.3335088732278435,
+          "brier_by_head": [
+            0.3424956350746481,
+            0.014167770247300066,
+            0.003836738399965791,
+            0.273796186837305,
+            0.3538329944867417
+          ],
+          "response_nll": 0.6973259449005127,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102344457",
+          "temperatures_from_other_scenes": [
+            7.999956155744153,
+            1.1165138633705753,
+            1.0099080155260323,
+            7.230785124332573,
+            7.999958157057697
+          ],
+          "response_temperature": 1.3983186971810355,
+          "brier_by_head": [
+            0.2801453180674619,
+            0.017941060490300843,
+            0.0053641878211327845,
+            0.25060037248755573,
+            0.2872289310079758
+          ],
+          "response_nll": 0.47647351026535034,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102344469",
+          "temperatures_from_other_scenes": [
+            7.99995484949496,
+            0.8788707522646847,
+            0.9503180783490665,
+            7.999950298379452,
+            7.9999564957047475
+          ],
+          "response_temperature": 1.4736817059780922,
+          "brier_by_head": [
+            0.30164925279747756,
+            0.05879466857488772,
+            0.015233859240548944,
+            0.22354769290289103,
+            0.3053791151694672
+          ],
+          "response_nll": 0.4361068308353424,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102815859",
+          "temperatures_from_other_scenes": [
+            7.9999591057706025,
+            0.8050925410417735,
+            0.9668943559924067,
+            7.999955012423119,
+            7.9999610643937125
+          ],
+          "response_temperature": 1.5076827447724326,
+          "brier_by_head": [
+            0.20473834444416,
+            0.07194440283608436,
+            0.017503502490946798,
+            0.1184656097463626,
+            0.19485853865655767
+          ],
+          "response_nll": 0.3908681571483612,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        }
+      ],
+      "training_history": [
+        {
+          "epoch": 0,
+          "loss": 2.3899097442626953
+        },
+        {
+          "epoch": 20,
+          "loss": 1.605959177017212
+        },
+        {
+          "epoch": 40,
+          "loss": 1.1267879009246826
+        },
+        {
+          "epoch": 60,
+          "loss": 0.8968068957328796
+        },
+        {
+          "epoch": 80,
+          "loss": 0.8310629725456238
+        },
+        {
+          "epoch": 100,
+          "loss": 0.8001846075057983
+        },
+        {
+          "epoch": 120,
+          "loss": 0.7762589454650879
+        },
+        {
+          "epoch": 140,
+          "loss": 0.7502346634864807
+        },
+        {
+          "epoch": 160,
+          "loss": 0.7188577651977539
+        },
+        {
+          "epoch": 180,
+          "loss": 0.681343138217926
+        },
+        {
+          "epoch": 200,
+          "loss": 0.6388435363769531
+        },
+        {
+          "epoch": 220,
+          "loss": 0.5916653871536255
+        },
+        {
+          "epoch": 240,
+          "loss": 0.5437543392181396
+        },
+        {
+          "epoch": 260,
+          "loss": 0.4988451302051544
+        },
+        {
+          "epoch": 280,
+          "loss": 0.4568878412246704
+        },
+        {
+          "epoch": 300,
+          "loss": 0.4156920909881592
+        },
+        {
+          "epoch": 320,
+          "loss": 0.37595632672309875
+        },
+        {
+          "epoch": 340,
+          "loss": 0.3412134051322937
+        },
+        {
+          "epoch": 360,
+          "loss": 0.31085073947906494
+        },
+        {
+          "epoch": 380,
+          "loss": 0.28388985991477966
+        }
+      ],
+      "wall_s": 0.916723248000153,
+      "scope": "final calibration fitted on four separate scenes; scene-held-out temperature diagnostics included; not E03 efficacy evidence"
+    },
+    {
+      "variant": "A1_no_action",
+      "seed": 43,
+      "training_states": 400,
+      "calibration_states": 100,
+      "calibration_brier": {
+        "contact": 0.2714549476709716,
+        "success": 0.05195751280789859,
+        "acquisition_contact": 0.19963064744335193,
+        "nonacquisition_contact": 0.2708743954518483
+      },
+      "calibration_duration_mse": 0.01257850089489092,
+      "response_nll": 0.5212760320908992,
+      "checkpoint": "/evidence/E02_JOBS/Full_query_models_hina_20261115T012027952873Z/models/A1_no_action_43.pt",
+      "sha256": "9183ca529068e1260f1d9014d1c5789d28f097b6bdf05d0c22475480d0cedac6",
+      "temperatures": [
+        7.999955452344222,
+        1.2545133568332048,
+        1.0134476685517504,
+        6.898431241514496,
+        7.999955557301387
+      ],
+      "leave_one_scene_out_calibration": [
+        {
+          "held_out_scene": "102344439",
+          "temperatures_from_other_scenes": [
+            7.999953360248044,
+            1.3896794676297168,
+            1.0554735144151186,
+            5.4751633206430315,
+            7.999953352354024
+          ],
+          "response_temperature": 1.3591685168273782,
+          "brier_by_head": [
+            0.3187184460477879,
+            0.0317592189804568,
+            0.0076163865850199935,
+            0.26318073968460354,
+            0.3215257014404407
+          ],
+          "response_nll": 0.6098904609680176,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102344457",
+          "temperatures_from_other_scenes": [
+            7.999956272572161,
+            1.2738831570244522,
+            1.008419483861992,
+            6.516241412788059,
+            7.999956257492751
+          ],
+          "response_temperature": 1.2991784308523144,
+          "brier_by_head": [
+            0.26223567155841393,
+            0.05031040297688633,
+            0.01346058942508473,
+            0.22030784552052282,
+            0.26479426196165556
+          ],
+          "response_nll": 0.6228863000869751,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102344469",
+          "temperatures_from_other_scenes": [
+            7.999954026136299,
+            1.2736014640237936,
+            0.9913995618478181,
+            6.981517208240273,
+            7.999954068246202
+          ],
+          "response_temperature": 1.4224693144043852,
+          "brier_by_head": [
+            0.30534455612184735,
+            0.052657832799446115,
+            0.013911995411601307,
+            0.20920995335670922,
+            0.30944766438940396
+          ],
+          "response_nll": 0.4797098636627197,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102815859",
+          "temperatures_from_other_scenes": [
+            7.999957979140324,
+            1.0575930982869028,
+            0.9985861727112985,
+            7.999947386005214,
+            7.999958424439044
+          ],
+          "response_temperature": 1.4834102578272863,
+          "brier_by_head": [
+            0.19952115349994892,
+            0.07299324745669526,
+            0.015995507341943476,
+            0.12944436037034115,
+            0.1877299971293957
+          ],
+          "response_nll": 0.3942076861858368,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        }
+      ],
+      "training_history": [
+        {
+          "epoch": 0,
+          "loss": 2.3288791179656982
+        },
+        {
+          "epoch": 20,
+          "loss": 1.5395042896270752
+        },
+        {
+          "epoch": 40,
+          "loss": 1.0837550163269043
+        },
+        {
+          "epoch": 60,
+          "loss": 0.8810403347015381
+        },
+        {
+          "epoch": 80,
+          "loss": 0.8217378258705139
+        },
+        {
+          "epoch": 100,
+          "loss": 0.7915971875190735
+        },
+        {
+          "epoch": 120,
+          "loss": 0.7647408246994019
+        },
+        {
+          "epoch": 140,
+          "loss": 0.7356926202774048
+        },
+        {
+          "epoch": 160,
+          "loss": 0.701059103012085
+        },
+        {
+          "epoch": 180,
+          "loss": 0.6588805913925171
+        },
+        {
+          "epoch": 200,
+          "loss": 0.6134325265884399
+        },
+        {
+          "epoch": 220,
+          "loss": 0.565857470035553
+        },
+        {
+          "epoch": 240,
+          "loss": 0.5183830261230469
+        },
+        {
+          "epoch": 260,
+          "loss": 0.4734366536140442
+        },
+        {
+          "epoch": 280,
+          "loss": 0.43236929178237915
+        },
+        {
+          "epoch": 300,
+          "loss": 0.3959895968437195
+        },
+        {
+          "epoch": 320,
+          "loss": 0.3624364733695984
+        },
+        {
+          "epoch": 340,
+          "loss": 0.3320358991622925
+        },
+        {
+          "epoch": 360,
+          "loss": 0.3047313988208771
+        },
+        {
+          "epoch": 380,
+          "loss": 0.27984732389450073
+        }
+      ],
+      "wall_s": 0.9008199749998766,
+      "scope": "final calibration fitted on four separate scenes; scene-held-out temperature diagnostics included; not E03 efficacy evidence"
+    },
+    {
+      "variant": "A2_collapsed",
+      "seed": 17,
+      "training_states": 400,
+      "calibration_states": 100,
+      "calibration_brier": {
+        "contact": 0.286899100776471,
+        "success": 0.06622971061343111,
+        "acquisition_contact": 0.2159355611263965,
+        "nonacquisition_contact": 0.2879339459396386
+      },
+      "calibration_duration_mse": 0.019300763762048867,
+      "response_nll": 0.46331978605708235,
+      "checkpoint": "/evidence/E02_JOBS/Full_query_models_hina_20261115T012027952873Z/models/A2_collapsed_17.pt",
+      "sha256": "e0c2fcbb3a8038aebe639abeac458d481d2fbbbe341d967d3c1e1c8ab1378df6",
+      "temperatures": [
+        7.999963571709496,
+        1.5810472309545573,
+        1.0707044051917833,
+        7.999949198760433,
+        7.9999638577227925
+      ],
+      "leave_one_scene_out_calibration": [
+        {
+          "held_out_scene": "102344439",
+          "temperatures_from_other_scenes": [
+            7.999964197543738,
+            1.7299060190686895,
+            1.0981675077944828,
+            7.999949417420812,
+            7.999964462530375
+          ],
+          "response_temperature": 1.4550132072320994,
+          "brier_by_head": [
+            0.27263755868349776,
+            0.044815832092151835,
+            0.01483341302896493,
+            0.21782876376619992,
+            0.27888568499199984
+          ],
+          "response_nll": 0.5931082367897034,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102344457",
+          "temperatures_from_other_scenes": [
+            7.999963167884322,
+            1.7605797241655672,
+            1.1007805207847563,
+            7.963300089556722,
+            7.99996313314247
+          ],
+          "response_temperature": 1.4691551409947374,
+          "brier_by_head": [
+            0.3219459308568701,
+            0.026301913046309886,
+            0.00809021542375829,
+            0.24410157643035987,
+            0.330407321317209
+          ],
+          "response_nll": 0.556926965713501,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102344469",
+          "temperatures_from_other_scenes": [
+            7.999961192480022,
+            1.5363370401337566,
+            1.0506587011187762,
+            7.88107209473544,
+            7.999961741690009
+          ],
+          "response_temperature": 1.561855756559559,
+          "brier_by_head": [
+            0.3417895193977218,
+            0.07431555846147672,
+            0.019331857806891565,
+            0.2527378469033309,
+            0.3380732292549718
+          ],
+          "response_nll": 0.47983649373054504,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102815859",
+          "temperatures_from_other_scenes": [
+            7.999965228851285,
+            1.250433706327587,
+            1.0345054353530962,
+            7.999955984893818,
+            7.999965577146303
+          ],
+          "response_temperature": 1.7346154626591768,
+          "brier_by_head": [
+            0.21122342591725088,
+            0.12713287814049049,
+            0.035754324807756394,
+            0.1498276048239971,
+            0.2043695798352507
+          ],
+          "response_nll": 0.2696392834186554,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        }
+      ],
+      "training_history": [
+        {
+          "epoch": 0,
+          "loss": 2.3163440227508545
+        },
+        {
+          "epoch": 20,
+          "loss": 1.543968677520752
+        },
+        {
+          "epoch": 40,
+          "loss": 1.0676047801971436
+        },
+        {
+          "epoch": 60,
+          "loss": 0.8547444939613342
+        },
+        {
+          "epoch": 80,
+          "loss": 0.783229649066925
+        },
+        {
+          "epoch": 100,
+          "loss": 0.7319482564926147
+        },
+        {
+          "epoch": 120,
+          "loss": 0.6731041669845581
+        },
+        {
+          "epoch": 140,
+          "loss": 0.6088982820510864
+        },
+        {
+          "epoch": 160,
+          "loss": 0.5421754717826843
+        },
+        {
+          "epoch": 180,
+          "loss": 0.4806389808654785
+        },
+        {
+          "epoch": 200,
+          "loss": 0.4270220994949341
+        },
+        {
+          "epoch": 220,
+          "loss": 0.38083887100219727
+        },
+        {
+          "epoch": 240,
+          "loss": 0.34174683690071106
+        },
+        {
+          "epoch": 260,
+          "loss": 0.3078640401363373
+        },
+        {
+          "epoch": 280,
+          "loss": 0.2782173156738281
+        },
+        {
+          "epoch": 300,
+          "loss": 0.25122135877609253
+        },
+        {
+          "epoch": 320,
+          "loss": 0.22717958688735962
+        },
+        {
+          "epoch": 340,
+          "loss": 0.20548950135707855
+        },
+        {
+          "epoch": 360,
+          "loss": 0.18763315677642822
+        },
+        {
+          "epoch": 380,
+          "loss": 0.17036055028438568
+        }
+      ],
+      "wall_s": 0.8834332520000316,
+      "scope": "final calibration fitted on four separate scenes; scene-held-out temperature diagnostics included; not E03 efficacy evidence"
+    },
+    {
+      "variant": "A2_collapsed",
+      "seed": 29,
+      "training_states": 400,
+      "calibration_states": 100,
+      "calibration_brier": {
+        "contact": 0.2824348982487823,
+        "success": 0.047268378327059705,
+        "acquisition_contact": 0.22083542160004244,
+        "nonacquisition_contact": 0.284277604193859
+      },
+      "calibration_duration_mse": 0.012047424471920492,
+      "response_nll": 0.49271667590091817,
+      "checkpoint": "/evidence/E02_JOBS/Full_query_models_hina_20261115T012027952873Z/models/A2_collapsed_29.pt",
+      "sha256": "8e4b84163f92cb8d4dc23d16bd32b94f7c1045a8596ff49164ed8000be31b9d0",
+      "temperatures": [
+        7.999960338681502,
+        1.274638773689873,
+        1.0036742256673101,
+        7.999970863362988,
+        7.999961677163268
+      ],
+      "leave_one_scene_out_calibration": [
+        {
+          "held_out_scene": "102344439",
+          "temperatures_from_other_scenes": [
+            7.999960272085277,
+            1.398693237807794,
+            1.0294431653496112,
+            7.999963648186107,
+            7.999961565381086
+          ],
+          "response_temperature": 1.4310308091599973,
+          "brier_by_head": [
+            0.2940923942708103,
+            0.034841145740564364,
+            0.00909101096712614,
+            0.23266156099870647,
+            0.2922410180045225
+          ],
+          "response_nll": 0.6649758219718933,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102344457",
+          "temperatures_from_other_scenes": [
+            7.999959348889796,
+            1.4221836093078506,
+            1.0116429931047037,
+            7.270102069395463,
+            7.999960448062932
+          ],
+          "response_temperature": 1.4537671740163995,
+          "brier_by_head": [
+            0.3107492990123497,
+            0.009595433777159901,
+            0.003232006282983376,
+            0.27279700556029524,
+            0.3223309297037
+          ],
+          "response_nll": 0.5606276392936707,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102344469",
+          "temperatures_from_other_scenes": [
+            7.999959558508873,
+            1.2450623857956251,
+            0.9751610875829466,
+            7.999967613969024,
+            7.999960938232051
+          ],
+          "response_temperature": 1.5994654387487321,
+          "brier_by_head": [
+            0.3035812332489863,
+            0.06597687529644597,
+            0.015902375373300894,
+            0.23043837946246867,
+            0.30805497457036907
+          ],
+          "response_nll": 0.46189379692077637,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102815859",
+          "temperatures_from_other_scenes": [
+            7.999961972140817,
+            0.969482109959256,
+            0.9980565974906878,
+            7.9999646448125885,
+            7.999963480051422
+          ],
+          "response_temperature": 1.736835438514673,
+          "brier_by_head": [
+            0.22131668078728348,
+            0.07952770318606797,
+            0.020352090003874047,
+            0.152645479733891,
+            0.21448351359215523
+          ],
+          "response_nll": 0.3382228910923004,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        }
+      ],
+      "training_history": [
+        {
+          "epoch": 0,
+          "loss": 2.3903605937957764
+        },
+        {
+          "epoch": 20,
+          "loss": 1.6082454919815063
+        },
+        {
+          "epoch": 40,
+          "loss": 1.1123087406158447
+        },
+        {
+          "epoch": 60,
+          "loss": 0.8705510497093201
+        },
+        {
+          "epoch": 80,
+          "loss": 0.7950316667556763
+        },
+        {
+          "epoch": 100,
+          "loss": 0.7476789951324463
+        },
+        {
+          "epoch": 120,
+          "loss": 0.7010915279388428
+        },
+        {
+          "epoch": 140,
+          "loss": 0.6468439102172852
+        },
+        {
+          "epoch": 160,
+          "loss": 0.5831201672554016
+        },
+        {
+          "epoch": 180,
+          "loss": 0.5212404727935791
+        },
+        {
+          "epoch": 200,
+          "loss": 0.4678291082382202
+        },
+        {
+          "epoch": 220,
+          "loss": 0.42177408933639526
+        },
+        {
+          "epoch": 240,
+          "loss": 0.38076722621917725
+        },
+        {
+          "epoch": 260,
+          "loss": 0.3440110683441162
+        },
+        {
+          "epoch": 280,
+          "loss": 0.3102909326553345
+        },
+        {
+          "epoch": 300,
+          "loss": 0.2800629436969757
+        },
+        {
+          "epoch": 320,
+          "loss": 0.25244760513305664
+        },
+        {
+          "epoch": 340,
+          "loss": 0.2269691526889801
+        },
+        {
+          "epoch": 360,
+          "loss": 0.20391759276390076
+        },
+        {
+          "epoch": 380,
+          "loss": 0.18331278860569
+        }
+      ],
+      "wall_s": 0.9039517209998849,
+      "scope": "final calibration fitted on four separate scenes; scene-held-out temperature diagnostics included; not E03 efficacy evidence"
+    },
+    {
+      "variant": "A2_collapsed",
+      "seed": 43,
+      "training_states": 400,
+      "calibration_states": 100,
+      "calibration_brier": {
+        "contact": 0.2864260922867343,
+        "success": 0.056235420917367426,
+        "acquisition_contact": 0.21246281370184675,
+        "nonacquisition_contact": 0.2860260069671705
+      },
+      "calibration_duration_mse": 0.015225586609539914,
+      "response_nll": 0.4658451585955007,
+      "checkpoint": "/evidence/E02_JOBS/Full_query_models_hina_20261115T012027952873Z/models/A2_collapsed_43.pt",
+      "sha256": "7159173b20f7028800970880dd3de32546e94c51fcece2b9739c4968ea0b5ae2",
+      "temperatures": [
+        7.999961208931522,
+        1.4544700563820887,
+        1.0371720428941065,
+        7.72285200485891,
+        7.999961553745788
+      ],
+      "leave_one_scene_out_calibration": [
+        {
+          "held_out_scene": "102344439",
+          "temperatures_from_other_scenes": [
+            7.999961748980352,
+            1.601017449852006,
+            1.0800697541663795,
+            7.999955908888592,
+            7.999962064828446
+          ],
+          "response_temperature": 1.4194163337846053,
+          "brier_by_head": [
+            0.28755350062066176,
+            0.03242846579505327,
+            0.010915017513064729,
+            0.1992841657952958,
+            0.2861719895048212
+          ],
+          "response_nll": 0.6048172116279602,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102344457",
+          "temperatures_from_other_scenes": [
+            7.999960945783914,
+            1.584807032108873,
+            1.024820647557129,
+            6.692261527900139,
+            7.999961119231646
+          ],
+          "response_temperature": 1.432445437371647,
+          "brier_by_head": [
+            0.30466049684019825,
+            0.025888338040966248,
+            0.008655859759619014,
+            0.25021250823508795,
+            0.311141777200713
+          ],
+          "response_nll": 0.5405005812644958,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102344469",
+          "temperatures_from_other_scenes": [
+            7.999959532692102,
+            1.3264790601927352,
+            1.0034546185114979,
+            6.753272841331096,
+            7.999959793435652
+          ],
+          "response_temperature": 1.591899527194656,
+          "brier_by_head": [
+            0.32888125723757394,
+            0.0861564595840014,
+            0.022739431426982943,
+            0.24697938397165256,
+            0.32960340906908697
+          ],
+          "response_nll": 0.41207873821258545,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102815859",
+          "temperatures_from_other_scenes": [
+            7.999962304691458,
+            1.2815672396998252,
+            1.0400387335842758,
+            7.999947132777198,
+            7.999962873692624
+          ],
+          "response_temperature": 1.6633680549436547,
+          "brier_by_head": [
+            0.22460912992882617,
+            0.08435124187283652,
+            0.019357504110836865,
+            0.16338986484381798,
+            0.21718687047416235
+          ],
+          "response_nll": 0.34689798951148987,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        }
+      ],
+      "training_history": [
+        {
+          "epoch": 0,
+          "loss": 2.330122709274292
+        },
+        {
+          "epoch": 20,
+          "loss": 1.5489263534545898
+        },
+        {
+          "epoch": 40,
+          "loss": 1.0730102062225342
+        },
+        {
+          "epoch": 60,
+          "loss": 0.8564279675483704
+        },
+        {
+          "epoch": 80,
+          "loss": 0.787132978439331
+        },
+        {
+          "epoch": 100,
+          "loss": 0.7387391328811646
+        },
+        {
+          "epoch": 120,
+          "loss": 0.6867034435272217
+        },
+        {
+          "epoch": 140,
+          "loss": 0.6243488192558289
+        },
+        {
+          "epoch": 160,
+          "loss": 0.5558449625968933
+        },
+        {
+          "epoch": 180,
+          "loss": 0.49371761083602905
+        },
+        {
+          "epoch": 200,
+          "loss": 0.44078323245048523
+        },
+        {
+          "epoch": 220,
+          "loss": 0.39132159948349
+        },
+        {
+          "epoch": 240,
+          "loss": 0.3469967842102051
+        },
+        {
+          "epoch": 260,
+          "loss": 0.309270441532135
+        },
+        {
+          "epoch": 280,
+          "loss": 0.27691060304641724
+        },
+        {
+          "epoch": 300,
+          "loss": 0.24802382290363312
+        },
+        {
+          "epoch": 320,
+          "loss": 0.2221790850162506
+        },
+        {
+          "epoch": 340,
+          "loss": 0.19935154914855957
+        },
+        {
+          "epoch": 360,
+          "loss": 0.17929507791996002
+        },
+        {
+          "epoch": 380,
+          "loss": 0.16148251295089722
+        }
+      ],
+      "wall_s": 0.8990208049999637,
+      "scope": "final calibration fitted on four separate scenes; scene-held-out temperature diagnostics included; not E03 efficacy evidence"
+    },
+    {
+      "variant": "A3_no_lineage",
+      "seed": 17,
+      "training_states": 400,
+      "calibration_states": 100,
+      "calibration_brier": {
+        "contact": 0.2878983731175701,
+        "success": 0.059512196353948756,
+        "acquisition_contact": 0.21807540115803978,
+        "nonacquisition_contact": 0.2930052774740746
+      },
+      "calibration_duration_mse": 0.015122643744481839,
+      "response_nll": 0.4832998697663914,
+      "checkpoint": "/evidence/E02_JOBS/Full_query_models_hina_20261115T012027952873Z/models/A3_no_lineage_17.pt",
+      "sha256": "4669eeedf49ad3ed4cffab62dc70ba7f9363da6bc7cac0011fac9935d5463c09",
+      "temperatures": [
+        7.999963328530546,
+        1.5525095491550114,
+        1.0264765661173323,
+        7.999950482727073,
+        7.9999642935303745
+      ],
+      "leave_one_scene_out_calibration": [
+        {
+          "held_out_scene": "102344439",
+          "temperatures_from_other_scenes": [
+            7.999964128651042,
+            1.6975452757947649,
+            1.0607030525758312,
+            7.999959240097012,
+            7.999965041845998
+          ],
+          "response_temperature": 1.5431649177028752,
+          "brier_by_head": [
+            0.26492503579596194,
+            0.03922252294337731,
+            0.011674699923708625,
+            0.20683202920024174,
+            0.2700275118585856
+          ],
+          "response_nll": 0.6432390809059143,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102344457",
+          "temperatures_from_other_scenes": [
+            7.99996173782341,
+            1.7147819352015514,
+            1.0433656879503186,
+            6.920025851394863,
+            7.999962509454456
+          ],
+          "response_temperature": 1.493436700350158,
+          "brier_by_head": [
+            0.34222167857605323,
+            0.025730857220564018,
+            0.005889691971575901,
+            0.2817954447209753,
+            0.3538566703885108
+          ],
+          "response_nll": 0.5609243512153625,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102344469",
+          "temperatures_from_other_scenes": [
+            7.999962231992553,
+            1.5018919488515021,
+            1.0020896090416467,
+            7.999971626369225,
+            7.999963280230407
+          ],
+          "response_temperature": 1.6480142708082264,
+          "brier_by_head": [
+            0.31906202536147166,
+            0.0628149634921059,
+            0.015569334869528386,
+            0.23964989200504827,
+            0.32585224741376184
+          ],
+          "response_nll": 0.44005581736564636,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102815859",
+          "temperatures_from_other_scenes": [
+            7.999964832783595,
+            1.2405170195117452,
+            0.9999124658493358,
+            7.999955826413027,
+            7.999965899146169
+          ],
+          "response_temperature": 1.7565888243749843,
+          "brier_by_head": [
+            0.22538477833122375,
+            0.11654592762408363,
+            0.028049437242513627,
+            0.1534995827491089,
+            0.22228470925533123
+          ],
+          "response_nll": 0.3253903090953827,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        }
+      ],
+      "training_history": [
+        {
+          "epoch": 0,
+          "loss": 2.3145370483398438
+        },
+        {
+          "epoch": 20,
+          "loss": 1.539630651473999
+        },
+        {
+          "epoch": 40,
+          "loss": 1.0606341361999512
+        },
+        {
+          "epoch": 60,
+          "loss": 0.8505301475524902
+        },
+        {
+          "epoch": 80,
+          "loss": 0.779214084148407
+        },
+        {
+          "epoch": 100,
+          "loss": 0.7262372374534607
+        },
+        {
+          "epoch": 120,
+          "loss": 0.6641572713851929
+        },
+        {
+          "epoch": 140,
+          "loss": 0.5966272354125977
+        },
+        {
+          "epoch": 160,
+          "loss": 0.5251822471618652
+        },
+        {
+          "epoch": 180,
+          "loss": 0.4617484211921692
+        },
+        {
+          "epoch": 200,
+          "loss": 0.40666502714157104
+        },
+        {
+          "epoch": 220,
+          "loss": 0.3576349914073944
+        },
+        {
+          "epoch": 240,
+          "loss": 0.3143710494041443
+        },
+        {
+          "epoch": 260,
+          "loss": 0.2772591710090637
+        },
+        {
+          "epoch": 280,
+          "loss": 0.24539895355701447
+        },
+        {
+          "epoch": 300,
+          "loss": 0.21810965240001678
+        },
+        {
+          "epoch": 320,
+          "loss": 0.19453400373458862
+        },
+        {
+          "epoch": 340,
+          "loss": 0.17446598410606384
+        },
+        {
+          "epoch": 360,
+          "loss": 0.15724380314350128
+        },
+        {
+          "epoch": 380,
+          "loss": 0.1424088031053543
+        }
+      ],
+      "wall_s": 0.9157187050000175,
+      "scope": "final calibration fitted on four separate scenes; scene-held-out temperature diagnostics included; not E03 efficacy evidence"
+    },
+    {
+      "variant": "A3_no_lineage",
+      "seed": 29,
+      "training_states": 400,
+      "calibration_states": 100,
+      "calibration_brier": {
+        "contact": 0.2633428440004274,
+        "success": 0.05209200299911092,
+        "acquisition_contact": 0.20776409985379554,
+        "nonacquisition_contact": 0.2646655048252533
+      },
+      "calibration_duration_mse": 0.01384265824506749,
+      "response_nll": 0.5326551792379299,
+      "checkpoint": "/evidence/E02_JOBS/Full_query_models_hina_20261115T012027952873Z/models/A3_no_lineage_29.pt",
+      "sha256": "aaa9724710a823d396a31c4dfde6f0d0f342501046a142971ef6ba10a6a00280",
+      "temperatures": [
+        7.999960922819165,
+        1.3856197793293874,
+        1.0296577837908736,
+        7.364763092447947,
+        7.99996283702426
+      ],
+      "leave_one_scene_out_calibration": [
+        {
+          "held_out_scene": "102344439",
+          "temperatures_from_other_scenes": [
+            7.999961259107899,
+            1.537323527469214,
+            1.0684363370444698,
+            7.324506313959772,
+            7.999963065820835
+          ],
+          "response_temperature": 1.4571893264090388,
+          "brier_by_head": [
+            0.2555421739441824,
+            0.03049695086730244,
+            0.009988366428771394,
+            0.2132525069273015,
+            0.25967309584310816
+          ],
+          "response_nll": 0.8561442494392395,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102344457",
+          "temperatures_from_other_scenes": [
+            7.999961103912405,
+            1.529253862835896,
+            1.0342740924121325,
+            5.928704432653236,
+            7.9999626493454805
+          ],
+          "response_temperature": 1.6337434693390396,
+          "brier_by_head": [
+            0.2926913623907659,
+            0.012331298407324973,
+            0.004589943990475191,
+            0.27041566883283746,
+            0.30588145448862214
+          ],
+          "response_nll": 0.5593814253807068,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102344469",
+          "temperatures_from_other_scenes": [
+            7.999959306695055,
+            1.3888969925401737,
+            1.017406880214646,
+            6.97756530812211,
+            7.999961425058985
+          ],
+          "response_temperature": 1.7303069032671745,
+          "brier_by_head": [
+            0.28799060981132674,
+            0.05556970493112428,
+            0.014313523050223887,
+            0.21702984728498875,
+            0.28919565897706373
+          ],
+          "response_nll": 0.44545531272888184,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102815859",
+          "temperatures_from_other_scenes": [
+            7.999961845913963,
+            1.0054840670524023,
+            0.9978774833213926,
+            7.999952519882147,
+            7.999963984604241
+          ],
+          "response_temperature": 1.8527463613333917,
+          "brier_by_head": [
+            0.21714723703508385,
+            0.11999997023807654,
+            0.027120799431153947,
+            0.14525399840931086,
+            0.20391181988558835
+          ],
+          "response_nll": 0.34158575534820557,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        }
+      ],
+      "training_history": [
+        {
+          "epoch": 0,
+          "loss": 2.3905906677246094
+        },
+        {
+          "epoch": 20,
+          "loss": 1.6070611476898193
+        },
+        {
+          "epoch": 40,
+          "loss": 1.1085439920425415
+        },
+        {
+          "epoch": 60,
+          "loss": 0.8684532642364502
+        },
+        {
+          "epoch": 80,
+          "loss": 0.791635274887085
+        },
+        {
+          "epoch": 100,
+          "loss": 0.7420060634613037
+        },
+        {
+          "epoch": 120,
+          "loss": 0.6914288401603699
+        },
+        {
+          "epoch": 140,
+          "loss": 0.6324479579925537
+        },
+        {
+          "epoch": 160,
+          "loss": 0.5655684471130371
+        },
+        {
+          "epoch": 180,
+          "loss": 0.501501202583313
+        },
+        {
+          "epoch": 200,
+          "loss": 0.44484013319015503
+        },
+        {
+          "epoch": 220,
+          "loss": 0.39486485719680786
+        },
+        {
+          "epoch": 240,
+          "loss": 0.34951508045196533
+        },
+        {
+          "epoch": 260,
+          "loss": 0.3092435598373413
+        },
+        {
+          "epoch": 280,
+          "loss": 0.2753937840461731
+        },
+        {
+          "epoch": 300,
+          "loss": 0.2461162507534027
+        },
+        {
+          "epoch": 320,
+          "loss": 0.22020934522151947
+        },
+        {
+          "epoch": 340,
+          "loss": 0.19709011912345886
+        },
+        {
+          "epoch": 360,
+          "loss": 0.17643827199935913
+        },
+        {
+          "epoch": 380,
+          "loss": 0.15799328684806824
+        }
+      ],
+      "wall_s": 0.8835209049998412,
+      "scope": "final calibration fitted on four separate scenes; scene-held-out temperature diagnostics included; not E03 efficacy evidence"
+    },
+    {
+      "variant": "A3_no_lineage",
+      "seed": 43,
+      "training_states": 400,
+      "calibration_states": 100,
+      "calibration_brier": {
+        "contact": 0.29257032296633817,
+        "success": 0.06295491005516517,
+        "acquisition_contact": 0.21581003276635508,
+        "nonacquisition_contact": 0.29459659450725256
+      },
+      "calibration_duration_mse": 0.014902794258087338,
+      "response_nll": 0.5264342843302436,
+      "checkpoint": "/evidence/E02_JOBS/Full_query_models_hina_20261115T012027952873Z/models/A3_no_lineage_43.pt",
+      "sha256": "9d637cc7cebdcfe3767f28b0c384d7eaaa8b574058c486476b06d61849e6758c",
+      "temperatures": [
+        7.999963339385074,
+        1.4554330089600158,
+        0.9880852669075466,
+        7.999947717103204,
+        7.999963930720803
+      ],
+      "leave_one_scene_out_calibration": [
+        {
+          "held_out_scene": "102344439",
+          "temperatures_from_other_scenes": [
+            7.99996436953043,
+            1.5881666980043283,
+            1.0335254931061046,
+            7.999951184914009,
+            7.999964802202311
+          ],
+          "response_temperature": 1.5674716631811796,
+          "brier_by_head": [
+            0.2679276296562327,
+            0.04246761737527911,
+            0.011364154603684487,
+            0.1941358122760126,
+            0.27536203880040017
+          ],
+          "response_nll": 0.6784017086029053,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102344457",
+          "temperatures_from_other_scenes": [
+            7.99996122321442,
+            1.5980035549656677,
+            0.992244436497671,
+            5.566247634203974,
+            7.9999616600756775
+          ],
+          "response_temperature": 1.5498310859585234,
+          "brier_by_head": [
+            0.3669118215115271,
+            0.03238386975486192,
+            0.008554307660339332,
+            0.3165774037677702,
+            0.37434308791695536
+          ],
+          "response_nll": 0.5759729743003845,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102344469",
+          "temperatures_from_other_scenes": [
+            7.999962308715488,
+            1.3773086638239034,
+            0.9567730783771501,
+            7.999961779814992,
+            7.9999629716251635
+          ],
+          "response_temperature": 1.6929653287472513,
+          "brier_by_head": [
+            0.321899464580125,
+            0.07498866852357317,
+            0.01876001755240868,
+            0.2260928769658391,
+            0.32205594939226695
+          ],
+          "response_nll": 0.45253172516822815,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        },
+        {
+          "held_out_scene": "102815859",
+          "temperatures_from_other_scenes": [
+            7.999964843479156,
+            1.236638790490485,
+            0.9686274245598095,
+            7.9999486119098115,
+            7.999965611057481
+          ],
+          "response_temperature": 1.7468636389631296,
+          "brier_by_head": [
+            0.21354241467156834,
+            0.10718218389859556,
+            0.021806019375812894,
+            0.15570372336970198,
+            0.2066253442388547
+          ],
+          "response_nll": 0.42276227474212646,
+          "sample_count": 75,
+          "scope": "scene-held-out calibration diagnostic; no model refit on calibration scenes and no E03 evidence"
+        }
+      ],
+      "training_history": [
+        {
+          "epoch": 0,
+          "loss": 2.331857204437256
+        },
+        {
+          "epoch": 20,
+          "loss": 1.5476274490356445
+        },
+        {
+          "epoch": 40,
+          "loss": 1.071060299873352
+        },
+        {
+          "epoch": 60,
+          "loss": 0.8549817800521851
+        },
+        {
+          "epoch": 80,
+          "loss": 0.7834662199020386
+        },
+        {
+          "epoch": 100,
+          "loss": 0.7329801321029663
+        },
+        {
+          "epoch": 120,
+          "loss": 0.6789897084236145
+        },
+        {
+          "epoch": 140,
+          "loss": 0.6142776608467102
+        },
+        {
+          "epoch": 160,
+          "loss": 0.5460268259048462
+        },
+        {
+          "epoch": 180,
+          "loss": 0.4830324053764343
+        },
+        {
+          "epoch": 200,
+          "loss": 0.42803531885147095
+        },
+        {
+          "epoch": 220,
+          "loss": 0.379569947719574
+        },
+        {
+          "epoch": 240,
+          "loss": 0.33716461062431335
+        },
+        {
+          "epoch": 260,
+          "loss": 0.3003508150577545
+        },
+        {
+          "epoch": 280,
+          "loss": 0.26737356185913086
+        },
+        {
+          "epoch": 300,
+          "loss": 0.23820024728775024
+        },
+        {
+          "epoch": 320,
+          "loss": 0.21210667490959167
+        },
+        {
+          "epoch": 340,
+          "loss": 0.1887928545475006
+        },
+        {
+          "epoch": 360,
+          "loss": 0.16837593913078308
+        },
+        {
+          "epoch": 380,
+          "loss": 0.15061910450458527
+        }
+      ],
+      "wall_s": 0.9342253229999642,
+      "scope": "final calibration fitted on four separate scenes; scene-held-out temperature diagnostics included; not E03 efficacy evidence"
+    }
+  ],
+  "data_exclusions": [],
+  "label_counts": {
+    "train": {
+      "samples": 1200,
+      "future_contacts": 561,
+      "successes": 57
+    },
+    "calibration": {
+      "samples": 300,
+      "future_contacts": 176,
+      "successes": 10
+    }
+  },
+  "limitations": [
+    "Only 400 training decision states and four calibration scenes",
+    "Several safety temperature fits reach upper bound; poor discrimination is not repaired by calibration",
+    "Behavior-policy distribution differs from closed-loop main selection",
+    "No held-out outcomes used for model/operating-point selection"
+  ],
+  "readiness": "fitting complete; final physical integration and freeze remain"
+}

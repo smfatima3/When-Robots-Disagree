@@ -1,0 +1,210 @@
+[
+  {
+    "contrast": "A1",
+    "contact_difference_pp": 1.666666666666667,
+    "contact_ci95_pp": [
+      -5.34568903676064,
+      8.679022370093975
+    ],
+    "success_difference_pp": 0.5555555555555555,
+    "success_ci95_pp": [
+      -1.4934867247621637,
+      2.604597835873275
+    ],
+    "paired_rollouts": 180,
+    "scenes": 20,
+    "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+  },
+  {
+    "contrast": "A2",
+    "contact_difference_pp": 3.333333333333334,
+    "contact_ci95_pp": [
+      -2.028528226271916,
+      8.695194892938584
+    ],
+    "success_difference_pp": 1.111111111111111,
+    "success_ci95_pp": [
+      -0.4894643870582565,
+      2.7116866092804783
+    ],
+    "paired_rollouts": 180,
+    "scenes": 20,
+    "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+  },
+  {
+    "contrast": "A3",
+    "contact_difference_pp": 1.666666666666667,
+    "contact_ci95_pp": [
+      -5.34568903676064,
+      8.679022370093975
+    ],
+    "success_difference_pp": 0.5555555555555555,
+    "success_ci95_pp": [
+      -0.6072355857823681,
+      1.718346696893479
+    ],
+    "paired_rollouts": 180,
+    "scenes": 20,
+    "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+  },
+  {
+    "contrast": "A4",
+    "contact_difference_pp": -2.2222222222222223,
+    "contact_ci95_pp": [
+      -5.84076595271881,
+      1.3963215082743656
+    ],
+    "success_difference_pp": 0.5555555555555555,
+    "success_ci95_pp": [
+      -0.6072355857823681,
+      1.718346696893479
+    ],
+    "paired_rollouts": 180,
+    "scenes": 20,
+    "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+  },
+  {
+    "contrast": "A5",
+    "contact_difference_pp": 3.8888888888888897,
+    "contact_ci95_pp": [
+      -0.6617398841305737,
+      8.439517661908353
+    ],
+    "success_difference_pp": 0.0,
+    "success_ci95_pp": [
+      -1.687154713757955,
+      1.687154713757955
+    ],
+    "paired_rollouts": 180,
+    "scenes": 20,
+    "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+  },
+  {
+    "contrast": "A6",
+    "contact_difference_pp": -3.8888888888888884,
+    "contact_ci95_pp": [
+      -8.742208707115203,
+      0.9644309293374266
+    ],
+    "success_difference_pp": 0.5555555555555555,
+    "success_ci95_pp": [
+      -3.0134845606376905,
+      4.124595671748802
+    ],
+    "paired_rollouts": 180,
+    "scenes": 20,
+    "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+  },
+  {
+    "contrast": "RANDOM",
+    "contact_difference_pp": 1.666666666666667,
+    "contact_ci95_pp": [
+      -11.2127457681369,
+      14.546079101470234
+    ],
+    "success_difference_pp": -3.3333333333333335,
+    "success_ci95_pp": [
+      -10.310080181360876,
+      3.6434135146942097
+    ],
+    "paired_rollouts": 20,
+    "scenes": 20,
+    "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+  },
+  {
+    "contrast": "FIXED",
+    "contact_difference_pp": -3.3333333333333335,
+    "contact_ci95_pp": [
+      -10.310080181360876,
+      3.6434135146942097
+    ],
+    "success_difference_pp": -3.3333333333333335,
+    "success_ci95_pp": [
+      -10.310080181360876,
+      3.6434135146942097
+    ],
+    "paired_rollouts": 20,
+    "scenes": 20,
+    "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+  },
+  {
+    "contrast": "CONSERVATIVE",
+    "contact_difference_pp": -18.333333333333332,
+    "contact_ci95_pp": [
+      -36.21040748393695,
+      -0.45625918272972077
+    ],
+    "success_difference_pp": -3.3333333333333335,
+    "success_ci95_pp": [
+      -10.310080181360876,
+      3.6434135146942097
+    ],
+    "paired_rollouts": 20,
+    "scenes": 20,
+    "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+  },
+  {
+    "contrast": "masked_closed_loop",
+    "contact_difference_pp": 1.6666666666666667,
+    "contact_ci95_pp": [
+      -1.8217067573471049,
+      5.155040090680438
+    ],
+    "success_difference_pp": -1.6666666666666667,
+    "success_ci95_pp": [
+      -5.155040090680438,
+      1.8217067573471049
+    ],
+    "paired_rollouts": 60,
+    "scenes": 20,
+    "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+  },
+  {
+    "contrast": "budget_0",
+    "contact_difference_pp": 3.3333333333333335,
+    "contact_ci95_pp": [
+      -1.4683931611747691,
+      8.135059827841436
+    ],
+    "success_difference_pp": 1.6666666666666667,
+    "success_ci95_pp": [
+      -1.8217067573471049,
+      5.155040090680438
+    ],
+    "paired_rollouts": 60,
+    "scenes": 20,
+    "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+  },
+  {
+    "contrast": "budget_1",
+    "contact_difference_pp": 3.3333333333333335,
+    "contact_ci95_pp": [
+      -3.6434135146942097,
+      10.310080181360876
+    ],
+    "success_difference_pp": 1.6666666666666667,
+    "success_ci95_pp": [
+      -1.8217067573471049,
+      5.155040090680438
+    ],
+    "paired_rollouts": 60,
+    "scenes": 20,
+    "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+  },
+  {
+    "contrast": "budget_4",
+    "contact_difference_pp": 0.0,
+    "contact_ci95_pp": [
+      -60.73614619083052,
+      60.73614619083052
+    ],
+    "success_difference_pp": 0.0,
+    "success_ci95_pp": [
+      -60.73614619083052,
+      60.73614619083052
+    ],
+    "paired_rollouts": 60,
+    "scenes": 20,
+    "scope": "exploratory scene-aware contrast; no multiplicity-adjusted ablation claim"
+  }
+]

@@ -1,0 +1,77 @@
+{
+  "point_xz": [
+    -1.947450733184814,
+    -3.3909890174865724
+  ],
+  "surface_label": "non_robot_obstacle_surface_confirmed",
+  "surface_hits": [
+    {
+      "object_id": 137,
+      "point": [
+        -1.947450876235962,
+        0.15999963879585266,
+        -3.5455989837646484
+      ],
+      "normal": [
+        0.0,
+        -1.562125078180543e-07,
+        -1.0
+      ]
+    },
+    {
+      "object_id": 137,
+      "point": [
+        -1.9474506378173828,
+        0.2599996328353882,
+        -3.5455992221832275
+      ],
+      "normal": [
+        -1.2496969929998158e-06,
+        3.1242424824995396e-07,
+        -1.0
+      ]
+    },
+    {
+      "object_id": 137,
+      "point": [
+        -1.9474507570266724,
+        0.3599996268749237,
+        -3.5455989837646484
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        -1.0
+      ]
+    }
+  ],
+  "current_view": {
+    "pixel_uv_at_body_height": [
+      155.56904533886495,
+      259.9057614589938
+    ],
+    "in_frame": false,
+    "occluders": [
+      {
+        "object_id": 138,
+        "point": [
+          -2.2756645679473877,
+          0.6381204128265381,
+          -3.670365333557129
+        ],
+        "distance_m": 0.5639035833203536
+      },
+      {
+        "object_id": 137,
+        "point": [
+          -2.1301324367523193,
+          0.4704594016075134,
+          -3.5464882850646973
+        ],
+        "distance_m": 0.8181383256178378
+      }
+    ],
+    "visible_at_body_height": false
+  },
+  "limitations": "finite surface probes; negative probe does not prove free volume; body-height projection only"
+}

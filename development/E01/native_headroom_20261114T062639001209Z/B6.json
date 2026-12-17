@@ -1,0 +1,25 @@
+{
+  "stage": "E01",
+  "method": "B6",
+  "policy_seed": 0,
+  "fusion_calibration": "/evidence/E02_JOBS/Fusion_calibration_100states_20261114T054604537959Z/calibration/fusion_calibration.json",
+  "cases": [
+    {
+      "episode_id": "headroom_7100",
+      "scene_id": "102344280",
+      "env_seed": 7100,
+      "split": "dev",
+      "panel": "natural",
+      "budget": 2
+    },
+    {
+      "episode_id": "headroom_7101",
+      "scene_id": "102344280",
+      "env_seed": 7101,
+      "split": "dev",
+      "panel": "natural",
+      "budget": 2
+    }
+  ],
+  "scope": "native-baseline physical integration and E01 accessible-query headroom on two fixed development IDs; no efficacy generalization"
+}

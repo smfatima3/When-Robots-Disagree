@@ -1,0 +1,52 @@
+[
+  {
+    "id": "F01_framework",
+    "caption": "Implemented information flow. The evaluator is isolated from sensor-only policy inputs. Mechanism illustration, not efficacy evidence.",
+    "source": "source/adapters/query_selection.py; study_rollouts.py; robust_fusion.py"
+  },
+  {
+    "id": "F02_primary_outcomes",
+    "caption": "Recorded contact, success and collision-free success. Frozen 95% scene intervals; displayed rate bounds intersect [0,1]. Primary support-contact caveat applies.",
+    "source": "tables/T01_primary_methods.csv"
+  },
+  {
+    "id": "F03_joint_effects",
+    "caption": "Natural-panel paired contrasts. Reduced recorded contacts do not establish a joint benefit: B3/B6 success noninferiority is not supported, B7 is inconclusive.",
+    "source": "tables/T02_joint_statistics.csv"
+  },
+  {
+    "id": "F04_six_ablations",
+    "caption": "Six frozen ablations, exploratory paired contrasts. Intervals are not family-adjusted. Full labels are in METHODS_AND_EXPERIMENTS.md.",
+    "source": "tables/T03_ablations.csv"
+  },
+  {
+    "id": "F05_mechanism_controls",
+    "caption": "Fresh, no-query, masked and shuffled evidence against matched wait; 20 paired development-independent test states, exploratory. No causal superiority established by an interval crossing zero.",
+    "source": "tables/T04_mechanism.csv"
+  },
+  {
+    "id": "F06_budget_tradeoff",
+    "caption": "Matched-subset budget frontier; descriptive means, no test-time operating-point selection.",
+    "source": "tables/T05_matched_budget_frontier.csv"
+  },
+  {
+    "id": "F07_robustness_and_scaling",
+    "caption": "All E05 robustness and actual-team-scaling groups. Empty cells were not allocated; methods and factors were not fully crossed.",
+    "source": "tables/T06_robustness_rates.csv"
+  },
+  {
+    "id": "F08_runtime_and_communication",
+    "caption": "Natural-panel resource trade-offs. Actual payload bytes and team query counts are recorded; waiting is not evidence of safe task completion.",
+    "source": "tables/T01_primary_methods.csv"
+  },
+  {
+    "id": "F09_reproduction_agreement",
+    "caption": "419 fresh-environment reproduction runs; identical initial RGB hashes, non-identical timed closed-loop outcomes. Original and reproduction rows remain separate.",
+    "source": "audit/reproduction_comparison.json"
+  },
+  {
+    "id": "F10_estimator_calibration",
+    "caption": "Separate development calibration, three training seeds per critic variant. No test-data calibration or reliable-risk claim is inferred.",
+    "source": "tables/T13_estimator_calibration.csv"
+  }
+]

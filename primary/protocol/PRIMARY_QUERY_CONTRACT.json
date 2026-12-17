@@ -1,0 +1,20 @@
+{
+  "first_decision_s": 4,
+  "budgets_per_10s": [
+    0,
+    1,
+    2,
+    4
+  ],
+  "main_budget": 2,
+  "response_timeout_including_acquisition_s": 5,
+  "selection_timeout_s": 30,
+  "native_control_timeout_s": 5,
+  "world_advances_during_all_computation": true,
+  "late_response_fallback": "retain current RGB-D belief",
+  "worker": {
+    "path": "adapters/qwen_worker.py",
+    "sha256": "aded14ad036864ea23321f8769ca75898e6a9a6464310ea5a598ebe867b798df"
+  },
+  "hypothesis": "No benefit is assumed; response/acquisition harms and timeouts remain outcomes"
+}

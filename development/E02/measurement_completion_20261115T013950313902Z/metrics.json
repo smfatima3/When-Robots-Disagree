@@ -1,0 +1,17 @@
+{
+  "stage": "E02",
+  "method": "FIXED",
+  "policy_seed": 0,
+  "fusion_calibration": "/evidence/E02_JOBS/Fusion_calibration_100states_20261114T054604537959Z/calibration/fusion_calibration.json",
+  "cases": [
+    {
+      "episode_id": "instrumentation_7101",
+      "scene_id": "102344280",
+      "env_seed": 7101,
+      "split": "dev",
+      "panel": "control",
+      "budget": 2
+    }
+  ],
+  "scope": "single fixed development measurement/replay integration; no tuning, pilot power or efficacy inference"
+}

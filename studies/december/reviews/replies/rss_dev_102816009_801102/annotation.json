@@ -1,0 +1,16 @@
+{
+  "boxes": [
+    {
+      "label": "square box",
+      "bbox_xyxy": [
+        96,
+        156,
+        146,
+        224
+      ]
+    }
+  ],
+  "reviewed": true,
+  "reviewer": "Human reviewer in project chat",
+  "rgb_sha256": "067216a138c83ae67bff73591293f218bd5de4b6c6046651d46db160f14aa055"
+}

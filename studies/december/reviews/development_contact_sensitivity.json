@@ -1,0 +1,122 @@
+[
+  {
+    "original_contact": true,
+    "sensitivity_contact": true,
+    "original_manifold_samples": 2408,
+    "retained_manifold_samples": 2408,
+    "scene_id": "102344280",
+    "episode_id": "rss_dev_102344280_801101",
+    "method": "B3",
+    "policy_seed": 0
+  },
+  {
+    "original_contact": false,
+    "sensitivity_contact": false,
+    "original_manifold_samples": 0,
+    "retained_manifold_samples": 0,
+    "scene_id": "102816051",
+    "episode_id": "rss_dev_102816051_801103",
+    "method": "B3",
+    "policy_seed": 0
+  },
+  {
+    "original_contact": false,
+    "sensitivity_contact": false,
+    "original_manifold_samples": 0,
+    "retained_manifold_samples": 0,
+    "scene_id": "102816009",
+    "episode_id": "rss_dev_102816009_801102",
+    "method": "B3",
+    "policy_seed": 0
+  },
+  {
+    "original_contact": true,
+    "sensitivity_contact": true,
+    "original_manifold_samples": 1042,
+    "retained_manifold_samples": 62,
+    "scene_id": "102816066",
+    "episode_id": "rss_dev_102816066_801104",
+    "method": "B3",
+    "policy_seed": 0
+  },
+  {
+    "original_contact": false,
+    "sensitivity_contact": false,
+    "original_manifold_samples": 0,
+    "retained_manifold_samples": 0,
+    "scene_id": "102816051",
+    "episode_id": "rss_dev_102816051_801103",
+    "method": "B6",
+    "policy_seed": 0
+  },
+  {
+    "original_contact": true,
+    "sensitivity_contact": false,
+    "original_manifold_samples": 783,
+    "retained_manifold_samples": 0,
+    "scene_id": "102816066",
+    "episode_id": "rss_dev_102816066_801104",
+    "method": "B6",
+    "policy_seed": 0
+  },
+  {
+    "original_contact": true,
+    "sensitivity_contact": true,
+    "original_manifold_samples": 2537,
+    "retained_manifold_samples": 2537,
+    "scene_id": "102344280",
+    "episode_id": "rss_dev_102344280_801101",
+    "method": "B6",
+    "policy_seed": 0
+  },
+  {
+    "original_contact": false,
+    "sensitivity_contact": false,
+    "original_manifold_samples": 0,
+    "retained_manifold_samples": 0,
+    "scene_id": "102816009",
+    "episode_id": "rss_dev_102816009_801102",
+    "method": "B6",
+    "policy_seed": 0
+  },
+  {
+    "original_contact": false,
+    "sensitivity_contact": false,
+    "original_manifold_samples": 0,
+    "retained_manifold_samples": 0,
+    "scene_id": "102816051",
+    "episode_id": "rss_dev_102816051_801103",
+    "method": "P",
+    "policy_seed": 17
+  },
+  {
+    "original_contact": true,
+    "sensitivity_contact": true,
+    "original_manifold_samples": 3222,
+    "retained_manifold_samples": 3222,
+    "scene_id": "102344280",
+    "episode_id": "rss_dev_102344280_801101",
+    "method": "P",
+    "policy_seed": 17
+  },
+  {
+    "original_contact": true,
+    "sensitivity_contact": true,
+    "original_manifold_samples": 938,
+    "retained_manifold_samples": 113,
+    "scene_id": "102816066",
+    "episode_id": "rss_dev_102816066_801104",
+    "method": "P",
+    "policy_seed": 17
+  },
+  {
+    "original_contact": false,
+    "sensitivity_contact": false,
+    "original_manifold_samples": 0,
+    "retained_manifold_samples": 0,
+    "scene_id": "102816009",
+    "episode_id": "rss_dev_102816009_801102",
+    "method": "P",
+    "policy_seed": 17
+  }
+]

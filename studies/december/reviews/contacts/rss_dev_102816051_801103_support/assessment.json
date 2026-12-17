@@ -1,0 +1,8 @@
+{
+  "label": "robot_object",
+  "rationale": "The reviewer saw a wall close to Robot 0.",
+  "reviewer": "Human reviewer in project chat",
+  "other_camera_notes": {
+    "robot_1": "Nothing is directly ahead of Robot 1; something is on its right. The reviewer described that view as support or ambiguous."
+  }
+}

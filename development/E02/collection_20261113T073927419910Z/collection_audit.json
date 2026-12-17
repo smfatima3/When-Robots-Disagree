@@ -1,0 +1,1131 @@
+{
+  "batch": "collection_20261113T073927419910Z",
+  "episodes": 192,
+  "scene_count": 8,
+  "decision_groups": 64,
+  "contacts": 109,
+  "successes": 2,
+  "valid_pairs": 64,
+  "paired_audit": [
+    {
+      "scene_id": "102344022",
+      "seed": 3002,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344022",
+      "seed": 3005,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344022",
+      "seed": 3008,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344049",
+      "seed": 3003,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344049",
+      "seed": 3006,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344049",
+      "seed": 3009,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344115",
+      "seed": 3004,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344115",
+      "seed": 3007,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344193",
+      "seed": 3002,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344193",
+      "seed": 3005,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344193",
+      "seed": 3008,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344250",
+      "seed": 3003,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344250",
+      "seed": 3006,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344250",
+      "seed": 3009,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344307",
+      "seed": 3004,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344307",
+      "seed": 3007,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344328",
+      "seed": 3002,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344328",
+      "seed": 3005,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344328",
+      "seed": 3008,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344403",
+      "seed": 3003,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344403",
+      "seed": 3006,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 1
+      }
+    },
+    {
+      "scene_id": "102344403",
+      "seed": 3009,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344022",
+      "seed": 3003,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344022",
+      "seed": 3006,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344022",
+      "seed": 3009,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344049",
+      "seed": 3004,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344049",
+      "seed": 3007,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344115",
+      "seed": 3002,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344115",
+      "seed": 3005,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344115",
+      "seed": 3008,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344193",
+      "seed": 3003,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344193",
+      "seed": 3006,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344193",
+      "seed": 3009,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344250",
+      "seed": 3004,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344250",
+      "seed": 3007,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344307",
+      "seed": 3002,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344307",
+      "seed": 3005,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344307",
+      "seed": 3008,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344328",
+      "seed": 3003,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344328",
+      "seed": 3006,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344328",
+      "seed": 3009,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344403",
+      "seed": 3004,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344403",
+      "seed": 3007,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344022",
+      "seed": 3004,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": -1,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344022",
+      "seed": 3007,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344049",
+      "seed": 3002,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344049",
+      "seed": 3005,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344049",
+      "seed": 3008,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344115",
+      "seed": 3003,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344115",
+      "seed": 3006,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344115",
+      "seed": 3009,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344193",
+      "seed": 3004,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344193",
+      "seed": 3007,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344250",
+      "seed": 3002,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344250",
+      "seed": 3005,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344250",
+      "seed": 3008,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344307",
+      "seed": 3003,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344307",
+      "seed": 3006,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344307",
+      "seed": 3009,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344328",
+      "seed": 3004,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344328",
+      "seed": 3007,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344403",
+      "seed": 3002,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344403",
+      "seed": 3005,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344403",
+      "seed": 3008,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    }
+  ],
+  "max_pose_error_m": 2.876220251393987,
+  "shard_summaries": [
+    {
+      "phase": "training_calibration_data_collection",
+      "execution_status": "COMPLETE",
+      "completed_episodes": 66,
+      "contacts": 33,
+      "team_successes": 2,
+      "failures": [],
+      "scope": "real training/calibration behavior-policy branches; not completed seven-method E02 pilot"
+    },
+    {
+      "phase": "training_calibration_data_collection",
+      "execution_status": "COMPLETE",
+      "completed_episodes": 63,
+      "contacts": 33,
+      "team_successes": 0,
+      "failures": [],
+      "scope": "real training/calibration behavior-policy branches; not completed seven-method E02 pilot"
+    },
+    {
+      "phase": "training_calibration_data_collection",
+      "execution_status": "COMPLETE",
+      "completed_episodes": 63,
+      "contacts": 43,
+      "team_successes": 0,
+      "failures": [],
+      "scope": "real training/calibration behavior-policy branches; not completed seven-method E02 pilot"
+    }
+  ],
+  "scope": "development collector; not a calibrated baseline or full E02 pilot",
+  "E02_complete": false
+}

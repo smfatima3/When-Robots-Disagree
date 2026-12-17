@@ -1,0 +1,7 @@
+{
+  "created_utc": "2026-11-15T06:57:46.167123+00:00",
+  "heldout_runs_started": false,
+  "reason": "Preserve learned wait/no-query action selection at zero or temporarily exhausted query budget; avoid loading unused Qwen for no-query baselines",
+  "prior_freeze_sha256": "9d60bdecef7d6945235dc2be81b563ffd19f63833a51ae371d924aaad367f528",
+  "outcome_access": "No held-out outcomes or scenes rendered"
+}

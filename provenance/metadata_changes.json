@@ -1,0 +1,70 @@
+{
+  "primary/protocol/BASELINE_ADAPTATION_REVIEW.json": {
+    "original_sha256": "7dc58a6092ba4ef81af8aa26078b4b2e2b3b523e0f1f926874f9ff255c830475",
+    "public_sha256": "ab2450682c2a75afd1b70fcb8a4ac24316bfc3ace28f280b33caae653afee3d5"
+  },
+  "primary/protocol/E01_FINAL_REVIEW.json": {
+    "original_sha256": "d6985010cad33b1f0965c847d3bf3c6b0cf2d0b5670f01336023cf6a395293c3",
+    "public_sha256": "45afe8fce5c7a2d4d363ae8d65c4abff7a72cda8ed27c926b8535eb35734ea00"
+  },
+  "primary/protocol/E02_FINAL_REVIEW.json": {
+    "original_sha256": "12e45bea2777a5a2fd3d9f4466109aa9f52c387cf521c542c89c2812643e7009",
+    "public_sha256": "0bce8eba4f4cf737ab61ed80c89910b7dc3584d4a91b9848585d4dc5f853d5cf"
+  },
+  "primary/protocol/SAGEMAKER_MIGRATION_AMENDMENT.json": {
+    "original_sha256": "42ee8639b6a0ac24e0bf24676db9b1a7db4da4cf756207a422d3cb102663acfc",
+    "public_sha256": "e1996c9801b448f72cba621075fd3f2fc567d4ca392d78697e202c296c385bbe"
+  },
+  "primary/protocol/model_manifest.json": {
+    "original_sha256": "0b9cc608c00f1e3c6c6decc96755bea5f2114939ee435a3c0074e17eba9eb745",
+    "public_sha256": "f021087733b628aa1d3437222f949043bf3777e7adc7d2dcf81a91cdd4bd1c30"
+  },
+  "primary/protocol/source_lock.json": {
+    "original_sha256": "acc4e8aea4ffbd3733115ff1fd6ceb370d96fde0382d99071424cb34edf51048",
+    "public_sha256": "e39f71ee8372811426fdc82dbc723bc528138508c7d5a2f97dda2b72d5316b96"
+  },
+  "inputs/fitted/dataset.json": {
+    "original_sha256": "dd13c3582a5151b7038f40f8d9fe8addbac2312f71ea3d02a9f33ceda6990e24",
+    "public_sha256": "7c382f247e36b2bb73792900b46a4f1da7c29d06b39d248b514bc103f5c9c065"
+  },
+  "development/E02/reduced_training_20261114T054401798622Z/manifest.json": {
+    "original_sha256": "7878477f5ea78e58e9c331814e3f5f94e9f82248fac93209ea6316042d127b70",
+    "public_sha256": "a15034321f006cbeeb727b3a40ed4a355568c0250c4e3c9a7e3bd3682b815fd0"
+  },
+  "development/E02/Reduced_training_s0_20261114T054408100900Z/shutdown_audit.json": {
+    "original_sha256": "56475fa9fc74673c3f118ea4d96cd35ca31d5aa8fd1e531bfe810eac6af28137",
+    "public_sha256": "9c226375e5b248ebee9d8c775dd7c616605525df5bf365210b2ad5d60cdc8a13"
+  },
+  "development/E02/Reduced_training_s1_20261114T054407839796Z/shutdown_audit.json": {
+    "original_sha256": "23b4fb9ffeb92c9adcd7ee77816181c5afba1362bc40a4a3f55ce73025b14e55",
+    "public_sha256": "8f7e7b407c621e364523956b1e1b9cb039d61abc8242932630c11f5de2610f48"
+  },
+  "development/E02/Reduced_training_s2_20261114T054407472798Z/shutdown_audit.json": {
+    "original_sha256": "74b4ef1c398e3b6b612b8d2907828b082fc9aa238dcce770faa5ea9ddf2b2266",
+    "public_sha256": "d15f6dc83ca8eb5323cc87ff17f08f6eb4cb695af4ba1575d885bc46df8feb80"
+  },
+  "development/E02/Reduced_training_s3_20261114T054407718677Z/shutdown_audit.json": {
+    "original_sha256": "4e0d38360c10a8779b52c399965606c8761c9aac741356b3cb424e81d4b10819",
+    "public_sha256": "f7ee7b0de9e259af58a8da833469f6b620c3c05371553f969a3a887ed9b82fbd"
+  },
+  "development/E02/Reduced_training_s4_20261114T054407483845Z/shutdown_audit.json": {
+    "original_sha256": "78462dcd77c2486fe85c82e1d16ec99ade620fc3822b02fb041755ed7251260c",
+    "public_sha256": "1ddf5c23c7396b1c11ecb016334420dd2c93edf4ebc9b4b0331b0a37c98d2750"
+  },
+  "development/E02/Reduced_training_s5_20261114T054407613877Z/shutdown_audit.json": {
+    "original_sha256": "a5bf4ea43bc026f841c047f7e50f3c1bc75753c3308d32eded087539dd1c4065",
+    "public_sha256": "c5062c7830a9ab120cac8f17d94885d74e9ccb71d2d231f1f80af6de382f7152"
+  },
+  "development/E02/Reduced_training_s6_20261114T054408929184Z/shutdown_audit.json": {
+    "original_sha256": "ffbc8411621b818993ef14a3ff8e78d3a5557fc255df9ed24131e962db502932",
+    "public_sha256": "5235746b9b33bb190ccf0df7a96141b37e070b86a1a37caf098f8dfd8b8742a9"
+  },
+  "development/E02/Reduced_training_s7_20261114T054408528262Z/shutdown_audit.json": {
+    "original_sha256": "fad6a65bc3db04297c971a67969594a0b189f03b85c198e7d66b746323e1c13f",
+    "public_sha256": "532d2b8be34e00808583f73cee4193557b71d95267155d21192f7e030de0ddd7"
+  },
+  "development/E02/STOPPED_REDUCED_AUDIT.json": {
+    "original_sha256": "2d4062cdfc5cc485630ea346ff0cee3d58d3f58cd4857f447fa42d5293f96488",
+    "public_sha256": "8ff04b24e72e517f2e887e05c882fe64df1fb5cb13b1b99b3941433e7612a0a3"
+  }
+}

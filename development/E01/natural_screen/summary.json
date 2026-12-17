@@ -1,0 +1,11 @@
+{
+  "states": 100,
+  "episodes": 20,
+  "scenes": 1,
+  "states_with_disagreement": 20,
+  "states_with_path_relevant_disagreement": 1,
+  "states_with_occupied_agreement": 9,
+  "causal_conclusion": "INCONCLUSIVE",
+  "scope": "retrospective development observation screen, not E01 matched execution",
+  "all_states_sha256": "b0d0d5cbc8956aa25b4615e678e8096ecf168a2f33d459049980ba1f8b2aa686"
+}

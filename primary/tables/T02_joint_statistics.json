@@ -1,0 +1,122 @@
+[
+  {
+    "result_id": "E03/natural/P_minus_B3",
+    "panel": "natural",
+    "baseline": "B3",
+    "contact_difference_pp": -12.666666666666668,
+    "contact_ci95_pp": [
+      -21.99405385625789,
+      -3.339279477075446
+    ],
+    "success_difference_pp": -10.333333333333334,
+    "success_ci95_pp": [
+      -15.921611518060367,
+      -4.745055148606304
+    ],
+    "joint_holm_p": 1.0,
+    "conclusion": "NOT_SUPPORTED",
+    "margin_pp": 2.0,
+    "scenes": 20,
+    "paired_environment_ids": 100
+  },
+  {
+    "result_id": "E03/natural/P_minus_B6",
+    "panel": "natural",
+    "baseline": "B6",
+    "contact_difference_pp": -12.666666666666671,
+    "contact_ci95_pp": [
+      -20.75867998917754,
+      -4.574653344155799
+    ],
+    "success_difference_pp": -8.333333333333334,
+    "success_ci95_pp": [
+      -12.958414962514597,
+      -3.708251704152073
+    ],
+    "joint_holm_p": 1.0,
+    "conclusion": "NOT_SUPPORTED",
+    "margin_pp": 2.0,
+    "scenes": 20,
+    "paired_environment_ids": 100
+  },
+  {
+    "result_id": "E03/natural/P_minus_B7",
+    "panel": "natural",
+    "baseline": "B7",
+    "contact_difference_pp": -4.666666666666667,
+    "contact_ci95_pp": [
+      -10.664021136078597,
+      1.3306878027452638
+    ],
+    "success_difference_pp": 0.6666666666666666,
+    "success_ci95_pp": [
+      -0.7286827029388422,
+      2.0620160362721753
+    ],
+    "joint_holm_p": 0.17979098961850062,
+    "conclusion": "INCONCLUSIVE",
+    "margin_pp": 2.0,
+    "scenes": 20,
+    "paired_environment_ids": 100
+  },
+  {
+    "result_id": "E03/challenge/P_minus_B3",
+    "panel": "challenge",
+    "baseline": "B3",
+    "contact_difference_pp": -10.0,
+    "contact_ci95_pp": [
+      -22.50089426584144,
+      2.5008942658414357
+    ],
+    "success_difference_pp": -28.333333333333332,
+    "success_ci95_pp": [
+      -49.37040044361526,
+      -7.296266223051406
+    ],
+    "joint_holm_p": 1.0,
+    "conclusion": "NOT_SUPPORTED",
+    "margin_pp": 2.0,
+    "scenes": 20,
+    "paired_environment_ids": 20
+  },
+  {
+    "result_id": "E03/challenge/P_minus_B6",
+    "panel": "challenge",
+    "baseline": "B6",
+    "contact_difference_pp": -5.0,
+    "contact_ci95_pp": [
+      -12.63425856265608,
+      2.634258562656079
+    ],
+    "success_difference_pp": -23.333333333333332,
+    "success_ci95_pp": [
+      -44.86687434466172,
+      -1.7997923220049505
+    ],
+    "joint_holm_p": 1.0,
+    "conclusion": "INCONCLUSIVE",
+    "margin_pp": 2.0,
+    "scenes": 20,
+    "paired_environment_ids": 20
+  },
+  {
+    "result_id": "E03/challenge/P_minus_B7",
+    "panel": "challenge",
+    "baseline": "B7",
+    "contact_difference_pp": -5.0,
+    "contact_ci95_pp": [
+      -16.624851033957004,
+      6.624851033957004
+    ],
+    "success_difference_pp": 1.6666666666666667,
+    "success_ci95_pp": [
+      -1.8217067573471049,
+      5.155040090680438
+    ],
+    "joint_holm_p": 0.5688949412673319,
+    "conclusion": "INCONCLUSIVE",
+    "margin_pp": 2.0,
+    "scenes": 20,
+    "paired_environment_ids": 20
+  }
+]

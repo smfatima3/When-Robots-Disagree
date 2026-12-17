@@ -1,0 +1,22 @@
+{
+  "execution_status": "FAILED",
+  "scientific_conclusion": "INCONCLUSIVE",
+  "expected_branches": 24,
+  "completed_branches": 12,
+  "contacts": 12,
+  "team_successes": 0,
+  "valid_fresh_responses": 1,
+  "failures": [
+    {
+      "case": "204_restricted_view_toward_fresh",
+      "type": "RuntimeError",
+      "message": "Occluder footprint lacks verified floor support",
+      "traceback": "Traceback (most recent call last):\n  File \"/tmp/e01_source/e01_v5/adapters/e01_concurrent.py\", line 48, in run\n    row=branch(out/name,seed,condition,action,treatment,queue,matched,deadline=30.,world_factory=RecipeWorld,legal_goals=True)\n  File \"/tmp/e01_source/e01_v5/adapters/e01_diagnostics.py\", line 54, in branch\n    if world_factory and world.prepare_occlusion():\n  File \"/tmp/e01_source/e01_v5/adapters/e01_scene_recipe.py\", line 92, in prepare_occlusion\n    if floor is None:raise RuntimeError('Occluder footprint lacks verified floor support')\nRuntimeError: Occluder footprint lacks verified floor support\n"
+    }
+  ],
+  "E01_remaining": [
+    "complete causal/visibility audit",
+    "native B6/B7 headroom after E02 fidelity work"
+  ],
+  "scope": "controlled one-scene development diagnostics; not SafeBelief efficacy"
+}

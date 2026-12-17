@@ -1,0 +1,315 @@
+{
+  "batch": "collection_20261113T073055017818Z",
+  "episodes": 48,
+  "scene_count": 8,
+  "decision_groups": 16,
+  "contacts": 24,
+  "successes": 6,
+  "valid_pairs": 16,
+  "paired_audit": [
+    {
+      "scene_id": "102344022",
+      "seed": 3000,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344049",
+      "seed": 3001,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344193",
+      "seed": 3000,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344250",
+      "seed": 3001,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344328",
+      "seed": 3000,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344403",
+      "seed": 3001,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344022",
+      "seed": 3001,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344115",
+      "seed": 3000,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344193",
+      "seed": 3001,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344307",
+      "seed": 3000,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344328",
+      "seed": 3001,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344049",
+      "seed": 3000,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344115",
+      "seed": 3001,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344250",
+      "seed": 3000,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344307",
+      "seed": 3001,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344403",
+      "seed": 3000,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    }
+  ],
+  "max_pose_error_m": 1.157673981360114,
+  "shard_summaries": [
+    {
+      "phase": "training_calibration_data_collection",
+      "execution_status": "COMPLETE",
+      "completed_episodes": 18,
+      "contacts": 9,
+      "team_successes": 3,
+      "failures": [],
+      "scope": "real training/calibration behavior-policy branches; not completed seven-method E02 pilot"
+    },
+    {
+      "phase": "training_calibration_data_collection",
+      "execution_status": "COMPLETE",
+      "completed_episodes": 15,
+      "contacts": 6,
+      "team_successes": 0,
+      "failures": [],
+      "scope": "real training/calibration behavior-policy branches; not completed seven-method E02 pilot"
+    },
+    {
+      "phase": "training_calibration_data_collection",
+      "execution_status": "COMPLETE",
+      "completed_episodes": 15,
+      "contacts": 9,
+      "team_successes": 3,
+      "failures": [],
+      "scope": "real training/calibration behavior-policy branches; not completed seven-method E02 pilot"
+    }
+  ],
+  "scope": "development collector; not a calibrated baseline or full E02 pilot",
+  "E02_complete": false
+}

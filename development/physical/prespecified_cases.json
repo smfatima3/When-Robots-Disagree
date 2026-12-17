@@ -1,0 +1,140 @@
+[
+  {
+    "id": "support_stationary",
+    "v0": 0,
+    "v1": 0,
+    "expected": false
+  },
+  {
+    "id": "safe_parallel",
+    "v0": 0.2,
+    "v1": 0.2,
+    "expected": false
+  },
+  {
+    "id": "robot_head_on",
+    "v0": 0.4,
+    "v1": -0.4,
+    "expected": true,
+    "category": "robot_robot"
+  },
+  {
+    "id": "obstacle_head_on",
+    "v0": 0.4,
+    "v1": 0,
+    "obstacle": true,
+    "expected": true,
+    "category": "robot_object"
+  },
+  {
+    "id": "near_miss_positive_z",
+    "v0": 0.4,
+    "v1": -0.4,
+    "peer_z": 0.5,
+    "expected": false
+  },
+  {
+    "id": "near_miss_negative_z",
+    "v0": 0.4,
+    "v1": -0.4,
+    "peer_z": -0.5,
+    "expected": false
+  },
+  {
+    "id": "acquisition_contact",
+    "v0": 0.4,
+    "v1": -0.4,
+    "acquisition": true,
+    "expected": true
+  },
+  {
+    "id": "wait_hit_by_peer",
+    "v0": 0,
+    "v1": -0.6,
+    "expected": true
+  },
+  {
+    "id": "stop_before_obstacle",
+    "v0": 0,
+    "v1": 0,
+    "obstacle": true,
+    "expected": false
+  },
+  {
+    "id": "support_during_translation",
+    "v0": -0.2,
+    "v1": 0.2,
+    "expected": false
+  },
+  {
+    "id": "slow_head_on",
+    "v0": 0.25,
+    "v1": -0.25,
+    "expected": true
+  },
+  {
+    "id": "fast_head_on",
+    "v0": 0.5,
+    "v1": -0.5,
+    "expected": true
+  },
+  {
+    "id": "delayed_delivery",
+    "v0": -0.2,
+    "v1": 0.2,
+    "expected": false,
+    "response_delay": 1.0
+  },
+  {
+    "id": "stale_delivery",
+    "v0": -0.2,
+    "v1": 0.2,
+    "expected": false,
+    "response_delay": 2.0,
+    "stale_age": 1.0
+  },
+  {
+    "id": "invalid_response_fallback",
+    "v0": -0.2,
+    "v1": 0.2,
+    "expected": false,
+    "invalid": true
+  },
+  {
+    "id": "timed_out_response",
+    "v0": -0.2,
+    "v1": 0.2,
+    "expected": false,
+    "response_delay": 9.0,
+    "deadline": 1.0
+  },
+  {
+    "id": "delayed_acquisition_hit",
+    "v0": 0.4,
+    "v1": -0.4,
+    "expected": true,
+    "response_delay": 2.0,
+    "acquisition": true
+  },
+  {
+    "id": "simultaneous_divergence",
+    "v0": -0.3,
+    "v1": 0.3,
+    "expected": false,
+    "simultaneous": true
+  },
+  {
+    "id": "command_without_motion",
+    "v0": 0,
+    "v1": 0,
+    "expected": false,
+    "blocked_command": true
+  },
+  {
+    "id": "overhead_contact_not_support",
+    "v0": 0,
+    "v1": 0,
+    "expected": true,
+    "roof": true
+  }
+]

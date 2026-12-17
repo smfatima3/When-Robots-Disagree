@@ -1,0 +1,34 @@
+{
+  "run_dir": "/evidence/E02_JOBS/Full_query_models_hina_20261115T012027952873Z",
+  "sandbox_id": "[cloud-id]",
+  "checkpoints": {
+    "safety_and_task_17.pt": "6d40f2a40424637151eb2f34e35346618dca646fa2270b210ca1061333ec9f16",
+    "safety_and_task_29.pt": "299db907e6642604b04a575e566462e72b120ea8d6634014dd5e71bfa564309a",
+    "safety_and_task_43.pt": "d63266b82f52598ae067969d36973c9553cf9f44797726453efdf98fa90dfa33",
+    "task_only_17.pt": "d0a0f42273c27029f24cc6a7ac1e98704e8e0c9059f12977009812d8090075ac",
+    "task_only_29.pt": "96d796c5c110ec36377af628f06cf76dca141478f0b14dc24e4f637445f8c8cf",
+    "task_only_43.pt": "d13a12fcf9c6dfc48c4780ff71bd019e6fc6b5ff6dc8ea5516df8403238b022a",
+    "A1_no_action_17.pt": "7fd1e9628b77e6166a5810b0f8160f5d1af7dadd87748d0cef325923e8babf89",
+    "A1_no_action_29.pt": "317dbbf66629b067fffa4867d82acc6590443c6e064db1feacda60d0b2229a45",
+    "A1_no_action_43.pt": "9183ca529068e1260f1d9014d1c5789d28f097b6bdf05d0c22475480d0cedac6",
+    "A2_collapsed_17.pt": "e0c2fcbb3a8038aebe639abeac458d481d2fbbbe341d967d3c1e1c8ab1378df6",
+    "A2_collapsed_29.pt": "8e4b84163f92cb8d4dc23d16bd32b94f7c1045a8596ff49164ed8000be31b9d0",
+    "A2_collapsed_43.pt": "7159173b20f7028800970880dd3de32546e94c51fcece2b9739c4968ea0b5ae2",
+    "A3_no_lineage_17.pt": "4669eeedf49ad3ed4cffab62dc70ba7f9363da6bc7cac0011fac9935d5463c09",
+    "A3_no_lineage_29.pt": "aaa9724710a823d396a31c4dfde6f0d0f342501046a142971ef6ba10a6a00280",
+    "A3_no_lineage_43.pt": "9d637cc7cebdcfe3767f28b0c384d7eaaa8b574058c486476b06d61849e6758c"
+  },
+  "fusion_calibration_remote": "/evidence/E02_JOBS/Fusion_calibration_100states_20261114T054604537959Z/calibration/fusion_calibration.json",
+  "fusion_calibration_sha256": "68a7e70b318cddd6f35fcdf204ebd6247c747ef9e9df9eaaf611e9ecfdfb42ca",
+  "dataset_sha256": "dd13c3582a5151b7038f40f8d9fe8addbac2312f71ea3d02a9f33ceda6990e24",
+  "method_variants": {
+    "P": "safety_and_task",
+    "B8": "task_only",
+    "A1": "A1_no_action",
+    "A2": "A2_collapsed",
+    "A3": "A3_no_lineage",
+    "A4": "safety_and_task",
+    "A5": "safety_and_task",
+    "A6": "safety_and_task"
+  }
+}

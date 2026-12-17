@@ -1,0 +1,40 @@
+{
+  "frozen_utc": "2026-11-15T11:55:48.772991+00:00",
+  "study_design": "EXPLORATORY",
+  "source_lock_sha256": "acc4e8aea4ffbd3733115ff1fd6ceb370d96fde0382d99071424cb34edf51048",
+  "manifest_sha256": "cc6aa2a2926b5d37d5d07b546510038f1bf6c3d84c6f1b94e5016ab0d2380f5a",
+  "test_manifest": {
+    "path": "protocol/test_manifest.json",
+    "sha256": "af39109352084469fa25a1cecfb5a7a62763ebb5645ddd3804f462a723b46569"
+  },
+  "power_report": {
+    "path": "protocol/EXPLORATORY_POWER_AND_ALLOCATION.json",
+    "sha256": "7e1b29f866293196d5a2399e23e1ffc7734d669cfcff044e637e564c626ab9b9"
+  },
+  "analysis_code": {
+    "path": "analysis/primary_results.py",
+    "sha256": "b9b33f30414f05f73f73b8c0a28eaaecf950f84d1c9aefc518410c1f82c55133"
+  },
+  "preregistration": {
+    "path": "protocol/PRIMARY_PREREGISTRATION.md",
+    "sha256": "ec3ba2ab2103fc95ceb6aae32f34af30a23bbce1133fcf4af7e8d9b7a35f9424"
+  },
+  "source_tree": {
+    "path": "protocol/source_tree.json",
+    "sha256": "64b727d2595cd6c483b0cff609769a944f4e11b077cd75187bae9a218a412c09"
+  },
+  "no_heldout_execution_before_freeze": false,
+  "github_publication_condition": "Only after E05 completes",
+  "pretest_correction_sha256": "686f643bfa1a876683906e46a5f3c8f57e90e9a317c0936e2c820bd4ce5109b8",
+  "original_freeze_sha256": "d0718a286b651d4e5bfbce4cf9e336f6c87bb5f843327bbf1ce85cf7f06e9b7a",
+  "post_test_amendment": {
+    "path": "protocol/SAGEMAKER_MIGRATION_AMENDMENT.json",
+    "sha256": "42ee8639b6a0ac24e0bf24676db9b1a7db4da4cf756207a422d3cb102663acfc"
+  },
+  "metadata_erratum": {
+    "created_utc": "2026-11-15T12:09:03.510217+00:00",
+    "reason": "Refresh duplicated source-tree pointer in baseline_implementations. First L4 launch failed closed before any physical episode; zero completed L4 results.",
+    "previous_freeze_sha256": "507074df46585e9c351de4eb102f1ff32b604bc66b39cdd783c5bcc5d18181ec",
+    "implementation_changed": false
+  }
+}

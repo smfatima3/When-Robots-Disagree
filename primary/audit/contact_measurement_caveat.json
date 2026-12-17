@@ -1,0 +1,8 @@
+{
+  "contact_rows": 2532,
+  "first_step_rows": 1431,
+  "first_step_all_vertical_object_rows": 1232,
+  "flagged_P_rows": 459,
+  "rule": "Post-outcome audit flag: first contact <=0.02s and all first-step prohibited contacts have |normal_y|>=0.9 and robot_object category.",
+  "limitation": "A vertical first contact is not proof of erroneous labeling. Frozen code restricts support exclusion to object id 0. Other upward support surfaces may count as prohibited. Object identity and body-relative height need adjudication. Original endpoints retained, no reclassification, exclusion or new superiority claim. Primary repair was deferred by user."
+}

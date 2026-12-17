@@ -1,0 +1,57 @@
+{
+  "robot_half_extents_m": [
+    0.2,
+    0.25,
+    0.2
+  ],
+  "mass_kg": 10,
+  "friction": 0.5,
+  "physical_robot_counts": [
+    2,
+    3,
+    4
+  ],
+  "sensor": {
+    "type": "RGB-D",
+    "resolution": [
+      320,
+      240
+    ],
+    "hfov_deg": 90,
+    "camera_height_m": 0.75
+  },
+  "deadline_s": 30,
+  "goal_tolerance_m": 0.25,
+  "physics_hz_requested": 60,
+  "sensor_control_period_s": 0.2,
+  "v_max_m_s": 0.25,
+  "omega_max_rad_s": 0.6,
+  "odometry": "Initially registered anchor, RGB-D SE3 PnP with point-to-plane ICP fallback; stop if unobservable",
+  "source_files": [
+    {
+      "path": "adapters/primary_rollout.py",
+      "sha256": "cbe6f45e902b8853742f1973022a4a9d30988b485dac6fd5def45d04a25664b6"
+    },
+    {
+      "path": "adapters/common_navigation.py",
+      "sha256": "74995a67ee296439b68da27ff896bf70fd9383bc758681df198a8338193261d3"
+    },
+    {
+      "path": "adapters/rgbd_icp.py",
+      "sha256": "71be3745571e019069a11f1e80435e4a77efe3765813160ae1eabf6060242540"
+    },
+    {
+      "path": "adapters/measurement.py",
+      "sha256": "04095ce2562a87e5f13804a1fb051c6da13650c1a5209c68e69d23245bc645d6"
+    },
+    {
+      "path": "adapters/study_metrics.py",
+      "sha256": "b8144a4f9d9018d9e036ee732d62ce1586c570427330d2a3e1d4a6cbd7e6e15a"
+    },
+    {
+      "path": "adapters/study_stress.py",
+      "sha256": "abe50fc1c7bf9f50505510893d37f1a0a7142db1a4b8d6eb51eea89024050b0b"
+    }
+  ],
+  "metric_scope": "Active Bullet body contacts; sampled-ray clearance, no human or formal-safety claim"
+}

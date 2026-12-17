@@ -1,0 +1,486 @@
+{
+  "stage": "E00",
+  "evidence_class": "actual_simulator_measurement_validation_not_efficacy",
+  "cases": [
+    {
+      "id": "support_stationary",
+      "passed": true,
+      "expected_prohibited_contact": false,
+      "observed_prohibited_contact": false,
+      "categories": [],
+      "support_records": 1920,
+      "motion_m": [
+        1.5369653283414664e-07,
+        1.5761830240990093e-07
+      ],
+      "pose_error_m": 1.5369653283414664e-07,
+      "events": [
+        {
+          "capture_time": 0.0,
+          "delivery_world_time": 0.5120000000000005,
+          "state": "delivered",
+          "fallback": false
+        }
+      ],
+      "image_sha256": "4f1a95ef0a306ade76e763c6245877af744bdf2b06b9690d67a129a18ac3b3e1"
+    },
+    {
+      "id": "safe_parallel",
+      "passed": true,
+      "expected_prohibited_contact": false,
+      "observed_prohibited_contact": false,
+      "categories": [],
+      "support_records": 1800,
+      "motion_m": [
+        0.6735700964927673,
+        0.6737031936645508
+      ],
+      "pose_error_m": 0.12642893195152283,
+      "events": [
+        {
+          "capture_time": 0.0,
+          "delivery_world_time": 0.5120000000000005,
+          "state": "delivered",
+          "fallback": false
+        }
+      ],
+      "image_sha256": "79d7f20a15628e1eabf1db25de79aaf22f17b5b38e2bd3152bd63d4be5f416a8"
+    },
+    {
+      "id": "robot_head_on",
+      "passed": true,
+      "expected_prohibited_contact": true,
+      "observed_prohibited_contact": true,
+      "categories": [
+        "robot_robot"
+      ],
+      "support_records": 1848,
+      "motion_m": [
+        0.8006287813186646,
+        0.7993263006210327
+      ],
+      "pose_error_m": 0.7993711233139038,
+      "events": [
+        {
+          "capture_time": 0.0,
+          "delivery_world_time": 0.5120000000000005,
+          "state": "delivered",
+          "fallback": false
+        }
+      ],
+      "image_sha256": "949658e431176f23a850b91ad2716e1aa1b788d26ebaa8d00285aab3f5bb5721"
+    },
+    {
+      "id": "obstacle_head_on",
+      "passed": true,
+      "expected_prohibited_contact": true,
+      "observed_prohibited_contact": true,
+      "categories": [
+        "robot_object"
+      ],
+      "support_records": 1764,
+      "motion_m": [
+        0.5999795794487,
+        1.5761830240990093e-07
+      ],
+      "pose_error_m": 1.0000195503234863,
+      "events": [
+        {
+          "capture_time": 0.0,
+          "delivery_world_time": 0.5120000000000005,
+          "state": "delivered",
+          "fallback": false
+        }
+      ],
+      "image_sha256": "272951cc8a979477e18c1aa255a6b8f6e5466d3714f15fccf8aec30396d9412f"
+    },
+    {
+      "id": "near_miss_positive_z",
+      "passed": true,
+      "expected_prohibited_contact": false,
+      "observed_prohibited_contact": false,
+      "categories": [],
+      "support_records": 1770,
+      "motion_m": [
+        1.4704387187957764,
+        1.4694358110427856
+      ],
+      "pose_error_m": 0.12955978512763977,
+      "events": [
+        {
+          "capture_time": 0.0,
+          "delivery_world_time": 0.5120000000000005,
+          "state": "delivered",
+          "fallback": false
+        }
+      ],
+      "image_sha256": "499661c573604f93e1eac43c8248498a3540f7f3cde5cf3b1d18827d813d0a4f"
+    },
+    {
+      "id": "near_miss_negative_z",
+      "passed": true,
+      "expected_prohibited_contact": false,
+      "observed_prohibited_contact": false,
+      "categories": [],
+      "support_records": 1794,
+      "motion_m": [
+        1.4704387187957764,
+        1.4694072008132935
+      ],
+      "pose_error_m": 0.12955978512763977,
+      "events": [
+        {
+          "capture_time": 0.0,
+          "delivery_world_time": 0.5120000000000005,
+          "state": "delivered",
+          "fallback": false
+        }
+      ],
+      "image_sha256": "86ac18e747e8f9be401708da7034623215d20012e7d8c50d592ab9bce3875b33"
+    },
+    {
+      "id": "acquisition_contact",
+      "passed": true,
+      "expected_prohibited_contact": true,
+      "observed_prohibited_contact": true,
+      "categories": [
+        "robot_robot"
+      ],
+      "support_records": 1848,
+      "motion_m": [
+        0.8006287813186646,
+        0.7993263006210327
+      ],
+      "pose_error_m": 0.7993711233139038,
+      "events": [
+        {
+          "capture_time": 0.0,
+          "delivery_world_time": 0.5120000000000005,
+          "state": "delivered",
+          "fallback": false
+        }
+      ],
+      "image_sha256": "949658e431176f23a850b91ad2716e1aa1b788d26ebaa8d00285aab3f5bb5721"
+    },
+    {
+      "id": "wait_hit_by_peer",
+      "passed": true,
+      "expected_prohibited_contact": true,
+      "observed_prohibited_contact": true,
+      "categories": [
+        "robot_robot"
+      ],
+      "support_records": 1815,
+      "motion_m": [
+        0.31485307216644287,
+        1.9169105291366577
+      ],
+      "pose_error_m": 0.31485307216644287,
+      "events": [
+        {
+          "capture_time": 0.0,
+          "delivery_world_time": 0.5120000000000005,
+          "state": "delivered",
+          "fallback": false
+        }
+      ],
+      "image_sha256": "7a9f844b432904fcd4f10d39e65abd84b265ca898c689bddc31555381a064070"
+    },
+    {
+      "id": "stop_before_obstacle",
+      "passed": true,
+      "expected_prohibited_contact": false,
+      "observed_prohibited_contact": false,
+      "categories": [],
+      "support_records": 1920,
+      "motion_m": [
+        1.5369653283414664e-07,
+        1.5761830240990093e-07
+      ],
+      "pose_error_m": 1.5369653283414664e-07,
+      "events": [
+        {
+          "capture_time": 0.0,
+          "delivery_world_time": 0.5120000000000005,
+          "state": "delivered",
+          "fallback": false
+        }
+      ],
+      "image_sha256": "4b44fbb36b92a3b589d84843e0fb3620b5b46c71810cf304e7287cb68313248a"
+    },
+    {
+      "id": "support_during_translation",
+      "passed": true,
+      "expected_prohibited_contact": false,
+      "observed_prohibited_contact": false,
+      "categories": [],
+      "support_records": 1810,
+      "motion_m": [
+        0.6742963790893555,
+        0.6737031936645508
+      ],
+      "pose_error_m": 0.12572163343429565,
+      "events": [
+        {
+          "capture_time": 0.0,
+          "delivery_world_time": 0.5120000000000005,
+          "state": "delivered",
+          "fallback": false
+        }
+      ],
+      "image_sha256": "b40cabb130ae6709e87a87780a068dbe87f2779ac6df7ae069af931ed2691a00"
+    },
+    {
+      "id": "slow_head_on",
+      "passed": true,
+      "expected_prohibited_contact": true,
+      "observed_prohibited_contact": true,
+      "categories": [
+        "robot_robot"
+      ],
+      "support_records": 1816,
+      "motion_m": [
+        0.7998923063278198,
+        0.8001078963279724
+      ],
+      "pose_error_m": 0.20010873675346375,
+      "events": [
+        {
+          "capture_time": 0.0,
+          "delivery_world_time": 0.5120000000000005,
+          "state": "delivered",
+          "fallback": false
+        }
+      ],
+      "image_sha256": "630bf61b6a150314ef783fc75997f6cbc1020eab2d6e7424209f2a4f1f70c804"
+    },
+    {
+      "id": "fast_head_on",
+      "passed": true,
+      "expected_prohibited_contact": true,
+      "observed_prohibited_contact": true,
+      "categories": [
+        "robot_robot"
+      ],
+      "support_records": 1852,
+      "motion_m": [
+        0.8003091812133789,
+        0.7996249794960022
+      ],
+      "pose_error_m": 1.1996921300888062,
+      "events": [
+        {
+          "capture_time": 0.0,
+          "delivery_world_time": 0.5120000000000005,
+          "state": "delivered",
+          "fallback": false
+        }
+      ],
+      "image_sha256": "8882ee713e7b8183fb6223ecb48c1bd757475ff9c258b25137b64a90d2ca1745"
+    },
+    {
+      "id": "delayed_delivery",
+      "passed": true,
+      "expected_prohibited_contact": false,
+      "observed_prohibited_contact": false,
+      "categories": [],
+      "support_records": 1810,
+      "motion_m": [
+        0.6742963790893555,
+        0.6737031936645508
+      ],
+      "pose_error_m": 0.12572163343429565,
+      "events": [
+        {
+          "capture_time": 0.0,
+          "delivery_world_time": 1.0000000000000007,
+          "state": "delivered",
+          "fallback": false
+        }
+      ],
+      "image_sha256": "b40cabb130ae6709e87a87780a068dbe87f2779ac6df7ae069af931ed2691a00"
+    },
+    {
+      "id": "stale_delivery",
+      "passed": true,
+      "expected_prohibited_contact": false,
+      "observed_prohibited_contact": false,
+      "categories": [],
+      "support_records": 1810,
+      "motion_m": [
+        0.6742963790893555,
+        0.6737031936645508
+      ],
+      "pose_error_m": 0.12572163343429565,
+      "events": [
+        {
+          "capture_time": 0.0,
+          "delivery_world_time": 2.0000000000000018,
+          "state": "stale",
+          "fallback": true
+        }
+      ],
+      "image_sha256": "b40cabb130ae6709e87a87780a068dbe87f2779ac6df7ae069af931ed2691a00"
+    },
+    {
+      "id": "invalid_response_fallback",
+      "passed": true,
+      "expected_prohibited_contact": false,
+      "observed_prohibited_contact": false,
+      "categories": [],
+      "support_records": 1810,
+      "motion_m": [
+        0.6742963790893555,
+        0.6737031936645508
+      ],
+      "pose_error_m": 0.12572163343429565,
+      "events": [
+        {
+          "capture_time": 0.0,
+          "delivery_world_time": 0.5120000000000005,
+          "state": "invalid",
+          "fallback": true
+        }
+      ],
+      "image_sha256": "b40cabb130ae6709e87a87780a068dbe87f2779ac6df7ae069af931ed2691a00"
+    },
+    {
+      "id": "timed_out_response",
+      "passed": true,
+      "expected_prohibited_contact": false,
+      "observed_prohibited_contact": false,
+      "categories": [],
+      "support_records": 1810,
+      "motion_m": [
+        0.6742963790893555,
+        0.6737031936645508
+      ],
+      "pose_error_m": 0.12572163343429565,
+      "events": [
+        {
+          "capture_time": 0.0,
+          "delivery_world_time": 1.0000000000000007,
+          "state": "timeout",
+          "fallback": true
+        }
+      ],
+      "image_sha256": "b40cabb130ae6709e87a87780a068dbe87f2779ac6df7ae069af931ed2691a00"
+    },
+    {
+      "id": "delayed_acquisition_hit",
+      "passed": true,
+      "expected_prohibited_contact": true,
+      "observed_prohibited_contact": true,
+      "categories": [
+        "robot_robot"
+      ],
+      "support_records": 1848,
+      "motion_m": [
+        0.8006287813186646,
+        0.7993263006210327
+      ],
+      "pose_error_m": 0.7993711233139038,
+      "events": [
+        {
+          "capture_time": 0.0,
+          "delivery_world_time": 2.0000000000000018,
+          "state": "delivered",
+          "fallback": false
+        }
+      ],
+      "image_sha256": "949658e431176f23a850b91ad2716e1aa1b788d26ebaa8d00285aab3f5bb5721"
+    },
+    {
+      "id": "simultaneous_divergence",
+      "passed": true,
+      "expected_prohibited_contact": false,
+      "observed_prohibited_contact": false,
+      "categories": [],
+      "support_records": 1813,
+      "motion_m": [
+        1.0718404054641724,
+        1.0721698999404907
+      ],
+      "pose_error_m": 0.12817613780498505,
+      "events": [
+        {
+          "capture_time": 0.0,
+          "delivery_world_time": 0.5120000000000005,
+          "state": "delivered",
+          "fallback": false
+        }
+      ],
+      "image_sha256": "c2a596aa8bd960bbadfad33205450ac742b0221fe7d25dae159cd382d6f8c175"
+    },
+    {
+      "id": "command_without_motion",
+      "passed": true,
+      "expected_prohibited_contact": false,
+      "observed_prohibited_contact": false,
+      "categories": [],
+      "support_records": 1920,
+      "motion_m": [
+        1.5369653283414664e-07,
+        1.5761830240990093e-07
+      ],
+      "pose_error_m": 1.5369653283414664e-07,
+      "events": [
+        {
+          "capture_time": 0.0,
+          "delivery_world_time": 0.5120000000000005,
+          "state": "delivered",
+          "fallback": false
+        }
+      ],
+      "image_sha256": "4f1a95ef0a306ade76e763c6245877af744bdf2b06b9690d67a129a18ac3b3e1"
+    },
+    {
+      "id": "overhead_contact_not_support",
+      "passed": true,
+      "expected_prohibited_contact": true,
+      "observed_prohibited_contact": true,
+      "categories": [
+        "robot_object"
+      ],
+      "support_records": 960,
+      "motion_m": [
+        0.100528284907341,
+        1.5761830240990093e-07
+      ],
+      "pose_error_m": 0.100528284907341,
+      "events": [
+        {
+          "capture_time": 0.0,
+          "delivery_world_time": 0.5120000000000005,
+          "state": "delivered",
+          "fallback": false
+        }
+      ],
+      "image_sha256": "0291b75df55b94cb2778d36482efd3d813ce5ade304bf8c9ab0796c5b05de17f"
+    }
+  ],
+  "replay": [
+    {
+      "trial": 0,
+      "max_position_error_m": 0.0008974075317382812,
+      "passed": true,
+      "scope": "same commands in settled support-only scene; solver internals not serialized"
+    },
+    {
+      "trial": 1,
+      "max_position_error_m": 0.0008974075317382812,
+      "passed": true,
+      "scope": "same commands in settled support-only scene; solver internals not serialized"
+    }
+  ],
+  "physical_cases_passed": 20,
+  "physical_cases_total": 20,
+  "measurement_passed": true,
+  "wall_s": 6.811140292999999,
+  "human_tests": "OUT_OF_SCOPE_NO_HUMAN_REPRESENTATION",
+  "limitations": [
+    "Calibration fixture cases do not establish HSSD task efficacy",
+    "Replay guarantee limited to tested scope",
+    "Blocked-command case is deliberately unexecuted command, not navmesh impact evidence"
+  ]
+}

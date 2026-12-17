@@ -1,0 +1,35 @@
+{
+  "measurement_cases": [
+    {
+      "case": "floor_translation",
+      "expected": false,
+      "observed": false,
+      "passed": true
+    },
+    {
+      "case": "obstacle_contact",
+      "expected": true,
+      "observed": true,
+      "passed": true
+    },
+    {
+      "case": "robot_contact",
+      "expected": true,
+      "observed": true,
+      "passed": true
+    },
+    {
+      "case": "near_miss",
+      "expected": false,
+      "observed": false,
+      "passed": true
+    }
+  ],
+  "measurement_passed": true,
+  "hssd_reference": "/evidence/primary_v3/runs/E01/20261112T161833515465Z/100_action_relevant_toward_consistent",
+  "hssd_strict_normal_prohibited_records": 77,
+  "hssd_surface_checked_prohibited_records": 0,
+  "surface_confirmed_support_records": 77,
+  "interpretation": "reclassification requires independent upward surface hits, not a relaxed normal threshold alone",
+  "scope": "development measurement revision; old endpoint retained for sensitivity; no efficacy finding"
+}

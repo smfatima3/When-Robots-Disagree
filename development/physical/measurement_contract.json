@@ -1,0 +1,21 @@
+{
+  "units": {
+    "length": "metres",
+    "time": "seconds",
+    "normal_force": "simulator Newton proxy, not injury severity"
+  },
+  "predicate": "Bullet active manifold, contact_distance <= 0.001 m, involving a robot",
+  "support_exclusion": "non-robot support, |normal_y| >= .9, contact on robot <= center_y-.18m",
+  "robot_half_extents_m": [
+    0.2,
+    0.25,
+    0.2
+  ],
+  "human_scope": "NOT_INCLUDED_NO_HUMAN_CLAIMS",
+  "near_miss_clearance_m": 0.1,
+  "goal_tolerance_m": 0.25,
+  "deadline_s": 20.0,
+  "success": "all robots within goal tolerance by deadline; independent of contact",
+  "pose_scope": "command dead reckoning, initially anchored; error measured, not a SLAM claim",
+  "replay_position_tolerance_m": 0.005
+}

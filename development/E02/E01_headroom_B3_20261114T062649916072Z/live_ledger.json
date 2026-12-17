@@ -1,0 +1,11 @@
+{
+  "stage": "E01",
+  "execution_status": "COMPLETE",
+  "scientific_conclusion": "INCONCLUSIVE",
+  "config_hash": "a53377ad273aeea8179280a61af58e0b7a9650fc0b3988e76c35e4f779db5c83",
+  "expected_episodes": 2,
+  "completed_episodes": 2,
+  "failures": [],
+  "next_action": "headroom_7101",
+  "elapsed_wall_s": 98.499912099
+}

@@ -1,0 +1,11 @@
+{
+  "stage": "E04",
+  "execution_status": "COMPLETE",
+  "expected_episodes": 5,
+  "completed_episodes": 5,
+  "failures": [],
+  "config_hash": "b3ed2095b7f77422a86cfd2fcb4cb72ed06a8eec5f5456838c808861bed7590f",
+  "scientific_conclusion": "INCONCLUSIVE",
+  "next_action": "instrumentation_7101_shuffled",
+  "elapsed_wall_s": 172.74515655
+}

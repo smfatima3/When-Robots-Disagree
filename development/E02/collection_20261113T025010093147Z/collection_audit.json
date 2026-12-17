@@ -1,0 +1,169 @@
+{
+  "batch": "collection_20261113T025010093147Z",
+  "episodes": 21,
+  "scene_count": 7,
+  "decision_groups": 7,
+  "contacts": 7,
+  "successes": 0,
+  "valid_pairs": 7,
+  "paired_audit": [
+    {
+      "scene_id": "102344022",
+      "seed": 3000,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344193",
+      "seed": 3000,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": -1,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344049",
+      "seed": 3000,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344250",
+      "seed": 3000,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344403",
+      "seed": 3000,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344115",
+      "seed": 3000,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344307",
+      "seed": 3000,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    }
+  ],
+  "max_pose_error_m": 1.3794000096113377,
+  "shard_summaries": [
+    {
+      "phase": "training_calibration_data_collection",
+      "execution_status": "FAILED",
+      "completed_episodes": 6,
+      "contacts": 1,
+      "team_successes": 0,
+      "failures": [
+        {
+          "case": "102344328_3000_fresh",
+          "type": "RuntimeError",
+          "message": "No task goal under prespecified distance rule",
+          "traceback": "Traceback (most recent call last):\n  File \"/tmp/e02_source/primary/adapters/e02_collection.py\", line 184, in run\n    try:row=episode(out/name,scene,split,seed,treatment,queue,matched)\n  File \"/tmp/e02_source/primary/adapters/e02_collection.py\", line 53, in episode\n    started=time.perf_counter();world=HabitatWorld(seed,scene,dataset_config=isolated_scene_config(scene),team_radius=3.);poses=[np.array([p[0],p[2],y]) for p,y in zip(world.initial,world.yaws)]\n  File \"/tmp/e02_source/primary/adapters/primary_rollout.py\", line 38, in __init__\n    else:raise RuntimeError('No task goal under prespecified distance rule')\nRuntimeError: No task goal under prespecified distance rule\n"
+        }
+      ],
+      "scope": "real training/calibration behavior-policy branches; not completed seven-method E02 pilot"
+    },
+    {
+      "phase": "training_calibration_data_collection",
+      "execution_status": "COMPLETE",
+      "completed_episodes": 9,
+      "contacts": 6,
+      "team_successes": 0,
+      "failures": [],
+      "scope": "real training/calibration behavior-policy branches; not completed seven-method E02 pilot"
+    },
+    {
+      "phase": "training_calibration_data_collection",
+      "execution_status": "COMPLETE",
+      "completed_episodes": 6,
+      "contacts": 0,
+      "team_successes": 0,
+      "failures": [],
+      "scope": "real training/calibration behavior-policy branches; not completed seven-method E02 pilot"
+    }
+  ],
+  "scope": "development collector; not a calibrated baseline or full E02 pilot",
+  "E02_complete": false
+}

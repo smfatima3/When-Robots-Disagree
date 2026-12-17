@@ -1,0 +1,111 @@
+{
+  "batch": "collection_20261113T071852468643Z",
+  "episodes": 12,
+  "scene_count": 4,
+  "decision_groups": 4,
+  "contacts": 9,
+  "successes": 0,
+  "valid_pairs": 4,
+  "paired_audit": [
+    {
+      "scene_id": "102344439",
+      "seed": 3000,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102815859",
+      "seed": 3000,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344457",
+      "seed": 3000,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    },
+    {
+      "scene_id": "102344469",
+      "seed": 3000,
+      "complete": true,
+      "initial_images_equal": true,
+      "decision_belief_equal": true,
+      "features_equal": true,
+      "valid_pair": true,
+      "fresh_minus_wait": {
+        "contact": 0,
+        "success": 0
+      },
+      "fresh_minus_no_query": {
+        "contact": 0,
+        "success": 0
+      }
+    }
+  ],
+  "max_pose_error_m": 1.124854881838466,
+  "shard_summaries": [
+    {
+      "phase": "training_calibration_data_collection",
+      "execution_status": "COMPLETE",
+      "completed_episodes": 6,
+      "contacts": 3,
+      "team_successes": 0,
+      "failures": [],
+      "scope": "real training/calibration behavior-policy branches; not completed seven-method E02 pilot"
+    },
+    {
+      "phase": "training_calibration_data_collection",
+      "execution_status": "COMPLETE",
+      "completed_episodes": 3,
+      "contacts": 3,
+      "team_successes": 0,
+      "failures": [],
+      "scope": "real training/calibration behavior-policy branches; not completed seven-method E02 pilot"
+    },
+    {
+      "phase": "training_calibration_data_collection",
+      "execution_status": "COMPLETE",
+      "completed_episodes": 3,
+      "contacts": 3,
+      "team_successes": 0,
+      "failures": [],
+      "scope": "real training/calibration behavior-policy branches; not completed seven-method E02 pilot"
+    }
+  ],
+  "scope": "development collector; not a calibrated baseline or full E02 pilot",
+  "E02_complete": false
+}

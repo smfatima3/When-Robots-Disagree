@@ -1,0 +1,99 @@
+{
+  "scope": "Six selected contact events, with the human visual label and the original physics label retained separately. Observations about the other camera describe context.",
+  "items": [
+    {
+      "item": 2,
+      "target_robot": 1,
+      "scene": "102344280",
+      "t_s": 9.959999999999996,
+      "hud_visual_label": "robot_object",
+      "rationale": "Robot 1 is standing close to a table, and I judge the contact to be robot-object.",
+      "other_camera_notes": {},
+      "simulator_label": "robot_object",
+      "active": true,
+      "prohibited": true,
+      "normal_y": -0.0003855292743537575,
+      "point_below_center_m": 0.2399764209985733,
+      "other_body": 0
+    },
+    {
+      "item": 3,
+      "target_robot": 0,
+      "scene": "102344280",
+      "t_s": 0.016000000000000014,
+      "hud_visual_label": "ambiguous",
+      "rationale": "No object seems close in front of either robot. The reviewer estimated the visible objects were at least seven steps away.",
+      "other_camera_notes": {},
+      "simulator_label": "support",
+      "active": true,
+      "prohibited": false,
+      "normal_y": 1.0,
+      "point_below_center_m": 0.2500011920928955,
+      "other_body": 0
+    },
+    {
+      "item": 4,
+      "target_robot": 0,
+      "scene": "102816009",
+      "t_s": 0.016000000000000014,
+      "hud_visual_label": "no_active_contact",
+      "rationale": "The reviewer saw open space in front of Robot 0 and no nearby object in its path.",
+      "other_camera_notes": {
+        "robot_1": "A square box is in front of Robot 1; the reviewer described that view as robot-object."
+      },
+      "simulator_label": "support",
+      "active": true,
+      "prohibited": false,
+      "normal_y": 0.9999999403953552,
+      "point_below_center_m": 0.25000089406967163,
+      "other_body": 0
+    },
+    {
+      "item": 5,
+      "target_robot": 0,
+      "scene": "102816051",
+      "t_s": 0.016000000000000014,
+      "hud_visual_label": "robot_object",
+      "rationale": "The reviewer saw a wall close to Robot 0.",
+      "other_camera_notes": {
+        "robot_1": "Nothing is directly ahead of Robot 1; something is on its right. The reviewer described that view as support or ambiguous."
+      },
+      "simulator_label": "support",
+      "active": true,
+      "prohibited": false,
+      "normal_y": 1.0,
+      "point_below_center_m": 0.24999919533729553,
+      "other_body": 0
+    },
+    {
+      "item": 6,
+      "target_robot": 1,
+      "scene": "102816066",
+      "t_s": 0.016000000000000014,
+      "hud_visual_label": "robot_object",
+      "rationale": "The reviewer saw a wall immediately in front of Robot 1 and judged it to be in close contact.",
+      "other_camera_notes": {},
+      "simulator_label": "robot_object",
+      "active": true,
+      "prohibited": true,
+      "normal_y": -1.0,
+      "point_below_center_m": 0.24999921023845673,
+      "other_body": 45
+    },
+    {
+      "item": 7,
+      "target_robot": 0,
+      "scene": "102816066",
+      "t_s": 0.016000000000000014,
+      "hud_visual_label": "no_active_contact",
+      "rationale": "The reviewer saw a clear path in front of Robot 0, with an object to its left.",
+      "other_camera_notes": {},
+      "simulator_label": "support",
+      "active": true,
+      "prohibited": false,
+      "normal_y": 1.0,
+      "point_below_center_m": 0.24999862909317017,
+      "other_body": 0
+    }
+  ]
+}

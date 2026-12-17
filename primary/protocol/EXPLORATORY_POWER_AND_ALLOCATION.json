@@ -1,0 +1,17 @@
+{
+  "designation": "EXPLORATORY",
+  "reason": "User closed additional comparative pilot; no complete paired pilot estimate supports numerical power",
+  "powered_confirmatory_claim": false,
+  "allocated_scenes": 20,
+  "E03_natural_ids": 100,
+  "E03_challenge_ids": 20,
+  "E04_snapshot_states": 20,
+  "execution_counts": {
+    "E03": 1320,
+    "E04": 1480,
+    "E05": 1420
+  },
+  "margin": 0.02,
+  "margin_scope": "Retained proposed simulation-task tolerance, no external clinical or physical-injury meaning",
+  "prospective_rule": "No outcome-based sample expansion, replacement, comparator selection or threshold search"
+}

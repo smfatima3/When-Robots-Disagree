@@ -1,0 +1,17 @@
+{
+  "updated_utc": "2026-11-17T11:14:10.798897+00:00",
+  "package": "PAPER_WRITING_EVIDENCE_PACKAGE",
+  "E01": "COMPLETE_DIAGNOSTIC_INCONCLUSIVE",
+  "E02": "COMPLETE_1500_ROLLOUTS_15_CHECKPOINTS",
+  "E03": "1320/1320_COMPLETE",
+  "E04": "1480/1480_COMPLETE",
+  "E05": "1420/1420_COMPLETE",
+  "E06": "DEFERRED_TO_SUPPLEMENTARY_INCOMPLETE",
+  "E07_statistics": "COMPLETE",
+  "E07_reproduction": "419/419_EXECUTED_COMPARISON_COMPLETE",
+  "E07_visual_review": "INCOMPLETE: 178 clips generated; full-clip AI review did not finish loading and was stopped to deliver requested package promptly. No completed full-clip reviews claimed.",
+  "E07_causal_adjudication": "INCOMPLETE: all 828 P contact rows and all 29 P successes indexed (855 unique rows); diagnostic tags available, causal UNKNOWN retained.",
+  "E07_overall": "PARTIAL_NOT_SCIENTIFICALLY_CLEARED",
+  "videos_in_package": false,
+  "primary_repair": "Deferred by user; frozen original results unchanged"
+}

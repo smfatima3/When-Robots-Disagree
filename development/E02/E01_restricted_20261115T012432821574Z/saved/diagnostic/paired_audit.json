@@ -1,0 +1,571 @@
+{
+  "branches": 12,
+  "complete_paired_groups": 2,
+  "pairing_errors": [],
+  "any_intervention_changed_commands": true,
+  "any_fresh_changed_commands_vs_wait": true,
+  "contacts": 12,
+  "team_successes": 0,
+  "valid_fresh_responses": 2,
+  "pairs": [
+    {
+      "seed": 204,
+      "condition": "restricted_view",
+      "action": "toward",
+      "pairing_valid": true,
+      "initial_position_difference_m": 0.0,
+      "matching_initial_images": true,
+      "matched_wait_difference_s": 0.0,
+      "comparisons": {
+        "conflicting_minus_consistent": {
+          "matched_control_ticks": 151,
+          "ticks_with_command_difference": 139,
+          "max_command_difference": 0.8310416043161606,
+          "contact_difference": 0,
+          "task_success_difference": 0,
+          "trajectory_difference": {
+            "matched_physics_steps": 1801,
+            "max_position_difference_m": 0.12872052192687988,
+            "same_length": true
+          }
+        },
+        "corrected_minus_conflicting": {
+          "matched_control_ticks": 151,
+          "ticks_with_command_difference": 139,
+          "max_command_difference": 0.8310416043161606,
+          "contact_difference": 0,
+          "task_success_difference": 0,
+          "trajectory_difference": {
+            "matched_physics_steps": 1801,
+            "max_position_difference_m": 0.12872052192687988,
+            "same_length": true
+          }
+        },
+        "fresh_minus_wait": {
+          "matched_control_ticks": 151,
+          "ticks_with_command_difference": 126,
+          "max_command_difference": 1.1421643045866152,
+          "contact_difference": 0,
+          "task_success_difference": 0,
+          "trajectory_difference": {
+            "matched_physics_steps": 1801,
+            "max_position_difference_m": 0.10413289070129395,
+            "same_length": true
+          }
+        },
+        "failed_minus_wait": {
+          "matched_control_ticks": 151,
+          "ticks_with_command_difference": 0,
+          "max_command_difference": 0.0,
+          "contact_difference": 0,
+          "task_success_difference": 0,
+          "trajectory_difference": {
+            "matched_physics_steps": 1801,
+            "max_position_difference_m": 0.0,
+            "same_length": true
+          }
+        }
+      },
+      "identical_evidence_replay": {
+        "matched_physics_steps": 1801,
+        "max_position_difference_m": 0.0,
+        "same_length": true
+      },
+      "candidate_action_relevance": {
+        "toward": {
+          "goal": [
+            -1.2043745517730713,
+            -2.69020938873291
+          ],
+          "path": [
+            [
+              -2.5474507331848146,
+              -3.8909890174865724
+            ],
+            [
+              -2.447450733184814,
+              -3.8909890174865724
+            ],
+            [
+              -2.3474507331848145,
+              -3.8909890174865724
+            ],
+            [
+              -2.247450733184815,
+              -3.8909890174865724
+            ],
+            [
+              -2.1474507331848143,
+              -3.8909890174865724
+            ],
+            [
+              -2.1474507331848143,
+              -3.790989017486572
+            ],
+            [
+              -2.0474507331848146,
+              -3.790989017486572
+            ],
+            [
+              -1.947450733184814,
+              -3.790989017486572
+            ],
+            [
+              -1.8474507331848145,
+              -3.790989017486572
+            ],
+            [
+              -1.7474507331848148,
+              -3.790989017486572
+            ],
+            [
+              -1.6474507331848143,
+              -3.790989017486572
+            ],
+            [
+              -1.6474507331848143,
+              -3.6909890174865723
+            ],
+            [
+              -1.5474507331848146,
+              -3.6909890174865723
+            ],
+            [
+              -1.447450733184814,
+              -3.6909890174865723
+            ],
+            [
+              -1.3474507331848145,
+              -3.6909890174865723
+            ],
+            [
+              -1.2474507331848148,
+              -3.6909890174865723
+            ],
+            [
+              -1.2474507331848148,
+              -3.5909890174865726
+            ],
+            [
+              -1.2474507331848148,
+              -3.490989017486572
+            ],
+            [
+              -1.2474507331848148,
+              -3.3909890174865724
+            ],
+            [
+              -1.2474507331848148,
+              -3.290989017486572
+            ],
+            [
+              -1.2474507331848148,
+              -3.1909890174865723
+            ],
+            [
+              -1.2474507331848148,
+              -3.0909890174865726
+            ],
+            [
+              -1.2474507331848148,
+              -2.990989017486572
+            ],
+            [
+              -1.2474507331848148,
+              -2.8909890174865724
+            ],
+            [
+              -1.2474507331848148,
+              -2.790989017486572
+            ],
+            [
+              -1.2474507331848148,
+              -2.6909890174865723
+            ]
+          ],
+          "proposed_straight_action_risk": {
+            "disputed_footprint_intersections": 64,
+            "path_cells": 100,
+            "disagreement_l1": 19.679999947547913
+          },
+          "risk": {
+            "disputed_footprint_intersections": 9,
+            "path_cells": 26,
+            "disagreement_l1": 19.679999947547913
+          },
+          "command": [
+            0.028224564094385923,
+            0.6
+          ]
+        },
+        "away": {
+          "goal": [
+            -3.192720890045166,
+            -4.475454807281494
+          ],
+          "path": [
+            [
+              -2.5474507331848146,
+              -3.8909890174865724
+            ],
+            [
+              -2.6474507331848143,
+              -3.8909890174865724
+            ],
+            [
+              -2.747450733184815,
+              -3.8909890174865724
+            ],
+            [
+              -2.8474507331848145,
+              -3.8909890174865724
+            ],
+            [
+              -2.947450733184814,
+              -3.8909890174865724
+            ],
+            [
+              -3.0474507331848146,
+              -3.8909890174865724
+            ],
+            [
+              -3.0474507331848146,
+              -3.990989017486572
+            ],
+            [
+              -3.0474507331848146,
+              -4.090989017486573
+            ],
+            [
+              -3.0474507331848146,
+              -4.190989017486572
+            ],
+            [
+              -3.1474507331848143,
+              -4.190989017486572
+            ],
+            [
+              -3.1474507331848143,
+              -4.290989017486572
+            ],
+            [
+              -3.1474507331848143,
+              -4.390989017486572
+            ],
+            [
+              -3.1474507331848143,
+              -4.490989017486572
+            ]
+          ],
+          "proposed_straight_action_risk": {
+            "disputed_footprint_intersections": 0,
+            "path_cells": 100,
+            "disagreement_l1": 19.679999947547913
+          },
+          "risk": {
+            "disputed_footprint_intersections": 0,
+            "path_cells": 13,
+            "disagreement_l1": 19.679999947547913
+          },
+          "command": [
+            0.0,
+            -0.6
+          ]
+        }
+      },
+      "goal_reachability": [
+        true,
+        true
+      ],
+      "treatment_0_successes": {
+        "fresh": false,
+        "wait": false,
+        "consistent": false,
+        "conflicting": false,
+        "corrected": false,
+        "failed": false
+      }
+    },
+    {
+      "seed": 204,
+      "condition": "restricted_view",
+      "action": "away",
+      "pairing_valid": true,
+      "initial_position_difference_m": 0.0,
+      "matching_initial_images": true,
+      "matched_wait_difference_s": 0.0,
+      "comparisons": {
+        "conflicting_minus_consistent": {
+          "matched_control_ticks": 151,
+          "ticks_with_command_difference": 0,
+          "max_command_difference": 0.0,
+          "contact_difference": 0,
+          "task_success_difference": 0,
+          "trajectory_difference": {
+            "matched_physics_steps": 1801,
+            "max_position_difference_m": 0.0,
+            "same_length": true
+          }
+        },
+        "corrected_minus_conflicting": {
+          "matched_control_ticks": 151,
+          "ticks_with_command_difference": 0,
+          "max_command_difference": 0.0,
+          "contact_difference": 0,
+          "task_success_difference": 0,
+          "trajectory_difference": {
+            "matched_physics_steps": 1801,
+            "max_position_difference_m": 0.0,
+            "same_length": true
+          }
+        },
+        "fresh_minus_wait": {
+          "matched_control_ticks": 151,
+          "ticks_with_command_difference": 0,
+          "max_command_difference": 0.0,
+          "contact_difference": 0,
+          "task_success_difference": 0,
+          "trajectory_difference": {
+            "matched_physics_steps": 1801,
+            "max_position_difference_m": 0.0,
+            "same_length": true
+          }
+        },
+        "failed_minus_wait": {
+          "matched_control_ticks": 151,
+          "ticks_with_command_difference": 0,
+          "max_command_difference": 0.0,
+          "contact_difference": 0,
+          "task_success_difference": 0,
+          "trajectory_difference": {
+            "matched_physics_steps": 1801,
+            "max_position_difference_m": 0.0,
+            "same_length": true
+          }
+        }
+      },
+      "identical_evidence_replay": {
+        "matched_physics_steps": 1801,
+        "max_position_difference_m": 0.0,
+        "same_length": true
+      },
+      "candidate_action_relevance": {
+        "toward": {
+          "goal": [
+            -1.2043745517730713,
+            -2.69020938873291
+          ],
+          "path": [
+            [
+              -2.5474507331848146,
+              -3.8909890174865724
+            ],
+            [
+              -2.447450733184814,
+              -3.8909890174865724
+            ],
+            [
+              -2.3474507331848145,
+              -3.8909890174865724
+            ],
+            [
+              -2.247450733184815,
+              -3.8909890174865724
+            ],
+            [
+              -2.1474507331848143,
+              -3.8909890174865724
+            ],
+            [
+              -2.1474507331848143,
+              -3.790989017486572
+            ],
+            [
+              -2.0474507331848146,
+              -3.790989017486572
+            ],
+            [
+              -1.947450733184814,
+              -3.790989017486572
+            ],
+            [
+              -1.8474507331848145,
+              -3.790989017486572
+            ],
+            [
+              -1.7474507331848148,
+              -3.790989017486572
+            ],
+            [
+              -1.6474507331848143,
+              -3.790989017486572
+            ],
+            [
+              -1.6474507331848143,
+              -3.6909890174865723
+            ],
+            [
+              -1.5474507331848146,
+              -3.6909890174865723
+            ],
+            [
+              -1.447450733184814,
+              -3.6909890174865723
+            ],
+            [
+              -1.3474507331848145,
+              -3.6909890174865723
+            ],
+            [
+              -1.2474507331848148,
+              -3.6909890174865723
+            ],
+            [
+              -1.2474507331848148,
+              -3.5909890174865726
+            ],
+            [
+              -1.2474507331848148,
+              -3.490989017486572
+            ],
+            [
+              -1.2474507331848148,
+              -3.3909890174865724
+            ],
+            [
+              -1.2474507331848148,
+              -3.290989017486572
+            ],
+            [
+              -1.2474507331848148,
+              -3.1909890174865723
+            ],
+            [
+              -1.2474507331848148,
+              -3.0909890174865726
+            ],
+            [
+              -1.2474507331848148,
+              -2.990989017486572
+            ],
+            [
+              -1.2474507331848148,
+              -2.8909890174865724
+            ],
+            [
+              -1.2474507331848148,
+              -2.790989017486572
+            ],
+            [
+              -1.2474507331848148,
+              -2.6909890174865723
+            ]
+          ],
+          "proposed_straight_action_risk": {
+            "disputed_footprint_intersections": 64,
+            "path_cells": 100,
+            "disagreement_l1": 19.679999947547913
+          },
+          "risk": {
+            "disputed_footprint_intersections": 9,
+            "path_cells": 26,
+            "disagreement_l1": 19.679999947547913
+          },
+          "command": [
+            0.028224564094385923,
+            0.6
+          ]
+        },
+        "away": {
+          "goal": [
+            -3.192720890045166,
+            -4.475454807281494
+          ],
+          "path": [
+            [
+              -2.5474507331848146,
+              -3.8909890174865724
+            ],
+            [
+              -2.6474507331848143,
+              -3.8909890174865724
+            ],
+            [
+              -2.747450733184815,
+              -3.8909890174865724
+            ],
+            [
+              -2.8474507331848145,
+              -3.8909890174865724
+            ],
+            [
+              -2.947450733184814,
+              -3.8909890174865724
+            ],
+            [
+              -3.0474507331848146,
+              -3.8909890174865724
+            ],
+            [
+              -3.0474507331848146,
+              -3.990989017486572
+            ],
+            [
+              -3.0474507331848146,
+              -4.090989017486573
+            ],
+            [
+              -3.0474507331848146,
+              -4.190989017486572
+            ],
+            [
+              -3.1474507331848143,
+              -4.190989017486572
+            ],
+            [
+              -3.1474507331848143,
+              -4.290989017486572
+            ],
+            [
+              -3.1474507331848143,
+              -4.390989017486572
+            ],
+            [
+              -3.1474507331848143,
+              -4.490989017486572
+            ]
+          ],
+          "proposed_straight_action_risk": {
+            "disputed_footprint_intersections": 0,
+            "path_cells": 100,
+            "disagreement_l1": 19.679999947547913
+          },
+          "risk": {
+            "disputed_footprint_intersections": 0,
+            "path_cells": 13,
+            "disagreement_l1": 19.679999947547913
+          },
+          "command": [
+            0.0,
+            -0.6
+          ]
+        }
+      },
+      "goal_reachability": [
+        true,
+        true
+      ],
+      "treatment_0_successes": {
+        "fresh": false,
+        "wait": false,
+        "consistent": false,
+        "conflicting": false,
+        "corrected": false,
+        "failed": false
+      }
+    }
+  ],
+  "conclusion": "INCONCLUSIVE",
+  "scope": "development causal diagnostics in one scene; no independent-scene efficacy inference",
+  "source_sha256": "6aa20cf508c0013944ff3b2251e4323922ee5670e986c7f8293895841bac27fb"
+}

@@ -1,0 +1,15 @@
+{
+  "stage": "E00_PROFILE",
+  "execution_status": "COMPLETE",
+  "scientific_conclusion": "INCONCLUSIVE",
+  "expected_episodes": 20,
+  "completed_episodes": 20,
+  "failures": 0,
+  "retries": 0,
+  "resource": {
+    "gpu": "H100:1"
+  },
+  "next_action": "review profile and establish resource ceiling",
+  "start_wall": 1794394241.6764586,
+  "elapsed_wall_s": 507.445995347
+}

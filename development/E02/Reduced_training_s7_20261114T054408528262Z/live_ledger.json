@@ -1,0 +1,13 @@
+{
+  "stage": "E02",
+  "phase": "full_query_training_resume_reduced",
+  "execution_status": "RUNNING",
+  "scientific_conclusion": "INCONCLUSIVE",
+  "expected_episodes": 105,
+  "completed_episodes": 102,
+  "failures": [],
+  "config_hash": "171b19dbca8fdd33745c066e77e2302f2668d11fe4abd126b32e2f5464a5694d",
+  "next_action": "102344403_6004_fresh",
+  "source_implementation_sha256": "df0f66c5802c2e11a39dfb6e2c4dd93fd2255b2f2573d3f95823ae63e28b0c2f",
+  "elapsed_wall_s": 3001.398902668
+}

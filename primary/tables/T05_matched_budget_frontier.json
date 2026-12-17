@@ -1,0 +1,58 @@
+[
+  {
+    "budget_per_10s": 0,
+    "rollouts": 60,
+    "scenes": 20,
+    "reference": "E04 frozen allocation",
+    "contact": 0.6166666666666667,
+    "success": 0.05,
+    "collision_free_success": 0.05,
+    "queries": 0.0,
+    "bytes_sent": 1310689.45,
+    "duration_s": 29.121599999998654,
+    "wait_fraction": 0.7418374852750339,
+    "acquisition_contact": 0.0
+  },
+  {
+    "budget_per_10s": 1,
+    "rollouts": 60,
+    "scenes": 20,
+    "reference": "E04 frozen allocation",
+    "contact": 0.6166666666666667,
+    "success": 0.05,
+    "collision_free_success": 0.05,
+    "queries": 0.6666666666666666,
+    "bytes_sent": 1354573.9,
+    "duration_s": 29.084933333331993,
+    "wait_fraction": 0.7331862996378934,
+    "acquisition_contact": 0.31666666666666665
+  },
+  {
+    "budget_per_10s": 2,
+    "rollouts": 60,
+    "scenes": 20,
+    "reference": "Identical E03 episode/seed subset",
+    "contact": 0.5833333333333334,
+    "success": 0.03333333333333333,
+    "collision_free_success": 0.03333333333333333,
+    "queries": 1.1,
+    "bytes_sent": 1356071.1833333333,
+    "duration_s": 29.646266666665284,
+    "wait_fraction": 0.8409254604428191,
+    "acquisition_contact": 0.38333333333333336
+  },
+  {
+    "budget_per_10s": 4,
+    "rollouts": 60,
+    "scenes": 20,
+    "reference": "E04 frozen allocation",
+    "contact": 0.5833333333333334,
+    "success": 0.03333333333333333,
+    "collision_free_success": 0.03333333333333333,
+    "queries": 1.0833333333333333,
+    "bytes_sent": 1373110.5,
+    "duration_s": 29.63573333333195,
+    "wait_fraction": 0.830600378918519,
+    "acquisition_contact": 0.35
+  }
+]

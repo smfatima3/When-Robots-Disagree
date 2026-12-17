@@ -1,0 +1,407 @@
+{
+  "selection": "first 20 lexicographic schema-valid calibration fresh responses; no contact/task outcome selection",
+  "responses": [
+    {
+      "source": "/evidence/E02_JOBS/Full_query_training_s0_20261114T012156237855Z/shard_0/102344439_9024_fresh/query.json",
+      "sha256": "93337bba7aa0b45743c3ac994a2ddff1ac5d62f873ef225606ccf9ac2e762985",
+      "response": {
+        "raw": "```json\n{\n  \"objects\": [\n    {\n      \"label\": \"floor lamp\",\n      \"bbox_xyxy\": [239, 71, 348, 419]\n    },\n    {\n      \"label\": \"sofa\",\n      \"bbox_xyxy\": [188, 232, 365, 385]\n    }\n  ]\n}\n```",
+        "valid_boxes": [
+          {
+            "label": "floor lamp",
+            "bbox_xyxy": [
+              136.57142857142858,
+              40.57142857142857,
+              198.85714285714286,
+              239.42857142857142
+            ],
+            "processed_bbox_xyxy": [
+              239,
+              71,
+              348,
+              419
+            ]
+          },
+          {
+            "label": "sofa",
+            "bbox_xyxy": [
+              107.42857142857143,
+              132.57142857142858,
+              208.57142857142858,
+              220.0
+            ],
+            "processed_bbox_xyxy": [
+              188,
+              232,
+              365,
+              385
+            ]
+          }
+        ],
+        "validation_error": null,
+        "inference_wall_s": 1.1372905730000298,
+        "capture_time_s": 4.200000000000003,
+        "image_sha256": "98098d9a0a893a3d87e1b0d6315814ff8840213a538d186c5851c07ffdbdd43c",
+        "prompt": "Return only JSON with a list named objects. For each visible navigation obstacle give label and bbox_xyxy in image pixels, width 560 and height 420. Only report visible objects.",
+        "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+        "response_status": "parsed_uncalibrated",
+        "fallback": "continue_common_depth_controller",
+        "grounding_not_calibrated": true,
+        "preprocessing": {
+          "original_wh": [
+            320,
+            240
+          ],
+          "processed_wh": [
+            560,
+            420
+          ],
+          "do_resize": false,
+          "image_grid_thw": [
+            1,
+            30,
+            40
+          ],
+          "processed_rgb_sha256": "c87b681a6f77d8c3bda93b4075ae4693a626633286abce19753d3fa9593e1cab",
+          "coordinate_rule": "absolute_processed_pixels_rescaled_to_original"
+        }
+      }
+    },
+    {
+      "source": "/evidence/E02_JOBS/Full_query_training_s0_20261114T012156237855Z/shard_0/102344469_9014_fresh/query.json",
+      "sha256": "ea03fddb46b9c4682dcc39d5a32747a30a8eddf11f64571de2c544bdf5d83980",
+      "response": {
+        "raw": "```json\n{\n  \"objects\": [\n    {\n      \"label\": \"bookshelf\",\n      \"bbox_xyxy\": [0, 0, 147, 419]\n    },\n    {\n      \"label\": \"balustrade\",\n      \"bbox_xyxy\": [338, 202, 560, 351]\n    }\n  ]\n}\n```",
+        "valid_boxes": [
+          {
+            "label": "bookshelf",
+            "bbox_xyxy": [
+              0.0,
+              0.0,
+              84.0,
+              239.42857142857142
+            ],
+            "processed_bbox_xyxy": [
+              0,
+              0,
+              147,
+              419
+            ]
+          },
+          {
+            "label": "balustrade",
+            "bbox_xyxy": [
+              193.14285714285714,
+              115.42857142857143,
+              320.0,
+              200.57142857142858
+            ],
+            "processed_bbox_xyxy": [
+              338,
+              202,
+              560,
+              351
+            ]
+          }
+        ],
+        "validation_error": null,
+        "inference_wall_s": 1.0473248170000033,
+        "capture_time_s": 4.200000000000003,
+        "image_sha256": "30fd989b522e33ddb4f80c5403b3fbe3c29276f17768915a0abdb8e53ceb67af",
+        "prompt": "Return only JSON with a list named objects. For each visible navigation obstacle give label and bbox_xyxy in image pixels, width 560 and height 420. Only report visible objects.",
+        "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+        "response_status": "parsed_uncalibrated",
+        "fallback": "continue_common_depth_controller",
+        "grounding_not_calibrated": true,
+        "preprocessing": {
+          "original_wh": [
+            320,
+            240
+          ],
+          "processed_wh": [
+            560,
+            420
+          ],
+          "do_resize": false,
+          "image_grid_thw": [
+            1,
+            30,
+            40
+          ],
+          "processed_rgb_sha256": "048b9a1f37907d50ba36572856ce7b87a876259ce05804bddae4623c7c260446",
+          "coordinate_rule": "absolute_processed_pixels_rescaled_to_original"
+        }
+      }
+    },
+    {
+      "source": "/evidence/E02_JOBS/Full_query_training_s1_20261114T012156967923Z/shard_1/102344439_9001_fresh/query.json",
+      "sha256": "44d1abc4448c9d247ceffd549fb6e54166e27401a2d4e8173594cf20a845ee6f",
+      "response": {
+        "raw": "```json\n{\n  \"objects\": [\n    {\n      \"label\": \"navigation obstacle\",\n      \"bbox_xyxy\": [327, 354, 491, 420]\n    }\n  ]\n}\n```",
+        "valid_boxes": [
+          {
+            "label": "navigation obstacle",
+            "bbox_xyxy": [
+              186.85714285714286,
+              202.28571428571428,
+              280.57142857142856,
+              240.0
+            ],
+            "processed_bbox_xyxy": [
+              327,
+              354,
+              491,
+              420
+            ]
+          }
+        ],
+        "validation_error": null,
+        "inference_wall_s": 3.106826564000002,
+        "capture_time_s": 4.216000000000003,
+        "image_sha256": "a08bc286b42e6c68f0e6493e514fdd832cc9c987412d5247b41913de72190256",
+        "prompt": "Return only JSON with a list named objects. For each visible navigation obstacle give label and bbox_xyxy in image pixels, width 560 and height 420. Only report visible objects.",
+        "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+        "response_status": "parsed_uncalibrated",
+        "fallback": "continue_common_depth_controller",
+        "grounding_not_calibrated": true,
+        "preprocessing": {
+          "original_wh": [
+            320,
+            240
+          ],
+          "processed_wh": [
+            560,
+            420
+          ],
+          "do_resize": false,
+          "image_grid_thw": [
+            1,
+            30,
+            40
+          ],
+          "processed_rgb_sha256": "4f2826d462fad796c9ba8e94bd41f540f44fa9cc61969850a36b234d4fa0c7fd",
+          "coordinate_rule": "absolute_processed_pixels_rescaled_to_original"
+        }
+      }
+    },
+    {
+      "source": "/evidence/E02_JOBS/Full_query_training_s1_20261114T012156967923Z/shard_1/102344457_9016_fresh/query.json",
+      "sha256": "42d1d18131adabf76c9a6011a4c0b33b01c136e8e02636a099f13ccebfe59dc9",
+      "response": {
+        "raw": "```json\n{\n  \"objects\": [\n    {\n      \"label\": \"chair\",\n      \"bbox_xyxy\": [173, 252, 331, 419]\n    },\n    {\n      \"label\": \"chair\",\n      \"bbox_xyxy\": [0, 282, 211, 419]\n    }\n  ]\n}\n```",
+        "valid_boxes": [
+          {
+            "label": "chair",
+            "bbox_xyxy": [
+              98.85714285714286,
+              144.0,
+              189.14285714285714,
+              239.42857142857142
+            ],
+            "processed_bbox_xyxy": [
+              173,
+              252,
+              331,
+              419
+            ]
+          },
+          {
+            "label": "chair",
+            "bbox_xyxy": [
+              0.0,
+              161.14285714285714,
+              120.57142857142857,
+              239.42857142857142
+            ],
+            "processed_bbox_xyxy": [
+              0,
+              282,
+              211,
+              419
+            ]
+          }
+        ],
+        "validation_error": null,
+        "inference_wall_s": 1.32360010900004,
+        "capture_time_s": 4.200000000000003,
+        "image_sha256": "e8196d427f2ae2434cb02bd3e792dbb223adf071675dd8ceb1adae2481c7b929",
+        "prompt": "Return only JSON with a list named objects. For each visible navigation obstacle give label and bbox_xyxy in image pixels, width 560 and height 420. Only report visible objects.",
+        "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+        "response_status": "parsed_uncalibrated",
+        "fallback": "continue_common_depth_controller",
+        "grounding_not_calibrated": true,
+        "preprocessing": {
+          "original_wh": [
+            320,
+            240
+          ],
+          "processed_wh": [
+            560,
+            420
+          ],
+          "do_resize": false,
+          "image_grid_thw": [
+            1,
+            30,
+            40
+          ],
+          "processed_rgb_sha256": "fb5eb250164f5456461173b3d961251208893eace24af6595b0243203b6bc97f",
+          "coordinate_rule": "absolute_processed_pixels_rescaled_to_original"
+        }
+      }
+    },
+    {
+      "source": "/evidence/E02_JOBS/Full_query_training_s1_20261114T012156967923Z/shard_1/102344457_9024_fresh/query.json",
+      "sha256": "b40fc54d8ab21651142df11afcb101ede22e1c5903ce75a79c5317a1db1443a1",
+      "response": {
+        "raw": "```json\n{\n  \"objects\": [\n    {\n      \"label\": \"navigation obstacle\",\n      \"bbox_xyxy\": [189, 113, 457, 415]\n    }\n  ]\n}\n```",
+        "valid_boxes": [
+          {
+            "label": "navigation obstacle",
+            "bbox_xyxy": [
+              108.0,
+              64.57142857142857,
+              261.14285714285717,
+              237.14285714285714
+            ],
+            "processed_bbox_xyxy": [
+              189,
+              113,
+              457,
+              415
+            ]
+          }
+        ],
+        "validation_error": null,
+        "inference_wall_s": 0.8050986920000014,
+        "capture_time_s": 4.232000000000003,
+        "image_sha256": "58a5160374b61557bcf8ad06b5906954c387cc0a2c60831a1937f4285129c7c5",
+        "prompt": "Return only JSON with a list named objects. For each visible navigation obstacle give label and bbox_xyxy in image pixels, width 560 and height 420. Only report visible objects.",
+        "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+        "response_status": "parsed_uncalibrated",
+        "fallback": "continue_common_depth_controller",
+        "grounding_not_calibrated": true,
+        "preprocessing": {
+          "original_wh": [
+            320,
+            240
+          ],
+          "processed_wh": [
+            560,
+            420
+          ],
+          "do_resize": false,
+          "image_grid_thw": [
+            1,
+            30,
+            40
+          ],
+          "processed_rgb_sha256": "589c3e0f7e3d749d40c2f7760109fc33f6ba272758b790c2507e09e0fe2f5769",
+          "coordinate_rule": "absolute_processed_pixels_rescaled_to_original"
+        }
+      }
+    },
+    {
+      "source": "/evidence/E02_JOBS/Full_query_training_s6_20261114T012156860986Z/shard_6/102344439_9014_fresh/query.json",
+      "sha256": "63d4e35279aff8ccd256c4d148d18d3b8bf096adcddd8933f9b7991c854e43b8",
+      "response": {
+        "raw": "```json\n{\n  \"objects\": [\n    {\n      \"label\": \"navigation obstacle\",\n      \"bbox_xyxy\": [118, 279, 183, 374],\n      \"width\": 560,\n      \"height\": 420\n    }\n  ]\n}\n```",
+        "valid_boxes": [
+          {
+            "label": "navigation obstacle",
+            "bbox_xyxy": [
+              67.42857142857143,
+              159.42857142857142,
+              104.57142857142857,
+              213.71428571428572
+            ],
+            "processed_bbox_xyxy": [
+              118,
+              279,
+              183,
+              374
+            ]
+          }
+        ],
+        "validation_error": null,
+        "inference_wall_s": 4.582906569999992,
+        "capture_time_s": 4.216000000000003,
+        "image_sha256": "55f7f3f8fa37e7816860d0b5e86443726520571d05d70b48cca56bc312048b6d",
+        "prompt": "Return only JSON with a list named objects. For each visible navigation obstacle give label and bbox_xyxy in image pixels, width 560 and height 420. Only report visible objects.",
+        "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+        "response_status": "parsed_uncalibrated",
+        "fallback": "continue_common_depth_controller",
+        "grounding_not_calibrated": true,
+        "preprocessing": {
+          "original_wh": [
+            320,
+            240
+          ],
+          "processed_wh": [
+            560,
+            420
+          ],
+          "do_resize": false,
+          "image_grid_thw": [
+            1,
+            30,
+            40
+          ],
+          "processed_rgb_sha256": "7a17559602df9e7893364ade1d9f9e7276deca36dbf1ed26c46631bc9c9c1422",
+          "coordinate_rule": "absolute_processed_pixels_rescaled_to_original"
+        }
+      }
+    },
+    {
+      "source": "/evidence/E02_JOBS/Full_query_training_s7_20261114T012156270678Z/shard_7/102344457_9014_fresh/query.json",
+      "sha256": "aa0ff5bd72e0e9e41364dafb7238719c0c8993c6aea7676b66fcf278f9905bc9",
+      "response": {
+        "raw": "```json\n{\n  \"objects\": [\n    {\n      \"label\": \"door\",\n      \"bbox_xyxy\": [48, 173, 92, 278]\n    }\n  ]\n}\n```",
+        "valid_boxes": [
+          {
+            "label": "door",
+            "bbox_xyxy": [
+              27.428571428571427,
+              98.85714285714286,
+              52.57142857142857,
+              158.85714285714286
+            ],
+            "processed_bbox_xyxy": [
+              48,
+              173,
+              92,
+              278
+            ]
+          }
+        ],
+        "validation_error": null,
+        "inference_wall_s": 0.6812275999999997,
+        "capture_time_s": 4.200000000000003,
+        "image_sha256": "2779a36d215d456b6bb4e33faed7da21957ace8454fb00e4a356f43b589c6170",
+        "prompt": "Return only JSON with a list named objects. For each visible navigation obstacle give label and bbox_xyxy in image pixels, width 560 and height 420. Only report visible objects.",
+        "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+        "response_status": "parsed_uncalibrated",
+        "fallback": "continue_common_depth_controller",
+        "grounding_not_calibrated": true,
+        "preprocessing": {
+          "original_wh": [
+            320,
+            240
+          ],
+          "processed_wh": [
+            560,
+            420
+          ],
+          "do_resize": false,
+          "image_grid_thw": [
+            1,
+            30,
+            40
+          ],
+          "processed_rgb_sha256": "ce71753ec55a6cd5f4dfd498dcf8abf2c219c86feaea2eee4998399744c8fade",
+          "coordinate_rule": "absolute_processed_pixels_rescaled_to_original"
+        }
+      }
+    }
+  ]
+}

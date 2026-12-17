@@ -1,0 +1,28 @@
+{
+  "created_utc": "2026-11-15T11:55:48.772991+00:00",
+  "status": "POST_TEST_EXECUTION_REPAIR_EXPLORATORY",
+  "authorization": "User provided existing SageMaker notebook and authorized remaining primary experiments; no additional comparative pilots or training",
+  "original_source_archive_sha256": "cfbe6bdbb3d13bd5df379d892358ede13ec91bc4bef0955b84e73c9af70360e8",
+  "original_freeze_sha256": "d0718a286b651d4e5bfbce4cf9e336f6c87bb5f843327bbf1ce85cf7f06e9b7a",
+  "hardware": {
+    "account": "[account]",
+    "region": "us-east-1",
+    "notebook": "safebelief-instance",
+    "instance": "ml.g6.24xlarge",
+    "gpus": "4 x NVIDIA L4 23034 MiB",
+    "vcpus": 96,
+    "maximum_gpu_workers": 4
+  },
+  "reason": "Credits ended on Modal. Initial-state audit found substantial RGB and some depth corruption in three earlier E03 blocks despite identical physical initial states. Corruption appeared after earlier episodes in the same Habitat process; exact native cause remains unproven.",
+  "repair": "Use a fresh Habitat process for each study episode and each mechanism branch. Retain warmed Qwen/policy workers per job, frozen physical episode functions, controller, model weights, prompts, timing rules and all manifests.",
+  "evidence": {
+    "pixel_audit_sha256": "05b2f425daa6ee789cf5a0771eec25fed2b418920357c1f8e8d6138bde7dae57",
+    "physical_initial_states_sha256": "b16cae88ecdbdeeb219511d0066c1e9dc74ed7eeb195c8557470537e56eed048"
+  },
+  "cohort": "Run all 4220 prespecified primary executions on L4 under this repair. Preserve 448 prior saved H100 executions as a separate historical cohort; never substitute their latency-dependent outcomes for L4 counterparts.",
+  "why_repeated_units": "A common hardware/runtime cohort is necessary for latency-dependent E03 comparisons and reused E04/E05 reference conditions. This is a declared post-test cohort repair, not a missing-only retry.",
+  "sample_selection": "Original 4220 units unchanged; no outcome-based episode choice, endpoint change, threshold tuning, model refit or sample-size expansion. 448 historical executions are additional provenance, not independent samples.",
+  "analysis": "Amended L4 cohort analyzed separately using locked scene/seed-aware exploratory analysis; historical H100 rows descriptive only, three mismatched blocks invalid for paired inference.",
+  "validation_gate": "Pinned assets/checkpoints verified; renderer initial frames must agree across GPU workers before main launch; inspect ongoing paired hashes and halt queue on mismatch.",
+  "remaining_scope": "E03, E04, E05, primary E07; E06 deferred; publish to GitHub only after E05 completes"
+}

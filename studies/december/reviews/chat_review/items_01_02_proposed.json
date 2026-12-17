@@ -1,0 +1,31 @@
+{
+  "status": "items 1 and 2 confirmed",
+  "item_1": {
+    "reviewer_object_name": "square box",
+    "reviewer_xyxy_approx": [
+      90,
+      160,
+      140,
+      200
+    ],
+    "suggested_xyxy_approx": [
+      96,
+      156,
+      146,
+      224
+    ],
+    "confirmed_xyxy": [
+      96,
+      156,
+      146,
+      224
+    ],
+    "provenance": "Reviewer identified the object, then explicitly confirmed the refined bounds in chat."
+  },
+  "item_2": {
+    "reviewer_observation": "Robot 0 has the sofa and lamp in front of it. Robot 1 is farther from the sofa and sees a nearby square box.",
+    "contact_class": "robot_object",
+    "reviewer_rationale": "Robot 1 is standing close to a table, and I judge the contact to be robot-object.",
+    "provenance": "Reviewer explicitly selected robot_object after the contact pair, normal, and a candidate class had been discussed in chat. The reviewer corrected the nearby object to a table. The camera view alone does not establish the identity of the contacted body."
+  }
+}

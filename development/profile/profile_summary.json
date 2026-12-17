@@ -1,0 +1,11 @@
+{
+  "episodes": 20,
+  "wall_median_s": 21.31980860799999,
+  "wall_p95_s": 31.36668731020003,
+  "contacts": 13,
+  "successes": 0,
+  "fallbacks": 26,
+  "belief_updates": 65,
+  "pose_error_max_m": 1.023241669982231,
+  "scope": "one-scene development resource profile, not efficacy or generalization evidence"
+}

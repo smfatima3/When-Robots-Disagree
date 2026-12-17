@@ -1,0 +1,449 @@
+{
+  "event": {
+    "contacts": [
+      {
+        "a": 136,
+        "acquisition_contact": false,
+        "active": true,
+        "b": 0,
+        "category": "robot_object",
+        "contact_distance": 0.0036215968430042267,
+        "normal": [
+          -1.7502985429018736e-05,
+          0.7364785671234131,
+          0.676460862159729
+        ],
+        "normal_force": 0.0,
+        "point_on_robot": [
+          -6.4146599769592285,
+          0.010032027959823608,
+          0.05261446535587311
+        ],
+        "prohibited": false,
+        "strict_normal_prohibited": false,
+        "support_surface_probes": []
+      },
+      {
+        "a": 136,
+        "acquisition_contact": false,
+        "active": true,
+        "b": 0,
+        "category": "robot_object",
+        "contact_distance": -0.0007817074656486511,
+        "normal": [
+          -2.5863599148578942e-05,
+          -0.0003855292743537575,
+          0.9999998807907104
+        ],
+        "normal_force": 7.031027227640152,
+        "point_on_robot": [
+          -6.4146528244018555,
+          0.019996479153633118,
+          0.05261829495429993
+        ],
+        "prohibited": true,
+        "strict_normal_prohibited": true,
+        "support_surface_probes": []
+      },
+      {
+        "a": 136,
+        "acquisition_contact": false,
+        "active": true,
+        "b": 0,
+        "category": "robot_object",
+        "contact_distance": -0.0007817150326445699,
+        "normal": [
+          5.172724195290357e-05,
+          -0.0004477639449760318,
+          0.9999999403953552
+        ],
+        "normal_force": 100.76810419559479,
+        "point_on_robot": [
+          -6.4146528244018555,
+          0.019995898008346558,
+          0.05261829495429993
+        ],
+        "prohibited": true,
+        "strict_normal_prohibited": true,
+        "support_surface_probes": []
+      },
+      {
+        "a": 136,
+        "acquisition_contact": false,
+        "active": true,
+        "b": 0,
+        "category": "support",
+        "contact_distance": 6.98861331329681e-05,
+        "normal": [
+          -0.0031726346351206303,
+          0.40332338213920593,
+          0.9150519967079163
+        ],
+        "normal_force": 0.0,
+        "point_on_robot": [
+          -6.41465950012207,
+          0.010032027959823608,
+          0.05261446535587311
+        ],
+        "prohibited": false,
+        "strict_normal_prohibited": true,
+        "support_surface_probes": [
+          {
+            "hit_normal": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "hit_point": [
+              -6.41465950012207,
+              7.450580596923828e-09,
+              0.05261446535587311
+            ],
+            "offset_xz": [
+              0,
+              0
+            ],
+            "support_match": true
+          },
+          {
+            "hit_normal": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "hit_point": [
+              -6.394659519195557,
+              7.450580596923828e-09,
+              0.05261446535587311
+            ],
+            "offset_xz": [
+              0.02,
+              0
+            ],
+            "support_match": true
+          },
+          {
+            "hit_normal": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "hit_point": [
+              -6.434659481048584,
+              7.450580596923828e-09,
+              0.05261446535587311
+            ],
+            "offset_xz": [
+              -0.02,
+              0
+            ],
+            "support_match": true
+          },
+          {
+            "hit_normal": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "hit_point": [
+              -6.41465950012207,
+              7.450580596923828e-09,
+              0.07261446863412857
+            ],
+            "offset_xz": [
+              0,
+              0.02
+            ],
+            "support_match": true
+          },
+          {
+            "hit_normal": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "hit_point": [
+              -6.41465950012207,
+              0.019999999552965164,
+              0.032614465802907944
+            ],
+            "offset_xz": [
+              0,
+              -0.02
+            ],
+            "support_match": true
+          }
+        ]
+      },
+      {
+        "a": 135,
+        "acquisition_contact": false,
+        "active": true,
+        "b": 0,
+        "category": "support",
+        "contact_distance": -2.673893959581619e-06,
+        "normal": [
+          -2.4015585950110108e-05,
+          1.0,
+          -6.003896487527527e-06
+        ],
+        "normal_force": 24.090487509965897,
+        "point_on_robot": [
+          -6.882155418395996,
+          0.00999748706817627,
+          -1.0499520301818848
+        ],
+        "prohibited": false,
+        "strict_normal_prohibited": false,
+        "support_surface_probes": []
+      },
+      {
+        "a": 135,
+        "acquisition_contact": false,
+        "active": true,
+        "b": 0,
+        "category": "support",
+        "contact_distance": 1.7420065034912113e-07,
+        "normal": [
+          2.3939337552292272e-05,
+          1.0,
+          2.9924172849860042e-05
+        ],
+        "normal_force": 45.576270669698715,
+        "point_on_robot": [
+          -6.969018936157227,
+          0.010000154376029968,
+          -1.4805268049240112
+        ],
+        "prohibited": false,
+        "strict_normal_prohibited": false,
+        "support_surface_probes": []
+      },
+      {
+        "a": 135,
+        "acquisition_contact": false,
+        "active": true,
+        "b": 0,
+        "category": "support",
+        "contact_distance": -2.809850229823496e-06,
+        "normal": [
+          -4.771404928760603e-05,
+          1.0,
+          -5.964256160950754e-06
+        ],
+        "normal_force": 20.1198048889637,
+        "point_on_robot": [
+          -6.557775020599365,
+          0.009997189044952393,
+          -1.2839982509613037
+        ],
+        "prohibited": false,
+        "strict_normal_prohibited": false,
+        "support_surface_probes": []
+      },
+      {
+        "a": 135,
+        "acquisition_contact": false,
+        "active": true,
+        "b": 0,
+        "category": "support",
+        "contact_distance": -1.6763806343078613e-06,
+        "normal": [
+          0.0,
+          1.0,
+          5.961460828984855e-06
+        ],
+        "normal_force": 8.195476606488228,
+        "point_on_robot": [
+          -6.65389347076416,
+          0.009998321533203125,
+          -1.4172148704528809
+        ],
+        "prohibited": false,
+        "strict_normal_prohibited": false,
+        "support_surface_probes": []
+      },
+      {
+        "a": 136,
+        "acquisition_contact": false,
+        "active": true,
+        "b": 0,
+        "category": "support",
+        "contact_distance": -0.0003840699791908264,
+        "normal": [
+          -7.438244938384742e-05,
+          1.0,
+          3.4091957786586136e-05
+        ],
+        "normal_force": 0.0,
+        "point_on_robot": [
+          -6.079224109649658,
+          0.009615927934646606,
+          0.5081173181533813
+        ],
+        "prohibited": false,
+        "strict_normal_prohibited": false,
+        "support_surface_probes": []
+      },
+      {
+        "a": 136,
+        "acquisition_contact": false,
+        "active": true,
+        "b": 0,
+        "category": "support",
+        "contact_distance": -9.666515325079672e-06,
+        "normal": [
+          -4.7747082135174423e-05,
+          0.9999999403953552,
+          -6.714433311572066e-06
+        ],
+        "normal_force": 0.0,
+        "point_on_robot": [
+          -6.437628269195557,
+          0.009990349411964417,
+          0.20391955971717834
+        ],
+        "prohibited": false,
+        "strict_normal_prohibited": false,
+        "support_surface_probes": []
+      },
+      {
+        "a": 136,
+        "acquisition_contact": false,
+        "active": true,
+        "b": 0,
+        "category": "support",
+        "contact_distance": -0.0002751805877778679,
+        "normal": [
+          2.521011083445046e-05,
+          1.0,
+          -2.3634479475731496e-06
+        ],
+        "normal_force": 59.01268124580383,
+        "point_on_robot": [
+          -6.019190788269043,
+          0.00972476601600647,
+          0.11264805495738983
+        ],
+        "prohibited": false,
+        "strict_normal_prohibited": false,
+        "support_surface_probes": []
+      },
+      {
+        "a": 136,
+        "acquisition_contact": false,
+        "active": true,
+        "b": 0,
+        "category": "support",
+        "contact_distance": -0.0003541726619005203,
+        "normal": [
+          -7.485765672754496e-05,
+          1.0,
+          7.173858466558158e-05
+        ],
+        "normal_force": 0.0,
+        "point_on_robot": [
+          -6.117667198181152,
+          0.009645789861679077,
+          0.5022814273834229
+        ],
+        "prohibited": false,
+        "strict_normal_prohibited": false,
+        "support_surface_probes": []
+      }
+    ],
+    "geometry_metrics": null,
+    "goal_reached": [
+      false,
+      false
+    ],
+    "t": 9.959999999999996,
+    "true_positions": [
+      [
+        -6.836987495422363,
+        0.2599989175796509,
+        -1.3291641473770142
+      ],
+      [
+        -6.24675178527832,
+        0.2599729001522064,
+        0.28030404448509216
+      ]
+    ]
+  },
+  "sample_rule": "first sample of each physical category per episode",
+  "selected_manifold": {
+    "a": 136,
+    "acquisition_contact": false,
+    "active": true,
+    "b": 0,
+    "category": "robot_object",
+    "contact_distance": -0.0007817074656486511,
+    "normal": [
+      -2.5863599148578942e-05,
+      -0.0003855292743537575,
+      0.9999998807907104
+    ],
+    "normal_force": 7.031027227640152,
+    "point_on_robot": [
+      -6.4146528244018555,
+      0.019996479153633118,
+      0.05261829495429993
+    ],
+    "prohibited": true,
+    "strict_normal_prohibited": true,
+    "support_surface_probes": []
+  },
+  "task": {
+    "env_seed": 801101,
+    "geometry_attempts": [
+      {
+        "attempt": 0,
+        "eligible": true
+      }
+    ],
+    "goals": [
+      [
+        -5.259186744689941,
+        -0.08676061034202576
+      ],
+      [
+        -5.139728546142578,
+        -0.09373826533555984
+      ]
+    ],
+    "initial_positions": [
+      [
+        -6.960760593414307,
+        0.25999969244003296,
+        -1.3627163171768188
+      ],
+      [
+        -6.300556659698486,
+        0.2599998414516449,
+        1.3141582012176514
+      ]
+    ],
+    "nominal_anchors": [
+      [
+        -6.939191818237305,
+        0.15372097492218018,
+        -1.3656162023544312
+      ],
+      [
+        -6.321774959564209,
+        0.15372097492218018,
+        1.3208260536193848
+      ]
+    ],
+    "robot_ids": [
+      135,
+      136
+    ],
+    "scene_id": "102344280",
+    "yaws": [
+      -2.221440439841886,
+      -0.6960896533997745
+    ]
+  }
+}

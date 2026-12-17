@@ -1,0 +1,29 @@
+{
+  "records_sha256": "f96fd9ed496a4890f38ba8b86295ba33528c092dfe17aaa65b7558f56cc99c9e",
+  "freeze_sha256": "5bf2cab60760977229acb5d095b9b7a167197d2229d2ed3853af6f04e5ba5d3b",
+  "helpers": {
+    "reproduction_plan.json": "e17d77bcd94206c0f442f232edf5b925e6d0e33c9bf8d86e0c87f4c618aed945",
+    "after_main_resume3.py": "bdb14ec6c123b1f559cb5dca73676a362345ceacde7d3a37dac37ff6f51897de",
+    "after_main_resume5.py": "dfe23e1e8f5e7236379f4962722896dcc61fe33db6e86c87a0117f68b3f7feaa",
+    "audit_primary_records.py": "879f997df1bb1a381e5ac83d1efab95ff4e50979d454cc82ea8597e8031dee44",
+    "after_main_concurrent4.py": "ec41806ecd512066b6230226f949d43a28a7ba97b61b91dec3232c9315f2e5f2",
+    "setup_analysis.py": "92f17abf6a78de34c714852f51038d7fc11f0b578c1a3a45fd6e1308294b91a8",
+    "primary_sensitivity.py": "e9f727d5e5dec4d2b7d0780ce3f83c1aeba0248b4d44040edb16939d18530a3c",
+    "interpreter_amendment.json": "e9de4439286278e6a396b41ea5d0aa09347e8bd10729d6c442fa43106e037f96",
+    "after_main_resume6.py": "fdd0471bc5eec070bcf67cf55cc8c768b9940bf47a11fd07e2ea87e939b28b0a",
+    "REPRODUCTION_SELECTION.json": "70f0472d58b31c61f8694ea1c4e1226fc8c0c0eb878445f8449fe4de73c33101",
+    "after_main.py": "6199c19d16b9530c85e32dd47f42579c76ebde0cc6d3d6c4ba0cde285fbd8b1c"
+  },
+  "artifacts": {
+    "record_audit.json": "20a8626bf28572bd8e617faa2712d67c6a09ac696dd7019badbafd3feec09ba9",
+    "analysis.log": "6ac4f58ad8472c7c4aa2e4fd12742447d525907e5303a3b940f35f09a80c67a1",
+    "frozen/analysis.json": "596f743db907f5fe7a37020c8e7498ee475bc55cbb3b2269a2babc6d8c84c327",
+    "frozen/natural_main.png": "25f2d7cb4ef26cd87c0ebb3f50a56267580bc2a6d600fb4751f853f871c24ae2",
+    "frozen/challenge_main.pdf": "aa26e6838d1f82775e86e9a6cb55910e4f07dfc949ffe023a0028f2855e6469e",
+    "frozen/tables.json": "45a4a8686c5aef7fba22bee882c548a3e7ac9d88f0812e8561f141a3aa0e0a39",
+    "frozen/natural_main.pdf": "95887f7d161687fbaa10cd5d4a99d35701f1ef60ef7befbab3cb3794de4079cb",
+    "frozen/challenge_main.png": "32209583a9f669eaf41287ca0664dbee75ec64c741f1b9ee7f3a56cd9e22eb1e",
+    "frozen/tables.csv": "74835973d6dda15500b6ba38dd500748b71d08c304f11ef6b371eb74cd444983",
+    "sensitivity/sensitivity.json": "0389527b5c977b035b4c349064f5562722416ae9bea0a9ce2c1f9f7b3c03075b"
+  }
+}

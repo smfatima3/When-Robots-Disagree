@@ -1,0 +1,146 @@
+[
+  {
+    "shard": 0,
+    "rows": 97,
+    "last_write_age_s": 26.323928833007812,
+    "ledger": {
+      "stage": "E02",
+      "phase": "full_query_training_resume_reduced",
+      "execution_status": "RUNNING",
+      "scientific_conclusion": "INCONCLUSIVE",
+      "expected_episodes": 106,
+      "completed_episodes": 97,
+      "failures": [],
+      "config_hash": "6a08a9261fd5b8cfabe50893c9e6ad541fe79acc9ace7971c75a27d09faeec7c",
+      "next_action": "102344193_6035_fresh",
+      "source_implementation_sha256": "df0f66c5802c2e11a39dfb6e2c4dd93fd2255b2f2573d3f95823ae63e28b0c2f",
+      "elapsed_wall_s": 2934.9317030380003
+    }
+  },
+  {
+    "shard": 1,
+    "rows": 100,
+    "last_write_age_s": 26.47719979286194,
+    "ledger": {
+      "stage": "E02",
+      "phase": "full_query_training_resume_reduced",
+      "execution_status": "RUNNING",
+      "scientific_conclusion": "INCONCLUSIVE",
+      "expected_episodes": 107,
+      "completed_episodes": 100,
+      "failures": [],
+      "config_hash": "5acd5467e1d53b73cc38bbbca37ffb233dd346e89ebf7c13e0268bd29e31ad1c",
+      "next_action": "102344193_6025_no_query",
+      "source_implementation_sha256": "df0f66c5802c2e11a39dfb6e2c4dd93fd2255b2f2573d3f95823ae63e28b0c2f",
+      "elapsed_wall_s": 2934.725498155
+    }
+  },
+  {
+    "shard": 2,
+    "rows": 98,
+    "last_write_age_s": 27.965245246887207,
+    "ledger": {
+      "stage": "E02",
+      "phase": "full_query_training_resume_reduced",
+      "execution_status": "RUNNING",
+      "scientific_conclusion": "INCONCLUSIVE",
+      "expected_episodes": 104,
+      "completed_episodes": 98,
+      "failures": [],
+      "config_hash": "42c5193a1e3eeb5a0f188167d3ad39e0cc317b12ebc2b085fa2f6a3358800595",
+      "next_action": "102344250_6012_fresh",
+      "source_implementation_sha256": "df0f66c5802c2e11a39dfb6e2c4dd93fd2255b2f2573d3f95823ae63e28b0c2f",
+      "elapsed_wall_s": 2935.2225986519998
+    }
+  },
+  {
+    "shard": 3,
+    "rows": 100,
+    "last_write_age_s": 11.395020484924316,
+    "ledger": {
+      "stage": "E02",
+      "phase": "full_query_training_resume_reduced",
+      "execution_status": "RUNNING",
+      "scientific_conclusion": "INCONCLUSIVE",
+      "expected_episodes": 105,
+      "completed_episodes": 100,
+      "failures": [],
+      "config_hash": "4cb56b8fbaf6aa95cd7f6ba88590f907379446d080dd714999c5ce71acb0c786",
+      "next_action": "102344307_6038_wait",
+      "source_implementation_sha256": "df0f66c5802c2e11a39dfb6e2c4dd93fd2255b2f2573d3f95823ae63e28b0c2f",
+      "elapsed_wall_s": 2950.5736917970003
+    }
+  },
+  {
+    "shard": 4,
+    "rows": 101,
+    "last_write_age_s": 9.02811574935913,
+    "ledger": {
+      "stage": "E02",
+      "phase": "full_query_training_resume_reduced",
+      "execution_status": "RUNNING",
+      "scientific_conclusion": "INCONCLUSIVE",
+      "expected_episodes": 105,
+      "completed_episodes": 101,
+      "failures": [],
+      "config_hash": "980dbcc280f2c0de7c963c999a23df89fa2a07e3c453a46f3e5b925bd4cc563c",
+      "next_action": "102344307_6029_no_query",
+      "source_implementation_sha256": "df0f66c5802c2e11a39dfb6e2c4dd93fd2255b2f2573d3f95823ae63e28b0c2f",
+      "elapsed_wall_s": 2953.360905427
+    }
+  },
+  {
+    "shard": 5,
+    "rows": 98,
+    "last_write_age_s": 21.42736268043518,
+    "ledger": {
+      "stage": "E02",
+      "phase": "full_query_training_resume_reduced",
+      "execution_status": "RUNNING",
+      "scientific_conclusion": "INCONCLUSIVE",
+      "expected_episodes": 105,
+      "completed_episodes": 98,
+      "failures": [],
+      "config_hash": "d2b6098170e03854d53cc796f43b1b62e2e4f5577acd2bc211ba1cb09e0e8249",
+      "next_action": "102344193_6021_no_query",
+      "source_implementation_sha256": "df0f66c5802c2e11a39dfb6e2c4dd93fd2255b2f2573d3f95823ae63e28b0c2f",
+      "elapsed_wall_s": 2941.087195389
+    }
+  },
+  {
+    "shard": 6,
+    "rows": 100,
+    "last_write_age_s": 19.47996425628662,
+    "ledger": {
+      "stage": "E02",
+      "phase": "full_query_training_resume_reduced",
+      "execution_status": "RUNNING",
+      "scientific_conclusion": "INCONCLUSIVE",
+      "expected_episodes": 105,
+      "completed_episodes": 100,
+      "failures": [],
+      "config_hash": "f0fa73490f808e2dc1e22d16a3e0e3b6ec15d461ba6a3aeb017493af06f14836",
+      "next_action": "102344022_6121_wait",
+      "source_implementation_sha256": "df0f66c5802c2e11a39dfb6e2c4dd93fd2255b2f2573d3f95823ae63e28b0c2f",
+      "elapsed_wall_s": 2942.040320066
+    }
+  },
+  {
+    "shard": 7,
+    "rows": 100,
+    "last_write_age_s": 13.517193794250488,
+    "ledger": {
+      "stage": "E02",
+      "phase": "full_query_training_resume_reduced",
+      "execution_status": "RUNNING",
+      "scientific_conclusion": "INCONCLUSIVE",
+      "expected_episodes": 105,
+      "completed_episodes": 100,
+      "failures": [],
+      "config_hash": "171b19dbca8fdd33745c066e77e2302f2668d11fe4abd126b32e2f5464a5694d",
+      "next_action": "102344115_6031_wait",
+      "source_implementation_sha256": "df0f66c5802c2e11a39dfb6e2c4dd93fd2255b2f2573d3f95823ae63e28b0c2f",
+      "elapsed_wall_s": 2947.6925945440003
+    }
+  }
+]

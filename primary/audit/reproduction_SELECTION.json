@@ -1,0 +1,296 @@
+{
+  "created_utc": "2026-11-15T16:31:03.842592+00:00",
+  "source_manifest_sha256": "af39109352084469fa25a1cecfb5a7a62763ebb5645ddd3804f462a723b46569",
+  "rule": "Lowest SHA-256(SafeBelief-E07-v1|canonical[stage,scene,episode,condition,env_seed]) for ceil(10%) of IDs in every stage/panel/condition stratum; retain all methods and training seeds for each selected ID.",
+  "timing_disclosure": "Rule instantiated after 150 L4 executions were saved. Only frozen manifest identifiers were inputs; outcomes were not read by this script. The preregistration specified a hash-selected 10% reproduction subset but did not specify its hash salt or stratification.",
+  "scope": "Reproduction comparison only; never pooled into primary efficacy counts. Same physical episode code and model/config hashes; fresh source unpack and environment reconstruction documented before rerun.",
+  "selected_environmental_ids": 54,
+  "expected_reproduction_rollouts": 419,
+  "strata": [
+    {
+      "stratum": [
+        "E03",
+        "challenge",
+        "congestion"
+      ],
+      "available_ids": 20,
+      "selected_ids": 2,
+      "keys": [
+        "[\"E03\",\"104348028_171512877\",\"congestion_104348028_171512877\",\"congestion\",42300]",
+        "[\"E03\",\"104862417_172226382\",\"congestion_104862417_172226382\",\"congestion\",42700]"
+      ]
+    },
+    {
+      "stratum": [
+        "E03",
+        "natural",
+        "default"
+      ],
+      "available_ids": 100,
+      "selected_ids": 10,
+      "keys": [
+        "[\"E03\",\"103997586_171030669\",\"natural_103997586_171030669_3\",\"default\",32003]",
+        "[\"E03\",\"102343992\",\"natural_102343992_3\",\"default\",31003]",
+        "[\"E03\",\"102816036\",\"natural_102816036_0\",\"default\",31400]",
+        "[\"E03\",\"104348010_171512832\",\"natural_104348010_171512832_4\",\"default\",32204]",
+        "[\"E03\",\"104348028_171512877\",\"natural_104348028_171512877_4\",\"default\",32304]",
+        "[\"E03\",\"103997586_171030666\",\"natural_103997586_171030666_4\",\"default\",31904]",
+        "[\"E03\",\"102344094\",\"natural_102344094_3\",\"default\",31103]",
+        "[\"E03\",\"104348010_171512832\",\"natural_104348010_171512832_1\",\"default\",32201]",
+        "[\"E03\",\"102343992\",\"natural_102343992_1\",\"default\",31001]",
+        "[\"E03\",\"103997586_171030669\",\"natural_103997586_171030669_0\",\"default\",32000]"
+      ]
+    },
+    {
+      "stratum": [
+        "E04",
+        "control",
+        "snapshot"
+      ],
+      "available_ids": 20,
+      "selected_ids": 2,
+      "keys": [
+        "[\"E04\",\"102815835\",\"mechanism_102815835\",\"snapshot\",51300]",
+        "[\"E04\",\"103997895_171031182\",\"mechanism_103997895_171031182\",\"snapshot\",52100]"
+      ]
+    },
+    {
+      "stratum": [
+        "E04",
+        "natural",
+        "budget_0"
+      ],
+      "available_ids": 20,
+      "selected_ids": 2,
+      "keys": [
+        "[\"E04\",\"102817140\",\"natural_102817140_0\",\"budget_0\",31800]",
+        "[\"E04\",\"102816756\",\"natural_102816756_0\",\"budget_0\",31700]"
+      ]
+    },
+    {
+      "stratum": [
+        "E04",
+        "natural",
+        "budget_1"
+      ],
+      "available_ids": 20,
+      "selected_ids": 2,
+      "keys": [
+        "[\"E04\",\"102816114\",\"natural_102816114_0\",\"budget_1\",31500]",
+        "[\"E04\",\"102344094\",\"natural_102344094_0\",\"budget_1\",31100]"
+      ]
+    },
+    {
+      "stratum": [
+        "E04",
+        "natural",
+        "budget_4"
+      ],
+      "available_ids": 20,
+      "selected_ids": 2,
+      "keys": [
+        "[\"E04\",\"102815835\",\"natural_102815835_0\",\"budget_4\",31300]",
+        "[\"E04\",\"104862501_172226556\",\"natural_104862501_172226556_0\",\"budget_4\",32800]"
+      ]
+    },
+    {
+      "stratum": [
+        "E04",
+        "natural",
+        "default"
+      ],
+      "available_ids": 60,
+      "selected_ids": 6,
+      "keys": [
+        "[\"E04\",\"104862384_172226319\",\"natural_104862384_172226319_1\",\"default\",32601]",
+        "[\"E04\",\"102816600\",\"natural_102816600_2\",\"default\",31602]",
+        "[\"E04\",\"104348328_171513363\",\"natural_104348328_171513363_2\",\"default\",32402]",
+        "[\"E04\",\"104348361_171513414\",\"natural_104348361_171513414_2\",\"default\",32502]",
+        "[\"E04\",\"103997586_171030669\",\"natural_103997586_171030669_1\",\"default\",32001]",
+        "[\"E04\",\"104862384_172226319\",\"natural_104862384_172226319_0\",\"default\",32600]"
+      ]
+    },
+    {
+      "stratum": [
+        "E04",
+        "natural",
+        "masked_closed_loop"
+      ],
+      "available_ids": 20,
+      "selected_ids": 2,
+      "keys": [
+        "[\"E04\",\"104348028_171512877\",\"natural_104348028_171512877_0\",\"masked_closed_loop\",32300]",
+        "[\"E04\",\"103997586_171030666\",\"natural_103997586_171030666_0\",\"masked_closed_loop\",31900]"
+      ]
+    },
+    {
+      "stratum": [
+        "E05",
+        "natural",
+        "all_queries_fail"
+      ],
+      "available_ids": 20,
+      "selected_ids": 2,
+      "keys": [
+        "[\"E05\",\"102344094\",\"natural_102344094_0\",\"all_queries_fail\",31100]",
+        "[\"E05\",\"103997586_171030666\",\"natural_103997586_171030666_0\",\"all_queries_fail\",31900]"
+      ]
+    },
+    {
+      "stratum": [
+        "E05",
+        "natural",
+        "confidently_wrong_agreement"
+      ],
+      "available_ids": 20,
+      "selected_ids": 2,
+      "keys": [
+        "[\"E05\",\"102344094\",\"natural_102344094_0\",\"confidently_wrong_agreement\",31100]",
+        "[\"E05\",\"104348028_171512877\",\"natural_104348028_171512877_0\",\"confidently_wrong_agreement\",32300]"
+      ]
+    },
+    {
+      "stratum": [
+        "E05",
+        "natural",
+        "correlated_pose_bias"
+      ],
+      "available_ids": 20,
+      "selected_ids": 2,
+      "keys": [
+        "[\"E05\",\"102817140\",\"natural_102817140_0\",\"correlated_pose_bias\",31800]",
+        "[\"E05\",\"104862417_172226382\",\"natural_104862417_172226382_0\",\"correlated_pose_bias\",32700]"
+      ]
+    },
+    {
+      "stratum": [
+        "E05",
+        "natural",
+        "duplicated_lineage"
+      ],
+      "available_ids": 20,
+      "selected_ids": 2,
+      "keys": [
+        "[\"E05\",\"102815835\",\"natural_102815835_0\",\"duplicated_lineage\",31300]",
+        "[\"E05\",\"104348328_171513363\",\"natural_104348328_171513363_0\",\"duplicated_lineage\",32400]"
+      ]
+    },
+    {
+      "stratum": [
+        "E05",
+        "natural",
+        "map_loss_10"
+      ],
+      "available_ids": 20,
+      "selected_ids": 2,
+      "keys": [
+        "[\"E05\",\"104862501_172226556\",\"natural_104862501_172226556_0\",\"map_loss_10\",32800]",
+        "[\"E05\",\"102344529\",\"natural_102344529_0\",\"map_loss_10\",31200]"
+      ]
+    },
+    {
+      "stratum": [
+        "E05",
+        "natural",
+        "map_loss_30"
+      ],
+      "available_ids": 20,
+      "selected_ids": 2,
+      "keys": [
+        "[\"E05\",\"103997895_171031182\",\"natural_103997895_171031182_0\",\"map_loss_30\",32100]",
+        "[\"E05\",\"103997586_171030669\",\"natural_103997586_171030669_0\",\"map_loss_30\",32000]"
+      ]
+    },
+    {
+      "stratum": [
+        "E05",
+        "natural",
+        "mixed_severe"
+      ],
+      "available_ids": 20,
+      "selected_ids": 2,
+      "keys": [
+        "[\"E05\",\"102816036\",\"natural_102816036_0\",\"mixed_severe\",31400]",
+        "[\"E05\",\"102343992\",\"natural_102343992_0\",\"mixed_severe\",31000]"
+      ]
+    },
+    {
+      "stratum": [
+        "E05",
+        "natural",
+        "response_delay_0_5"
+      ],
+      "available_ids": 20,
+      "selected_ids": 2,
+      "keys": [
+        "[\"E05\",\"102816114\",\"natural_102816114_0\",\"response_delay_0_5\",31500]",
+        "[\"E05\",\"102343992\",\"natural_102343992_0\",\"response_delay_0_5\",31000]"
+      ]
+    },
+    {
+      "stratum": [
+        "E05",
+        "natural",
+        "response_delay_2"
+      ],
+      "available_ids": 20,
+      "selected_ids": 2,
+      "keys": [
+        "[\"E05\",\"104862384_172226319\",\"natural_104862384_172226319_0\",\"response_delay_2\",32600]",
+        "[\"E05\",\"105515184_173104128\",\"natural_105515184_173104128_0\",\"response_delay_2\",32900]"
+      ]
+    },
+    {
+      "stratum": [
+        "E05",
+        "natural",
+        "robots_3"
+      ],
+      "available_ids": 20,
+      "selected_ids": 2,
+      "keys": [
+        "[\"E05\",\"102344094\",\"natural_102344094_0\",\"robots_3\",31100]",
+        "[\"E05\",\"102816114\",\"natural_102816114_0\",\"robots_3\",31500]"
+      ]
+    },
+    {
+      "stratum": [
+        "E05",
+        "natural",
+        "robots_4"
+      ],
+      "available_ids": 20,
+      "selected_ids": 2,
+      "keys": [
+        "[\"E05\",\"104862501_172226556\",\"natural_104862501_172226556_0\",\"robots_4\",32800]",
+        "[\"E05\",\"103997586_171030669\",\"natural_103997586_171030669_0\",\"robots_4\",32000]"
+      ]
+    },
+    {
+      "stratum": [
+        "E05",
+        "natural",
+        "unresolvable_view"
+      ],
+      "available_ids": 20,
+      "selected_ids": 2,
+      "keys": [
+        "[\"E05\",\"103997586_171030669\",\"natural_103997586_171030669_0\",\"unresolvable_view\",32000]",
+        "[\"E05\",\"102816036\",\"natural_102816036_0\",\"unresolvable_view\",31400]"
+      ]
+    },
+    {
+      "stratum": [
+        "E05",
+        "natural",
+        "wrong_response"
+      ],
+      "available_ids": 20,
+      "selected_ids": 2,
+      "keys": [
+        "[\"E05\",\"104862384_172226319\",\"natural_104862384_172226319_0\",\"wrong_response\",32600]",
+        "[\"E05\",\"102816036\",\"natural_102816036_0\",\"wrong_response\",31400]"
+      ]
+    }
+  ]
+}

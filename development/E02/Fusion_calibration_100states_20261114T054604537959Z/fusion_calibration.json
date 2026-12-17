@@ -1,0 +1,841 @@
+{
+  "execution_status": "COMPLETE",
+  "temperature": 1.307445962941959,
+  "age_decay_s": 2.0,
+  "age_decay_selection": "fixed before held-out evaluation, no test tuning",
+  "target": "probability of agreement with independent-robot future RGB-D body-band occupancy observation",
+  "scenes": [
+    "102344439",
+    "102344457",
+    "102344469",
+    "102815859"
+  ],
+  "episode_count": 100,
+  "cross_view_pairs": 122,
+  "cells": 41064,
+  "leave_one_scene_out": [
+    {
+      "scene": "102344439",
+      "temperature_from_other_scenes": 1.4333292327585696,
+      "brier": 0.11169750083552248,
+      "reference_positive_rate": 0.04829879489947223
+    },
+    {
+      "scene": "102344457",
+      "temperature_from_other_scenes": 1.1071058391440471,
+      "brier": 0.18332927045709513,
+      "reference_positive_rate": 0.16194045523817863
+    },
+    {
+      "scene": "102344469",
+      "temperature_from_other_scenes": 1.3679965792744053,
+      "brier": 0.10815738471891279,
+      "reference_positive_rate": 0.046883655440814
+    },
+    {
+      "scene": "102815859",
+      "temperature_from_other_scenes": 1.3283760413926926,
+      "brier": 0.12744314188433004,
+      "reference_positive_rate": 0.05542144982703225
+    }
+  ],
+  "exclusions": [
+    {
+      "episode": "102344439_9000_no_query",
+      "source": 0,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344439_9000_no_query",
+      "source": 1,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344439_9016_no_query",
+      "source": 0,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344439_9016_no_query",
+      "source": 1,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344439_9024_no_query",
+      "source": 0,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344439_9024_no_query",
+      "source": 1,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344457_9007_no_query",
+      "source": 0,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344457_9007_no_query",
+      "source": 1,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102815859_9013_no_query",
+      "source": 0,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102815859_9013_no_query",
+      "source": 1,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102815859_9021_no_query",
+      "source": 0,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102815859_9021_no_query",
+      "source": 1,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344439_9017_no_query",
+      "source": 0,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344439_9017_no_query",
+      "source": 1,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344457_9000_no_query",
+      "source": 0,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344457_9000_no_query",
+      "source": 1,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344457_9024_no_query",
+      "source": 0,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344457_9024_no_query",
+      "source": 1,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102815859_9014_no_query",
+      "source": 1,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344439_9002_no_query",
+      "source": 0,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344439_9002_no_query",
+      "source": 1,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344457_9001_no_query",
+      "source": 0,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344457_9001_no_query",
+      "source": 1,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344457_9017_no_query",
+      "source": 0,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344469_9024_no_query",
+      "source": 0,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102815859_9007_no_query",
+      "source": 0,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102815859_9023_no_query",
+      "source": 1,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344439_9011_no_query",
+      "source": 1,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102815859_9000_no_query",
+      "source": 0,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102815859_9000_no_query",
+      "source": 1,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102815859_9016_no_query",
+      "source": 0,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102815859_9016_no_query",
+      "source": 1,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344439_9004_no_query",
+      "source": 0,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344439_9012_no_query",
+      "source": 0,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344439_9012_no_query",
+      "source": 1,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344439_9020_no_query",
+      "source": 0,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344439_9020_no_query",
+      "source": 1,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344457_9003_no_query",
+      "source": 0,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344457_9003_no_query",
+      "source": 1,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344457_9019_no_query",
+      "source": 0,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102815859_9009_no_query",
+      "source": 0,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102815859_9009_no_query",
+      "source": 1,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344439_9013_no_query",
+      "source": 0,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344439_9013_no_query",
+      "source": 1,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344457_9004_no_query",
+      "source": 0,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344457_9020_no_query",
+      "source": 0,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344457_9020_no_query",
+      "source": 1,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344469_9011_no_query",
+      "source": 0,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344469_9019_no_query",
+      "source": 0,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344469_9019_no_query",
+      "source": 1,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102815859_9018_no_query",
+      "source": 0,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102815859_9018_no_query",
+      "source": 1,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344439_9006_no_query",
+      "source": 0,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344439_9006_no_query",
+      "source": 1,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344457_9013_no_query",
+      "source": 0,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344457_9013_no_query",
+      "source": 1,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344457_9021_no_query",
+      "source": 1,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344469_9004_no_query",
+      "source": 1,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344469_9012_no_query",
+      "source": 0,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344469_9012_no_query",
+      "source": 1,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344469_9020_no_query",
+      "source": 0,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344469_9020_no_query",
+      "source": 1,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102815859_9011_no_query",
+      "source": 1,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344439_9007_no_query",
+      "source": 0,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344439_9007_no_query",
+      "source": 1,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344439_9015_no_query",
+      "source": 0,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344439_9015_no_query",
+      "source": 1,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344457_9006_no_query",
+      "source": 0,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344457_9022_no_query",
+      "source": 0,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344457_9022_no_query",
+      "source": 1,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344469_9005_no_query",
+      "source": 0,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102344469_9005_no_query",
+      "source": 1,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102815859_9004_no_query",
+      "source": 0,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102815859_9004_no_query",
+      "source": 1,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102815859_9012_no_query",
+      "source": 0,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102815859_9012_no_query",
+      "source": 1,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102815859_9020_no_query",
+      "source": 0,
+      "reason": "no_cross_view_overlap"
+    },
+    {
+      "episode": "102815859_9020_no_query",
+      "source": 1,
+      "reason": "no_cross_view_overlap"
+    }
+  ],
+  "source_episodes": [
+    {
+      "episode": "102344439_9000_no_query",
+      "decision_hash": "a4b7f7fb629c74f565d9941dcc12f0e7747cc3add3ca9c2de6e75d2bc7ea530b"
+    },
+    {
+      "episode": "102344439_9008_no_query",
+      "decision_hash": "8e54afb39a8f2cca7b4c2114a32a1c656bbfb49c533600a1b73c9af965af23a0"
+    },
+    {
+      "episode": "102344439_9016_no_query",
+      "decision_hash": "8bca50c68577ece469fe5f729206e443283d06be84353d4d3949a431006dd838"
+    },
+    {
+      "episode": "102344439_9024_no_query",
+      "decision_hash": "729961d9faeff7e87a0c9cfe7cecefcb5f7c7d969135a709648447407cbab2b6"
+    },
+    {
+      "episode": "102344457_9007_no_query",
+      "decision_hash": "588e94edb279fbbc6badf40fe21f9346387fedcd7787eec91283e0f9e1e44e5f"
+    },
+    {
+      "episode": "102344457_9015_no_query",
+      "decision_hash": "7a3fbd96bc8c933f092c0a5d22224b58b03e5ec96d8a3fa004ec6c8b734d7b99"
+    },
+    {
+      "episode": "102344457_9023_no_query",
+      "decision_hash": "a946dcf587359aaf77140120eca805b959aa690b2d45ac5abc1010f3a691d5c3"
+    },
+    {
+      "episode": "102344469_9006_no_query",
+      "decision_hash": "1755f3b0cc041d2ec63026513012fde0bd1df6c8039e3aaaf4074d94ae6b76b3"
+    },
+    {
+      "episode": "102344469_9014_no_query",
+      "decision_hash": "ee3f98c87466720921d8229bea31058fbf39bc471358766771514ec602d2d955"
+    },
+    {
+      "episode": "102344469_9022_no_query",
+      "decision_hash": "106378ed3c32880dd29372cc48225d7097e71e77308c5604a40ac695d1b5f51e"
+    },
+    {
+      "episode": "102815859_9005_no_query",
+      "decision_hash": "504784ba434ff1106b9cbcaca2ab545332c226619eda25b58e3860de29024c93"
+    },
+    {
+      "episode": "102815859_9013_no_query",
+      "decision_hash": "9c77e3591a8a1220ce6f33b7f3fb882a4c4efd59d0995a35222ff334e6cf4c08"
+    },
+    {
+      "episode": "102815859_9021_no_query",
+      "decision_hash": "aad37c86267c7e2eb632bfcaed9c468fb37d9b071a7f98c0838c45a48673d1b8"
+    },
+    {
+      "episode": "102344439_9001_no_query",
+      "decision_hash": "e140234ac3c76f1dbb6b992ebb0f62895250ca77cd077d46ac183d257d739f85"
+    },
+    {
+      "episode": "102344439_9009_no_query",
+      "decision_hash": "ff450784844c005b92fefeaa1f9dcb7f7114555ab47ce38940e82da38db56b5d"
+    },
+    {
+      "episode": "102344439_9017_no_query",
+      "decision_hash": "2be3b752f912967fb85ee6f6994d20fc2f900bdaf0716a6b0ad50796620313ab"
+    },
+    {
+      "episode": "102344457_9000_no_query",
+      "decision_hash": "0e7aec03a0d831ca07319a2a72664787b03d366e0feb4f7ea00b0272981c584e"
+    },
+    {
+      "episode": "102344457_9008_no_query",
+      "decision_hash": "aea54c65542d8b24eebae91cdb17459f283a5b496f986c92c5d0fd0fa975a679"
+    },
+    {
+      "episode": "102344457_9016_no_query",
+      "decision_hash": "d5067ec82af9bb9dac2a90202f006c6c0274af9bb8d3a83b7e94dd5e102a2822"
+    },
+    {
+      "episode": "102344457_9024_no_query",
+      "decision_hash": "299dcd115bd158e35e200213a7df0094fc13e5205db7a0f21894cc34077a479d"
+    },
+    {
+      "episode": "102344469_9007_no_query",
+      "decision_hash": "bee8cffb48833790a4e4e2f382ca826a782ba7e96a8a4b47c3a7c25899df613a"
+    },
+    {
+      "episode": "102344469_9015_no_query",
+      "decision_hash": "0c78ba479472ad8b4ca0400ff739bfbf7bca6261f919a7221a4705d60203bbae"
+    },
+    {
+      "episode": "102344469_9023_no_query",
+      "decision_hash": "067f2999952e352222c859a3668caaf9891b325fbb36a4794a2f8f45a02112ef"
+    },
+    {
+      "episode": "102815859_9006_no_query",
+      "decision_hash": "8426d3cf189eb9f4773e3af4a5b886516a8964ea4731a61c9f3202c286dfa7eb"
+    },
+    {
+      "episode": "102815859_9014_no_query",
+      "decision_hash": "b6caad618e5d083d6cff4377a9fb1936c54fe93fe31ab292f721b0bea6220828"
+    },
+    {
+      "episode": "102815859_9022_no_query",
+      "decision_hash": "e479de4f41019bed6054c45349455eb7308f64e39d714cc405e1642b7e54b5a5"
+    },
+    {
+      "episode": "102344439_9002_no_query",
+      "decision_hash": "709f6305600603e751d4842a6e894eb2f58886568c4a3c165b0ff1464329d89b"
+    },
+    {
+      "episode": "102344439_9010_no_query",
+      "decision_hash": "8be76f04675edbac3f030abbd614e987f8948802563ef3a637b743e33f00cd77"
+    },
+    {
+      "episode": "102344439_9018_no_query",
+      "decision_hash": "bcaaaa1543df6aa1ecacf76134da7ec47a072d0e387cda506abb0d49fb09af3f"
+    },
+    {
+      "episode": "102344457_9001_no_query",
+      "decision_hash": "b0a7695590372e961daf98087910465c0eaf86d066042dd9100711b58930e0cd"
+    },
+    {
+      "episode": "102344457_9009_no_query",
+      "decision_hash": "8435af804c81b89376c16f6f345830c612f8cb4eb03b29f11e19b7f44be78860"
+    },
+    {
+      "episode": "102344457_9017_no_query",
+      "decision_hash": "a476b7b35292eb2305c09fc5888f67ca6a2a65af48455ecaf14977142d63949f"
+    },
+    {
+      "episode": "102344469_9000_no_query",
+      "decision_hash": "189e202c07aeb32a98ed2abd3798edce405e6f8fadc4a7f6ae6ac296cfd3d0cb"
+    },
+    {
+      "episode": "102344469_9008_no_query",
+      "decision_hash": "d42b5a46e453cb3eb1d906159db375a2adf4e65ef59fdaeb773a1f2ac242c84d"
+    },
+    {
+      "episode": "102344469_9016_no_query",
+      "decision_hash": "95b9cc73a56bab1727a5dc09185cc2717f6b1edb0f9ea152d1c47cdacff37606"
+    },
+    {
+      "episode": "102344469_9024_no_query",
+      "decision_hash": "027825a6a269d79759d0a5fca210c4062187023747a2abf9f7f00a8eecf61915"
+    },
+    {
+      "episode": "102815859_9007_no_query",
+      "decision_hash": "325ea8250ca3654123590b4864ed958bcc3c67d758d6041de213bd9891f08b58"
+    },
+    {
+      "episode": "102815859_9015_no_query",
+      "decision_hash": "417836f91c5bf11f760f00db34f24efd4c85d7cfbcc17c59226a3fa76a60a421"
+    },
+    {
+      "episode": "102815859_9023_no_query",
+      "decision_hash": "9c55014053aeac6b78e97df7e6847a84fae755e852ca7d94eae8668a804c3b2f"
+    },
+    {
+      "episode": "102344439_9003_no_query",
+      "decision_hash": "bff2e153de9fc0ccac3a90f24b1c048d88b0e74d64ae8e14af95a95b5b679217"
+    },
+    {
+      "episode": "102344439_9011_no_query",
+      "decision_hash": "b7d7d617e58d42b26d2ac024d8978883abb43fbf67fb2be5afdace61e47e52f8"
+    },
+    {
+      "episode": "102344439_9019_no_query",
+      "decision_hash": "d1bfcab70979ca18437985832c79d4131c0b83039194eefb5033fdb3a92ff8b5"
+    },
+    {
+      "episode": "102344457_9002_no_query",
+      "decision_hash": "bbd0d4210dfa425dfbde09b88d436bd7b9966b9b16229575a1a61f661b837f93"
+    },
+    {
+      "episode": "102344457_9010_no_query",
+      "decision_hash": "76c2797736cbbf260797ebe87a99138e04e26ef5c149ffa7acd7fbf4891315f6"
+    },
+    {
+      "episode": "102344457_9018_no_query",
+      "decision_hash": "ae5d77a3998986696328a95ec92e583dbaeadeaf61dff824f30f9c25bec7649e"
+    },
+    {
+      "episode": "102344469_9001_no_query",
+      "decision_hash": "2f04d5782f3e60e8bb3faad38892870ba208535a00ec9aa6dbdeb41a5101eb1c"
+    },
+    {
+      "episode": "102344469_9009_no_query",
+      "decision_hash": "4546c785f1a0ab1852813d05948b1403581c5f6e03574a9f38d34bc6d479e9c5"
+    },
+    {
+      "episode": "102344469_9017_no_query",
+      "decision_hash": "4b6437654682aba290525242bba19b19df34c57478ce4634476bc1e9b54837de"
+    },
+    {
+      "episode": "102815859_9000_no_query",
+      "decision_hash": "e74c471851912a9f73fd4336d0b361336cf75b6f69c9255f37848a3c628b6cd4"
+    },
+    {
+      "episode": "102815859_9008_no_query",
+      "decision_hash": "0dea27ced49097c614fb1c12cd20c5e5bf58c31e8d6c449bd85b46796d792599"
+    },
+    {
+      "episode": "102815859_9016_no_query",
+      "decision_hash": "38329cca2999436111c8df4c9ebe8fdf62dc8bdd41999060a1c97e3b04ba1bb9"
+    },
+    {
+      "episode": "102815859_9024_no_query",
+      "decision_hash": "dfa3cec141433e6424265a078e1ca7ab74b0c911b3a5564f003dedc12b3e8848"
+    },
+    {
+      "episode": "102344439_9004_no_query",
+      "decision_hash": "868434ae6b472dcf75fd50e595c529207ac183ba6935c5a74d8db554ec226156"
+    },
+    {
+      "episode": "102344439_9012_no_query",
+      "decision_hash": "5aa3fcfbca5c48e7370a743f7281b8c2944b32dc49430a1068455f9276180463"
+    },
+    {
+      "episode": "102344439_9020_no_query",
+      "decision_hash": "b75be0032147afae16dfa320a2c9d6398f8c43aa0e971083ecb22fb858482d4e"
+    },
+    {
+      "episode": "102344457_9003_no_query",
+      "decision_hash": "4abf82757093fa1c2a21740f37d1442b7630378a9f75990907507544045e7605"
+    },
+    {
+      "episode": "102344457_9011_no_query",
+      "decision_hash": "a9961b4ae94e8a67d255e6aab9f9d1bb68a7c718c67f9b63a50096a2defe185a"
+    },
+    {
+      "episode": "102344457_9019_no_query",
+      "decision_hash": "5895629bf9d166c97332d943816a829b17f373c1aa19569cd6ec5f80f285aead"
+    },
+    {
+      "episode": "102344469_9002_no_query",
+      "decision_hash": "335b98497cefa9882f48ac14f2a19c4e1a700ace7f72886b4ac995a5ffd108b7"
+    },
+    {
+      "episode": "102344469_9010_no_query",
+      "decision_hash": "3a6d862c7a98839f1818de21cc1e5e4b78e099682403a0634c5523eb9ce7ce40"
+    },
+    {
+      "episode": "102344469_9018_no_query",
+      "decision_hash": "d3356a77a6a702c0f314bb630f09946a360fb4610b14c8a92631c8d4f9749d6c"
+    },
+    {
+      "episode": "102815859_9001_no_query",
+      "decision_hash": "ef6f8e12ffa36e117c8da7d0034c987c03bb85c3f53f428c71383ab030e018d9"
+    },
+    {
+      "episode": "102815859_9009_no_query",
+      "decision_hash": "29723570b5d57f2989fd10f440ea72734d5b6cf89f7bdd7f9aa3e02602977362"
+    },
+    {
+      "episode": "102815859_9017_no_query",
+      "decision_hash": "1f79f618d3b427b27f491fa354679540a005b505d4acc0aa35db4b28d69a7767"
+    },
+    {
+      "episode": "102344439_9005_no_query",
+      "decision_hash": "8adad43849a43088aa696c346d22bf2ba04609eaf7b48c7a15f6fb07fc7567c6"
+    },
+    {
+      "episode": "102344439_9013_no_query",
+      "decision_hash": "728f688719d02791cd5e592dcef4d32c9b33ea642b52bc75545b66d4bb1cbb32"
+    },
+    {
+      "episode": "102344439_9021_no_query",
+      "decision_hash": "6740af5e840915ec21451940074e0e282cecbe8000a035f8caf320fbff87e97a"
+    },
+    {
+      "episode": "102344457_9004_no_query",
+      "decision_hash": "cd93f67f033f6f42245230e7f02b669f12ff52c387ca8c0f8d5be6cdd428437a"
+    },
+    {
+      "episode": "102344457_9012_no_query",
+      "decision_hash": "aeb83b7a3723600989c8363e879397bb33fb7400e04adaecf3781a64d110adf9"
+    },
+    {
+      "episode": "102344457_9020_no_query",
+      "decision_hash": "1f18f6ce244c5b652b9a2666c85682898be4286c512b204580d674f8e1936324"
+    },
+    {
+      "episode": "102344469_9003_no_query",
+      "decision_hash": "20e9dd496f953c185b88de4cd06d3220a62aab6ee9737ee9f459d6addab18a99"
+    },
+    {
+      "episode": "102344469_9011_no_query",
+      "decision_hash": "1f604cd7f11186f8d5ab28b7fd569b2275bb6afdf74e734f7962e5b081962edc"
+    },
+    {
+      "episode": "102344469_9019_no_query",
+      "decision_hash": "7568ab7d1956796498fd3a99a1cfcde171680c4a7a015300fe76eb8af5921f44"
+    },
+    {
+      "episode": "102815859_9002_no_query",
+      "decision_hash": "91814a6d4349b5be799a6101c65bbdbf7f41e2599dc8b9eb1fc8de9149678f4a"
+    },
+    {
+      "episode": "102815859_9010_no_query",
+      "decision_hash": "ba0968e1c8e6b739fa858e1333a6651262810796db04079edb46bd3d3c85f356"
+    },
+    {
+      "episode": "102815859_9018_no_query",
+      "decision_hash": "2813e75be17bf031ceb1729295a15c599b29309e317c490c4ccee5ce5ff03781"
+    },
+    {
+      "episode": "102344439_9006_no_query",
+      "decision_hash": "18f4c42c97ac9ec66892225ea6fcdc4d2e3d011ba65affd382c66fef4927441a"
+    },
+    {
+      "episode": "102344439_9014_no_query",
+      "decision_hash": "f0f038f2cba949c61db0f6a5c41a05542aa5a5adcbe3a79291b7c9c18afaff83"
+    },
+    {
+      "episode": "102344439_9022_no_query",
+      "decision_hash": "eb144a2c5d5ba17d4172f009abb1c32d10eaf39b07ec2beb0bc77da245b3d26c"
+    },
+    {
+      "episode": "102344457_9005_no_query",
+      "decision_hash": "84896f9ae96e553985a5925fb1e7ff3ff5dbdd65d0ed70b2fb2358832cd68373"
+    },
+    {
+      "episode": "102344457_9013_no_query",
+      "decision_hash": "45de2a24c839bf5512e7ae520cd909ffb4726e3ddcd92eeabd13498fef12bbc9"
+    },
+    {
+      "episode": "102344457_9021_no_query",
+      "decision_hash": "69156f935225b534897c597f5ac96e0c639d3fd6f3a1454e91674dcc5c581c8a"
+    },
+    {
+      "episode": "102344469_9004_no_query",
+      "decision_hash": "2bc4680748c1d583e75855d7b98e0201a6058e44f3904f657830dc10c735bbaf"
+    },
+    {
+      "episode": "102344469_9012_no_query",
+      "decision_hash": "dcf59347d163794f3fab65f0cd9be2951dadc4e9054c8896b88230c879a223ed"
+    },
+    {
+      "episode": "102344469_9020_no_query",
+      "decision_hash": "883a56bf696423c50e3f6dae936568b253069bfbcace7f58313cc4eda951759f"
+    },
+    {
+      "episode": "102815859_9003_no_query",
+      "decision_hash": "415d0609b561048723f48ee30b152320e436eafd6669bfdeaa2a0a01796b5aa1"
+    },
+    {
+      "episode": "102815859_9011_no_query",
+      "decision_hash": "925f59270d1401614d73f8223fa2292221f390019d37e7cea175f9be849ca013"
+    },
+    {
+      "episode": "102815859_9019_no_query",
+      "decision_hash": "caebade18eb68ff66bd261e19f50090c897c3e421eaf86132ff7b38ef1906f81"
+    },
+    {
+      "episode": "102344439_9007_no_query",
+      "decision_hash": "8693b0fc0b249ecf809d98bb5cbdd2a4320b08e7e9eaa24c304900416c704af8"
+    },
+    {
+      "episode": "102344439_9015_no_query",
+      "decision_hash": "0f97348a666b1d8258e88b8cef738574078608a1c14c597e04b6eddb4e3d2dd4"
+    },
+    {
+      "episode": "102344439_9023_no_query",
+      "decision_hash": "5bff902126c140fdf82c74480329c765137195189e795b65edef9905462c94e9"
+    },
+    {
+      "episode": "102344457_9006_no_query",
+      "decision_hash": "6d51526f3467738f3514134fda2ecbf4d773495c3a782081549abf32a0262b70"
+    },
+    {
+      "episode": "102344457_9014_no_query",
+      "decision_hash": "6cdd63fedabc101154ce47c5d301b2386b96e31afc47b3a8e99e201c2f73a041"
+    },
+    {
+      "episode": "102344457_9022_no_query",
+      "decision_hash": "8dd53f1b68c5419343a31256ab9fa7681c5c6a99664924303633ff460cc5affa"
+    },
+    {
+      "episode": "102344469_9005_no_query",
+      "decision_hash": "2e30e2c4a3a468214b782ad800b0dd3ff4c97c7d07ba36b08478969cbbda4e42"
+    },
+    {
+      "episode": "102344469_9013_no_query",
+      "decision_hash": "9e40add8c82c494e12ca9e9595666a9d48b9e2ca93ed0a0f02937f571d3fccdc"
+    },
+    {
+      "episode": "102344469_9021_no_query",
+      "decision_hash": "f6f4ade071c8e261a984ce15b1aed6ff97714dc7ed2dc414cc1860891269dc8f"
+    },
+    {
+      "episode": "102815859_9004_no_query",
+      "decision_hash": "938ac48d85a0d67b6c34ab10e9533e9895cc2dd85d32c5fa2494f13f9d430027"
+    },
+    {
+      "episode": "102815859_9012_no_query",
+      "decision_hash": "a24fe85fdd8c89e0a16d4ad0fbdda2506649d886799a149ca1f5d7fa74ba1c1b"
+    },
+    {
+      "episode": "102815859_9020_no_query",
+      "decision_hash": "8a0ca6279f9a400fcfb4cd2ec673608626e5e1611da8c5b69f12db9e937aabed"
+    }
+  ],
+  "limits": [
+    "reference labels include RGB-D and estimated-pose error; they are not oracle occupancy",
+    "four calibration scenes give limited scene coverage",
+    "not evidence of reduced physical contacts"
+  ]
+}
