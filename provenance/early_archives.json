@@ -1,0 +1,26 @@
+{
+  "early-e00.zip": {
+    "bytes": 20188935,
+    "sha256": "f4827eaae9b8eb43c1f5bfce33cc2def623928b790f20558ad0a2c6f80ca4e41",
+    "original_paths": 1418,
+    "unique_stored": 380
+  },
+  "early-e02.zip": {
+    "bytes": 97945286,
+    "sha256": "12acdcdcf75c6a5c409a83d63e3fe4967f4f4243db77927bb11ac861082a2840",
+    "original_paths": 680,
+    "unique_stored": 458
+  },
+  "early-e01.zip": {
+    "bytes": 99457195,
+    "sha256": "3911307655fae27a1adda3e9d94c79fc899bacd98cc45353d767687f483e4057",
+    "original_paths": 4967,
+    "unique_stored": 1530
+  },
+  "early-profile.zip": {
+    "bytes": 420169950,
+    "sha256": "0b660e30224b2db26e578c1a4089301f51b3ba5b3b8c45dda9f51944c2f60115",
+    "original_paths": 8346,
+    "unique_stored": 7052
+  }
+}

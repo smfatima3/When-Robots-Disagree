@@ -41,6 +41,22 @@ python reproduce.py --figures
 
 The last command reruns the saved analysis and checks it against the original statistics and group summaries. It writes to a new `reproduced/` directory. Pass `--out another-directory` for subsequent runs. The figure builder also reads archived development and reproduction summaries. [Original protocol](primary/protocol/) · [Simulator adapters](primary/source/adapters/) · [Statistical code](primary/source/analysis/)
 
+## Run the Habitat workflow
+
+[Open the SafeBelief notebook in Colab](https://colab.research.google.com/github/smfatima3/When-Robots-Disagree/blob/main/SafeBelief_Goal_Repair_A100.ipynb) or review the [notebook source](SafeBelief_Goal_Repair_A100.ipynb). The default `archive_only` mode downloads a pinned repository snapshot, verifies the inputs, and saves a checked ZIP to Google Drive. It runs on CPU. For a new simulation study, select an A100, set `MODE` to `development`, and follow the six modes in the notebook. New rollouts require the model weights, Habitat runtime, and scene assets. Use a distinct study ID for each revision. The public notebook uses its own study folder because its input manifest differs from the original private archive.
+
+## Check raw data
+
+Download the relevant [release assets](https://github.com/smfatima3/When-Robots-Disagree/releases/tag/habitat-data-v1) into `raw/`. Each numbered part is a standalone ZIP. [The goal-loss analysis](studies/december/GOAL_LOSS_DIAGNOSIS.md) uses three of these parts.
+
+```sh
+python verify_raw.py raw
+```
+
+The verifier checks the files you downloaded and reports how many of the 115 indexed archives it verified. For the 65 December and 46 repair parts, it matches the full member list and checks every run ZIP against the study receipts. For the [four early archives](provenance/early_archives.json), it checks the size and SHA-256 of each outer ZIP.
+
+Each early archive contains a `paths.json` file that maps original paths to stored files and their SHA-256 digests. A stored path beginning with `repo/` points to the same bytes in this repository. Remove that prefix to find the file in your checkout. All other paths refer to members of the same ZIP. Several original paths can share a single stored copy.
+
 ## Provenance and data use
 
 The [checksum index](provenance/checksums.json) covers the published evidence. The [duplicate map](provenance/duplicate_paths.json) identifies historical paths sharing one file. The [metadata log](provenance/metadata_changes.json) records original and public digests for redacted paths and cloud identifiers. Hashes quoted inside historical freeze documents refer to the original files. Run archives in the December receipts have a release asset name, byte length and SHA-256. See the [data release](https://github.com/smfatima3/When-Robots-Disagree/releases/tag/habitat-data-v1) for available assets and transfer status.

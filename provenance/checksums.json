@@ -411,13 +411,16 @@
   "primary/tables/T13_estimator_calibration.json": "0e569b70fe397aca46610ec90458142f13f0e37186a79f0d33e27e34cf9ca90f",
   "primary/tables/TABLE_CATALOG.json": "dc1d03daa7cef4b38e1bac2eed589b61f0705a953746a8f7e08c83ff8423812f",
   "provenance/duplicate_paths.json": "6f340029d8d7e62a729c884d7a914f3f62ca8bbd0f1ce14eb69a0c490073adb0",
+  "provenance/early_archives.json": "eb9cf9051dc6dd425c0de3193e5d9e4e74655b473283854d5980b90604ec9211",
   "provenance/metadata_changes.json": "4ca6ba227a7694161dabfef8bbdec51a21010ef718da1da6363bc9c51e709ad8",
-  "README.md": "6de67dbe9f840e834bfcb8dfe93641bbc1ea6f3f0167e8501f1b3f1e64e2d152",
+  "README.md": "dd041672a0730d460226e131bfd60196e14301c83644d04947a2f6f1e00404ae",
   "reproduce.py": "49f62402e37fd36d9dbc4c021295fade053beb67665cb92faa74ec23f4d0693e",
   "requirements.txt": "e13491531df6eeb59d6420ef04d4b5651adec77439da3bccd7409e90f0988035",
+  "SafeBelief_Goal_Repair_A100.ipynb": "377acfcbd8df4ab2c01d5f27befb34458260c38d325fff194ff4f8e0bc4f1a7f",
   "studies/december/development_decision.json": "697073e4a00d9d6f73260440f3cb2b18de5700690a9a326292241db8e82b3831",
+  "studies/december/diagnose_goal_loss.py": "77f2bf47f259b3d8bd16faa0f3b5685b6c3e59731827165d1dd26519e2d38e61",
   "studies/december/goal_loss_diagnosis.json": "289f1dc1f94fe24eeac6f699b80c260cc9e2dd6774089b854c9e9cce70c440fd",
-  "studies/december/GOAL_LOSS_DIAGNOSIS.md": "c6e72f38dd4eaed4d689c9fde7c347d5decb10913c15fecde27cce3880170905",
+  "studies/december/GOAL_LOSS_DIAGNOSIS.md": "aa623223b60c46095c5adc6b97573b9587519615e211b0a96a9fb26105719d63",
   "studies/december/heldout_credit_stop_status.json": "5030e8b04d231104ee116c72d3be833cec0284b47aa80dd5bc886a601e8e2e99",
   "studies/december/jobs.jsonl": "d6757f3ce5c248e2b25454be0340f5edd33601dba3472c00b457001fc5112289",
   "studies/december/protocol/habitat_packages.txt": "141e17812db8a164fcdf290819b63cd201a07dd3d2f066ea76e3092840d3261a",
@@ -479,5 +482,6 @@
   "studies/december/reviews/replies/rss_dev_102816009_801102/frame.png": "067216a138c83ae67bff73591293f218bd5de4b6c6046651d46db160f14aa055",
   "studies/repair/groups.jsonl": "bf1bd83a27d712c00938089b53006b88270afe0113375c76a346cc00cdd4745c",
   "studies/repair/jobs.jsonl": "4c6ed57db1cecd4c4c63dd875840cb716253c1ba14c82a4b26623132766e7799",
-  "studies/repair/plan.json": "2b9d5d48c5c31f9d6d4a11540f7a1be434e1d4b15e65c5693fdc054f4225e43b"
+  "studies/repair/plan.json": "2b9d5d48c5c31f9d6d4a11540f7a1be434e1d4b15e65c5693fdc054f4225e43b",
+  "verify_raw.py": "9075f49484df20f453258ff2ebcf8edab7615b60054c721e0d797531fab09f31"
 }
