@@ -47,7 +47,7 @@ The last command reruns the saved analysis and checks it against the original st
 
 ## Check raw data
 
-Download the relevant [release assets](https://github.com/smfatima3/When-Robots-Disagree/releases/tag/habitat-data-v1) into `raw/`. Each numbered part is a standalone ZIP. [The goal-loss analysis](studies/december/GOAL_LOSS_DIAGNOSIS.md) uses three of these parts.
+The [release](https://github.com/smfatima3/When-Robots-Disagree/releases/tag/habitat-data-v1) contains 115 verified ZIPs totaling 35,885,382,808 bytes (35.89 GB). They cover the available records from the completed and interrupted runs. Download just the parts you need into `raw/`. Each numbered part is a standalone ZIP. [The goal-loss analysis](studies/december/GOAL_LOSS_DIAGNOSIS.md) uses three of these parts.
 
 ```sh
 python verify_raw.py raw
@@ -56,6 +56,12 @@ python verify_raw.py raw
 The verifier checks the files you downloaded and reports how many of the 115 indexed archives it verified. For the 65 December and 46 repair parts, it matches the full member list and checks every run ZIP against the study receipts. For the [four early archives](provenance/early_archives.json), it checks the size and SHA-256 of each outer ZIP.
 
 Each early archive contains a `paths.json` file that maps original paths to stored files and their SHA-256 digests. A stored path beginning with `repo/` points to the same bytes in this repository. Remove that prefix to find the file in your checkout. All other paths refer to members of the same ZIP. Several original paths can share a single stored copy.
+
+For a quick check of all 115 ZIPs before extraction, use the [SHA-256 list](provenance/habitat-data-v1.sha256) with GNU Coreutils from the repository root. This command expects every archive to be present.
+
+```sh
+(cd raw && sha256sum --check ../provenance/habitat-data-v1.sha256)
+```
 
 ## Provenance and data use
 
