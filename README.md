@@ -1,6 +1,21 @@
-# When Robots Disagree
+# When Robots Disagree · SafeBelief
 
-**SafeBelief** asks whether a robot can reduce prohibited contacts while preserving navigation success by requesting a fresh view when a teammate's visual evidence conflicts with its proposed action.
+**When should a robot verify what it sees before it acts?** We measure the safety benefit of a fresh observation alongside the tasks completed and time spent obtaining it.
+
+| Study | Status | Start here |
+| --- | --- | --- |
+| M03 · Franka Panda peg insertion | Experiment code and proposed protocol. GPU validation and training pending. | [Run the experiment](manipulation/m03/README.md) · [Issue log](manipulation/m03/FAILURES.md) · [Results register](manipulation/m03/results/README.md) |
+| Habitat · two-robot navigation | 4,220 primary executions and 419 reproduction runs. The joint claim was unsupported. | [Data guide](#data-guide) · [CPU reproduction](#reproduce-the-statistics) · [Raw data](#check-raw-data) |
+
+## Franka peg insertion
+
+M03 uses a pre-grasped peg, a marked socket and a recurrent PPO policy. A wrist camera and an overhead camera provide alignment measurements. The study compares a fresh wrist observation with an equally long wait, recovery without verification, and two PPO policies. It measures excessive wrist loads, robot–fixture contact, completed insertions and violation-free insertions per simulated hour. M03 is a new task. It does not resolve the original navigation comparisons.
+
+[Linux setup](manipulation/m03/SETUP.md) · [Camera model](manipulation/m03/VISION.md) · [Paired analysis](manipulation/m03/ANALYSIS.md)
+
+## Habitat navigation archive
+
+The original study asks whether a robot can reduce prohibited contacts while preserving navigation success by requesting a fresh view when a teammate's visual evidence conflicts with its proposed action.
 
 ![SafeBelief sensing, verification and control framework](primary/figures/F01_framework.png)
 

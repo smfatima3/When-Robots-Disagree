@@ -1,0 +1,41 @@
+{
+  "task": "Isaac-Forge-PegInsert-Direct-v0",
+  "isaaclab_revision": "37ddf626871758333d6ed89cf64ad702aef127d0",
+  "rl_games_revision": "6b3534f29568158e9e29ec8bf83cc88fce5f0cae",
+  "seeds": [17, 29, 43, 61, 89],
+  "num_envs": 128,
+  "epochs": 200,
+  "penalty": {"ppo": 0.0, "force": 0.2},
+  "conditions": {"clean": 0.0, "small_offset": 0.001, "large_offset": 0.006, "dropped": 0.006},
+  "methods": ["ppo", "force", "recovery", "wait", "safebelief"],
+  "comparators": ["force", "recovery", "wait"],
+  "panels": {
+    "smoke": {"fixtures": 1, "repetitions": 1},
+    "baseline": {"fixtures": 4, "repetitions": 2},
+    "calibration": {"fixtures": 3, "repetitions": 1},
+    "development": {"fixtures": 5, "repetitions": 2},
+    "test": {"fixtures": 20, "repetitions": 2}
+  },
+  "sensing": {
+    "query_steps": 3,
+    "min_disagreement_m": 0.002,
+    "max_fresh_shift_m": 0.015,
+    "approach_z_m": 0.042,
+    "recover_force_n": 8.0,
+    "unload_m": 0.003,
+    "unload_steps": 3,
+    "cooldown_steps": 10,
+    "max_recoveries": 2
+  },
+  "scoring": {
+    "force_limit_n": 12.0,
+    "sustained_samples": 4,
+    "stop_force_n": 30.0,
+    "fixture_limit_n": 0.5,
+    "dwell_steps": 5,
+    "max_xy_m": 0.0025,
+    "max_abs_z_m": 0.001,
+    "max_tilt_deg": 5.0,
+    "turnaround_s": 1.0
+  }
+}

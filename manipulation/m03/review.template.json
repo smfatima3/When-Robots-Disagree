@@ -1,0 +1,12 @@
+{
+  "approved": false,
+  "inference_ready": false,
+  "reviewer": "",
+  "force_calibration": "",
+  "contact_validation": "",
+  "vision_validation": "",
+  "sample_size_rationale": "",
+  "margin_rationale": "",
+  "failure_review": "",
+  "independent_fixtures": ""
+}
